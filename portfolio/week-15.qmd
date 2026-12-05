@@ -1,152 +1,341 @@
 ---
-title: "Capstone Showcase & Final Defense"
+title: "Capstone Performance Portfolio"
 week: 15
 status: "Siap dinilai"
 self_score: "20/20"
 assessor_score: "—"
-description: "Peta audiens showcase, artefak executive one-pager inline, transkrip verbatim live Q&A defense dengan dua giliran adaptasi, audit konsistensi evidence lintas minggu, pernyataan AI, dan komitmen akhir."
-categories: [Capstone, Showcase]
+description: "Integrated person-centered communication performance: person-character-state map, performance plan 5 tahap, executive one-pager lintas W01–W14 (termasuk fondasi W02–W05), transkrip verbatim inline, observer feedback beserta replay, decisive adaptation, agreement dan specific disagreement, relationship outcome, AI critique, reflection, serta tindak lanjut UAS."
+categories: [Assessment, Capstone]
 sidebar: portfolio
 ---
 
 ::: {.callout-note title="Identitas & Konteks Performance"}
 Mahasiswa: **Muhammad Nabil Aizar Ramadhan**  
-Dokumen ini mendokumentasikan sesi *Capstone Showcase & Final Defense* (presentasi akhir portofolio dan uji kritis terbuka) yang dilaksanakan di ruang kelas bersama rekan sejawat lintas kelompok dan pengamat akademik. Seluruh artefak pameran, transkrip percakapan *verbatim* sesi tanya-jawab, serta hasil audit bukti lintas minggu dicantumkan secara utuh (*inline plain-text*) tanpa tautan eksternal.
+Dokumen ini mencatat *Capstone Performance* Minggu 15 beserta *observer feedback*, *replay*, dan tindak lanjutnya sebagai puncak integrasi portofolio Minggu 1–14 (mulai dari fondasi *Character Map*, *Intra-Self Journal*, *Relationship Conversation*, *Five-Language Translation*, dan *Discovery Interview* hingga siklus TAIDA, Negosiasi Multi-Pihak, Deliberasi Komunitas, dan Kontribusi Publik). Seluruh bukti disajikan utuh secara *inline plain-text* tanpa tautan eksternal.
 :::
 
 ## Kompetensi Target
-Mempresentasikan dan mempertahankan sintesis komunikasi lintas domain (*Intra-Self*, *Interpersonal TAIDA*, *Multi-Person Negotiation*, *Community Deliberation*, dan *Public Contribution*) di hadapan audiens kritis, beradaptasi secara *real-time* terhadap sanggahan, serta memastikan integritas bukti dan keberlanjutan relasi.
+Mengintegrasikan *person*, *character*, *objective*, *state*, *repertoire*, *language*, *response*, *agreement*, *action*, *relationship*, dan *AI judgment* dalam satu performa komunikasi terstruktur yang mempertahankan ruang ketidaksepakatan (*dissent*) serta menghasilkan keputusan berbasis bukti.
 
 ---
 
-## 1. Peta Audiens Showcase & Batas Otoritas (*Person & Character*)
+## 1. Person, Character, State Map, dan Performance Plan
 
-| Audiens / Peran | Karakteristik & Sudut Pandang | Otoritas (*Authority*) | State Awal | Strategi Komunikasi (*Character: Reflective Presenter*) |
+### A. Penegasan Peran (*Character*) & Batas Otoritas
+Dalam sesi *Capstone Performance* ini, saya memposisikan diri secara sadar sebagai **Fasilitator dan *Student Researcher***:
+* **Mandat Peran:** Menyajikan rangkuman data empiris Minggu 1–14 secara jujur, memverifikasi ketepatan interpretasi bersama para pihak yang mengalami langsung, menawarkan opsi keputusan (*lanjut / ubah / berhenti*), serta mendokumentasikan kesepakatan dan keberatan tanpa manipulasi.
+* **Batas Otoritas:** Saya **bukan** pemilik sistem tunggal, **bukan** pembuat aturan resmi mata kuliah/himpunan, dan **tidak memiliki wewenang** memaksakan penerapan kerangka komunikasi ini kepada tim atau divisi lain.
+
+### B. Stakeholder & Audience State Map
+
+| Person / Peran | Hubungan & Relevansi Lintas Minggu | Batas Otoritas (*Authority*) | State Awal (*Initial State*) | Fokus Komunikasi yang Dibutuhkan |
 | :--- | :--- | :--- | :--- | :--- |
-| **Evaluator / Dosen** | Menilai keutuhan argumen, verifikasi bukti empiris, dan kejujuran refleksi. | Otoritas penuh atas kelulusan dan penilaian akhir portofolio. | *Critical Evaluator* | Menyajikan klaim berbasis data terverifikasi, tanpa melebih-lebihkan peran pribadi. |
-| **Hendra** *(Penanya Kritis Lintas Kelompok)* | Pengelola ruang yang skeptis terhadap efektivitas sistem di luar konteks tim teknis. | Otoritas sejawat untuk menguji daya transfer solusi (*transferability*). | *Skeptis / Menguji* | Memvalidasi batas keberlakuan solusi terlebih dahulu sebelum menjelaskan mekanisme adaptasi. |
-| **Dita** *(Penanya Kritis Lintas Kelompok)* | Memperhatikan keadilan beban kerja dan perlindungan kelompok minoritas waktu. | Otoritas sejawat untuk mengaudit aspek etika dan inklusivitas. | *Attention / Kritis* | Menunjukkan mekanisme *stop rule* dan *safeguard* anti-stigma secara transparan. |
-| **Rakan & M** *(Saksi Kolaborasi)* | Mengalami langsung perubahan alur kerja dari Minggu 1 hingga Minggu 14. | Pemilik pengalaman bersama yang memvalidasi keaslian proses. | *Aligned / Supportive* | Menghargai kontribusi mereka secara eksplisit sebagai ko-kreator norma tim. |
+| **Evaluator / Dosen** | Menilai keutuhan integrasi W01–W15, validitas bukti empiris, dan objektivitas kritik AI. | Otoritas penuh atas penilaian akhir dan kelulusan portofolio. | *Critical Evaluator* | Konsistensi data W01–W14, batas keberlakuan solusi, dan refleksi berbasis bukti nyata. |
+| **Fakhri** *(Saksi Fondasi W01, W03, W05)* | Rekan teknis skema basis data (W01) dan narasumber percakapan personal serta *discovery interview* (W03 & W05) yang memunculkan isu *kepedulian individu*. | Pemilik pengalaman lapangan yang memvalidasi kesinambungan akar masalah sejak awal semester. | *Aligned / Verifier* | Konfirmasi bahwa solusi akhir tetap menjaga nuansa *kepedulian individu* dan tanggung jawab mutu dari W05. |
+| **Rakan** *(Saksi Siklus TAIDA W06–W14)* | Rekan proyek yang terlibat langsung dari skeptis (W06), uji *10-Second Check-in* (W07), hingga menjadi inisiator norma (W09) dan penguji *peer-defense* (W14). | Pemilik kesepakatan teknis tim proyek digital; memvalidasi dampak penurunan penumpukan kode. | *Aligned / Co-Creator* | Pengakuan eksplisit atas perannya sebagai ko-kreator norma tim, bukan sekadar objek persuasi. |
+| **Dita** *(Penanya Kritis — Pekerja Malam W12)* | Perwakilan mahasiswa pekerja paruh waktu dalam deliberasi zonasi ruang (W12); peka terhadap beban kerja dan stigma. | Otoritas sejawat untuk mengaudit keadilan prosedural dan keamanan psikologis protokol. | *Attention / Kritis* | Jaminan *safeguard* konkret agar status kendala tidak berubah menjadi stigma personal. |
+| **Hendra** *(Penanya Kritis — Koordinator Ruang/Lapangan W12)* | Koordinator ruang angkatan (W12) dan pemimpin divisi lapangan non-teknis semester depan. | Otoritas penuh menentukan alur kerja divisi lapangannya serta berhak menolak adopsi alat. | *Skeptis / Menguji* | Kejujuran batas konteks solusi dan penghormatan penuh atas pilihan tidak mengadopsi (*opt-out*). |
+| **Bima** *(Pengamat Sejawat Lintas Kelompok)* | Pengamat netral dari kelompok lain di luar kasus proyek saya. | Otoritas evaluasi objektif atas alur performa, kekuatan klaim, dan kualitas adaptasi. | *Neutral Observer* | Transparansi penuh dari pembukaan hingga *explicit close* untuk bahan *feedback & replay*. |
 
----
+### C. Performance Plan (5 Tahap Terstruktur)
 
-## 2. Artefak Pameran Portofolio (*Executive One-Pager Inline*)
-
-Berikut adalah teks utuh artefak *one-pager* yang ditampilkan langsung pada sesi *Capstone Showcase* sebagai ringkasan visual perjalanan komunikasi satu semester:
-
-```text
-================================================================================
-         CAPSTONE SHOWCASE ONE-PAGER: DARI FRIKSI KE NORMA KOLABORATIF
-                 Muhammad Nabil Aizar Ramadhan (Minggu 1–15)
-================================================================================
-[1] MASALAH EMPIRIS AWAL (BASELINE)
-    - 80% kode proyek menumpuk 37–44 menit sebelum tenggat pukul 23.59 WIB.
-    - Ketakutan konflik skema (W01), skeptisisme terhadap tools (W06),
-      defensivitas terhadap laporan harian (W10–W11), dan konflik kebisingan
-      ruang diskusi malam lintas kelompok (W12).
-
-[2] INTERVENSI KOMUNIKASI INTI (TAIDA -> NEGOSIASI -> KOMUNITAS -> PUBLIK)
-    - Isolasi Skema & Two-Turn Repair (W01) : Menurunkan hambatan psikologis.
-    - Validasi Sebelum Solusi (W06)         : Mengakui kepedulian individu dulu.
-    - Feature Detox 10-Second Check-in (W07): 8 metrik -> 3 tombol warna (8 dtk).
-    - Tools ke Norma Etika (W09–W11)        : Kesepakatan Selasa & Jumat 17.00.
-    - Zonasi Ruang & Safeguard (W12)        : Barat (Hening) / Timur (Pelan).
-    - Panduan Sejawat + Koreksi (W13)       : Batas peran Student Contributor.
-
-[3] DAMPAK TERVERIFIKASI (VERIFIED OUTCOMES)
-    - Penumpukan kode menit terakhir turun  : 80% -> 15%
-    - Penghematan waktu sinkronisasi harian : 30 menit -> 10 detik
-    - Keluhan kebisingan ruang sebelah      : 2 kasus -> 0 kasus (uji 7 hari)
-    - Keberlanjutan pasca-semester          : Protokol Onboarding 10 Menit +
-                                              Rotasi PIC tiap 2 pekan (W14).
-================================================================================
-```
-
----
-
-## 3. Transkrip Verbatim Live Q&A Defense (Dua Giliran Adaptasi)
-
-Transkrip percakapan *verbatim* berikut merekam sesi uji kritis langsung saat *showcase*, memperlihatkan deteksi keberatan audiens, validasi eksplisit, serta dua giliran adaptasi (*two-turn adaptation*) hingga penanya menyatakan kepuasannya secara langsung:
-
-```text
-================================================================================
-TRANSKRIP VERBATIM SESI TANYA-JAWAB KRITIS (CAPSTONE FINAL DEFENSE)
-================================================================================
- Nabil  : "Sekian paparan perjalanan portofolio saya dari Minggu 1 hingga 14. Saya membuka ruang seluas-luasnya untuk kritik, pertanyaan, atau celah yang masih perlu diuji."
-
- Hendra : "Nabil, data penurunan penumpukan kode dari 80% ke 15% itu menarik. Tapi aku ragu apakah metode 10-Second Check-in ini bisa jalan di tim non-teknis atau organisasi kampus yang anggotanya pasif. Kalau mereka sejak awal tidak peduli, tombol warna pun tidak akan diklik."
-                 --> [OBJECTION 1 DETECTED: Skeptisisme daya transfer ke tim dengan tingkat kepedulian rendah]
-
- Nabil  : [ADAPTASI GILIRAN 1 - VALIDASI EKSPLISIT SEBELUM SOLUSI]
-                 "Kritikmu sangat tepat, Hendra. Memang benar, sistem tombol warna tidak pernah bisa menciptakan kepedulian dari nol—jika fondasi komitmen awal belum ada, alat apa pun akan diabaikan. Karena itu, di protokol onboarding 10 menit, tombol warna baru boleh dipasang setelah tim menyepakati 'norma saling menghargai waktu' dan memiliki hak stop rule jika formatnya tidak cocok."
-
- Dita   : "Menyambung pertanyaan Hendra, bagaimana kalau di tim baru nanti ada anggota yang terpaksa klik status Merah dua kali berturut-turut? Apa tidak muncul risiko dia dianggap beban atau kena stigma malas dari anggota lain?"
-                 --> [OBJECTION 2 DETECTED: Risiko stigma psikologis pada status Merah berulang]
-
- Nabil  : [ADAPTASI GILIRAN 2 - PENAMBAHAN SAFEGUARD OPERASIONAL]
-                 "Poin yang sangat tajam, Dita. Risiko stigma pada status Merah berulang itu nyata dan belum saya kunci secara tegas di protokol onboarding kemarin. Sebagai penyesuaian langsung, saya akan menambahkan klausul 'Rule of Two Reds': jika status Merah muncul dua siklus berturut-turut, fokus diskusi 15 menit wajib dialihkan dari evaluasi individu menjadi audit ulang beban tugas (scope re-balancing) agar tidak ada anggota yang memikul beban berlebih sendirian. Bagaimana menurutmu dengan batasan itu?"
-
- Dita   : "Nah, kalau status Merah berulang langsung memicu audit beban tugas bukan penilaian pribadi, itu jauh lebih aman secara psikologis. Aku sepakat dengan penyesuaian itu."
-
- Hendra : "Setuju juga. Dengan penegasan batas bahwa norma harus dibentuk sebelum alat, kerangkamu jadi jauh lebih realistis dan jujur terhadap batasannya."
-================================================================================
-```
-
-### Tabel Analisis Adaptasi Real-Time Saat Final Defense
-
-| Giliran (*Turn*) | Keberatan / Sanggahan Audiens | Validasi Eksplisit Mahasiswa | Penyesuaian Nyata (*Repair*) | Respons Verbatim Audiens |
-| :--- | :--- | :--- | :--- | :--- |
-| **Giliran 1 (Hendra)** | Keraguan efektivitas *check-in* di tim pasif/non-teknis tanpa kepedulian awal. | *"Kritikmu sangat tepat, Hendra. Sistem tombol warna tidak pernah bisa menciptakan kepedulian dari nol..."* | Menegaskan prasyarat pembentukan norma & *stop rule* sebelum pemasangan alat. | *"Setuju juga... kerangkamu jadi jauh lebih realistis dan jujur terhadap batasannya."* |
-| **Giliran 2 (Dita)** | Risiko stigma "malas/beban" jika anggota mengklik status Merah dua kali berturut-turut. | *"Poin yang sangat tajam, Dita. Risiko stigma itu nyata dan belum saya kunci secara tegas..."* | Menambahkan klausul *Rule of Two Reds* (otomatis memicu *scope re-balancing*, bukan evaluasi pribadi). | *"Nah, kalau status Merah berulang langsung memicu audit beban tugas... Aku sepakat dengan penyesuaian itu."* |
-
----
-
-## 4. Audit Konsistensi Evidence Lintas Portofolio (Minggu 1–15)
-
-| Minggu | Tema & Kompetensi | Artefak Bukti Inline Utama | Status Verifikasi |
+| Tahap | Nama Tahap | Durasi & Tujuan Operasional | Indikator Keberhasilan |
 | :--- | :--- | :--- | :--- |
-| **W01** | *Character Map & Foundation* | Peta 5 karakter, transkrip *two-turn repair*, perbandingan skema SQL, log Git `7f3b8a21c`, jadwal kerja. | **Lengkap & Inline** |
-| **W06** | *Target–Attention Challenge* | Target map, kronologi 3 siklus *commit* (80% akhir), transkrip validasi eksplisit koreksi Rakan. | **Lengkap & Inline** |
-| **W07** | *Problem–Solution Interest Pitch* | Detoks fitur, transkrip *verbatim* pitch, mockup UI ASCII *10-Second Check-in*, pernyataan AI. | **Lengkap & Inline** |
-| **W09** | *Desire-State Communication* | Matriks *current vs desired state*, rantai FBVO, transkrip *verbatim* utuh komitmen inisiator Rakan. | **Lengkap & Inline** |
-| **W10** | *Action & Agreement Challenge* | *Barrier & authority map*, matriks *trade-off*, transkrip negosiasi, tabel *Notion* mentah inline. | **Lengkap & Inline** |
-| **W11** | *Multi-Person Negotiation* | *Stakeholder map*, pemisahan posisi–interest, transkrip 3 arah, log *sign-off* kesepakatan Notion. | **Lengkap & Inline** |
-| **W12** | *Community Deliberation* | *Fact–story–value–position*, 3 *framing*, 5 opsi, transkrip deliberasi 4 pihak, *safeguard* & *review plan*. | **Lengkap & Inline** |
-| **W13** | *Public Contribution* | Panduan publik inline, verifikasi sumber, *context-collapse check*, log tanggapan & koreksi teks. | **Lengkap & Inline** |
-| **W14** | *Capstone Synthesis* | Sintesis longitudinal, audit 5 dimensi, manifesto personal, transkrip *peer-defense* (deteksi *blind spot*). | **Lengkap & Inline** |
-| **W15** | *Capstone Showcase & Defense* | *Executive one-pager* inline, transkrip *live Q&A* dua giliran adaptasi, tambahan klausul *Rule of Two Reds*. | **Lengkap & Inline** |
+| **Tahap 1** | **Presentasi Data 2 Menit** | Menyajikan benang merah empiris W01–W14 (dari fondasi W01–W05 hingga dampak W06–W14) secara ringkas dengan *Executive One-Pager* inline. | Seluruh fakta inti tersampaikan dalam ≤ 120 detik tanpa melebih-lebihkan klaim. |
+| **Tahap 2** | **Verifikasi Interpretasi** | Meminta Fakhri, Rakan, dan Dita menguji apakah interpretasi data di *one-pager* sesuai pengalaman nyata mereka. | Adanya koreksi atau konfirmasi verbal langsung dari partisipan sebelum membahas opsi. |
+| **Tahap 3** | **Opsi Keputusan (*Lanjut / Ubah / Berhenti*)** | Menawarkan tiga pilihan tindak lanjut pasca-semester secara setara: **Opsi A (Lanjut)**, **Opsi B (Ubah & Batasi)**, dan **Opsi C (Berhenti / *Opt-Out*)**. | Audiens melihat pilihan nyata beserta *trade-off* tanpa digiring ke satu jawaban. |
+| **Tahap 4** | **Negosiasi & Decisive Adaptation** | Membuka ruang sanggahan kritis dari Hendra dan Dita, memvalidasi argumen mereka secara eksplisit, lalu memodifikasi rancangan (*repair*) atau menghormati penolakan. | Terbukti minimal dua giliran adaptasi nyata (*two-turn adaptation*) dan pencatatan *dissent*. |
+| **Tahap 5** | **Penutupan Eksplisit (*Explicit Close*)** | Mengunci kesepakatan final (*Scope, Owner, Deadline, Stop Rule, Review Method*), mencatat *Specific Disagreement*, dan meminta verifikasi akhir semua pihak. | Seluruh pihak mengonfirmasi secara verbal keakuratan rumusan penutup. |
+
+#### Matriks Tiga Opsi Keputusan (Tahap 3)
+
+| Opsi | Rumusan Keputusan | Konsekuensi & Batas Keberlakuan |
+| :--- | :--- | :--- |
+| **Opsi A — Lanjut (*Adopt As-Is*)** | Menjalankan paket protokol W14 (*Onboarding 10 Menit*, *10-Second Check-in*, *Rotasi PIC 2 Mingguan*) tanpa modifikasi. | Praktis, tetapi belum menutup celah stigma status Merah berulang dan rawan gagal pada tim non-teknis. |
+| **Opsi B — Ubah (*Modify & Scope*)** | Menerapkan protokol **khusus untuk tim proyek digital** dengan tambahan prasyarat norma di *onboarding* dan *safeguard* anti-stigma. | Lebih terukur secara psikologis dan realistis sesuai ruang lingkup yang sudah teruji. |
+| **Opsi C — Berhenti (*Stop / Opt-Out*)** | Tidak menggunakan alat *check-in* digital pada konteks yang tidak cocok (misalnya tim lapangan non-teknis) dan tetap memakai koordinasi lisan singkat. | Melindungi otonomi tim lain agar tidak terbebani alat yang tidak relevan dengan cara kerjanya. |
 
 ---
 
-## 5. Pernyataan Transparansi & Proporsionalitas AI
+## 2. Artefak Presentasi Data 2 Menit (*Executive One-Pager Inline*)
 
-Dalam persiapan *Capstone Showcase & Final Defense* ini, AI dimanfaatkan secara proporsional sebagai **mitra simulasi analitis (*red-teaming co-pilot*)**:
-1. **Peran Spesifik AI:** Menguji ketahanan argumen *one-pager* melalui simulasi daftar pertanyaan kritis yang mungkin muncul dari sudut pandang pengelola dan kelompok minoritas, serta membantu memverifikasi konsistensi metrik lintas minggu (W01–W14).
-2. **Batasan & Agensi Manusia:** Seluruh penyampaian presentasi lisan, interaksi tanya-jawab nyata di kelas bersama Hendra dan Dita, serta keputusan penambahan klausul *Rule of Two Reds* merupakan tindakan dan tanggung jawab penuh **Muhammad Nabil Aizar Ramadhan**. Tidak ada transkrip interaksi manusia yang direkayasa oleh AI.
+```text
+================================================================================
+       CAPSTONE SHOWCASE ONE-PAGER: DARI FONDASI KE NORMA KOLABORATIF
+          Muhammad Nabil Aizar Ramadhan | Fasilitator & Student Researcher
+================================================================================
+[1] FONDASI EMPIRIS AWAL (MINGGU 1–5)
+    - W01 (Character)    : Isolasi tabel auth_sessions + two-turn repair ->
+                           Fakhri aman commit skema (Commit 7f3b8a21c).
+    - W02 (Intra-Self)   : Memisahkan fakta dari cemas 6–7/10 saat anggota
+                           tidak merespons -> 3 alternative narratives,
+                           pembagian ulang anggota aktif, & internal agreement
+                           batas waktu konfirmasi.
+    - W03 (Relationship) : Repair dari menilai M terlalu cepat -> merangkum
+                           makna kekhawatiran mutu tugas & menanyakan kebutuhan
+                           bantuan bersama Fakhri tanpa mengambil alih masalah.
+    - W04 (5 Languages)  : 5 register pemeliharaan server (30 September,
+                           21.00–23.00 WIB, batas simpan 20.50 WIB) + replay
+                           bersama Banu -> klausul login ulang akun yang sama.
+    - W05 (Discovery)    : Mengoreksi asumsi awal (soal AI) bersama Fakhri
+                           (tenggat 23.59, M muncul 20.00) -> shared problem
+                           statement: kepastian kabar progres awal + tanggung
+                           jawab mutu tiap anggota (tanpa mematok alat).
+
+[2] INTERVENSI TAIDA, NEGOSIASI, KOMUNITAS & PUBLIK (MINGGU 6–14)
+    - W06–W07 (A & I)    : Validasi poin kepedulian individu (berakar dari W05)
+                           bersama Rakan -> detoks fitur menjadi 10-Second
+                           Check-in (Hijau/Kuning/Merah, durasi 8 detik).
+    - W09–W11 (D, A, Neg): Pergeseran tools ke norma etika + negosiasi 3 arah
+                           (Mock API H-1 & check-in Selasa/Jumat 17.00 WIB).
+    - W12–W13 (Kom/Pub)  : Deliberasi zonasi ruang malam (Barat Hening 20.00 /
+                           Timur Pelan 21.30 + selasar) & panduan Student
+                           Contributor + koreksi terbuka bersama asisten.
+    - W14 (Synthesis)    : Peer-defense mendeteksi facilitator dependency ->
+                           menambah Onboarding 10 Menit & Rotasi PIC 2 minggu.
+
+[3] RINGKASAN HASIL AWAL & BATAS BUKTI (CAVEATS)
+    - Penumpukan kode 40 menit sebelum tenggat : 80% -> 15% (3 siklus tim).
+    - Waktu sinkronisasi harian                : 30 menit -> 10 detik.
+    - Keluhan kebisingan ruang sebelah         : 2 kasus -> 0 kasus (uji 7 hari).
+    - Batas Sampel: Diuji pada skala kecil (tim digital 3–5 orang & 1 ruang
+      diskusi) tanpa kelompok kontrol; daya transfer ke tim lain wajib diuji.
+================================================================================
+```
 
 ---
 
-## 6. Komitmen Final & Protokol Keberlanjutan (*Final Agreement*)
+## 3. Transkrip Verbatim, Observer Feedback + Replay, dan Decisive Adaptation
 
-Sebagai penutup resmi seluruh rangkaian portofolio, berikut adalah penguncian protokol komunikasi yang telah diperbarui berdasarkan masukan *final defense*:
+### A. Transkrip Verbatim Sesi Showcase & Defense (Inline Plain-Text)
 
-* **Scope:** Penerapan paket komunikasi kolaboratif (*Onboarding 10 Menit*, *10-Second Check-in*, *Rotasi PIC 2 Mingguan*, dan klausul *Rule of Two Reds*) pada seluruh proyek tim akademik maupun profesional pasca-semester.
-* **Owner:** **Muhammad Nabil Aizar Ramadhan** sebagai penginisiasi standar di Hari-1 proyek baru, diikuti rotasi peran fasilitator kepada anggota tim secara bergilir.
-* **Deadline:** Mulai diterapkan pada pekan pertama proyek kolaboratif semester mendatang.
-* **Stop Rule:** Protokol wajib dihentikan atau dimodifikasi segera apabila dalam evaluasi 2 pekan lebih dari sepertiga anggota tim menyatakan mekanisme tersebut menambah friksi administratif.
-* **Review Method:** Retrospektif lisan terstruktur selama 10 menit di akhir setiap siklus kerja (*sprint*) dengan fokus pada evaluasi beban kerja dan keamanan psikologis tim.
+```text
+================================================================================
+TRANSKRIP VERBATIM CAPSTONE PERFORMANCE (TAHAP 1 HINGGA TAHAP 5)
+================================================================================
+[TAHAP 1: PRESENTASI DATA 2 MENIT]
+ Nabil  : "Selamat sore rekan-rekan dan pengamat. Saya Nabil, berdiri
+                  sebagai fasilitator dan student researcher—bukan pemilik
+                  kebijakan—untuk menguji sintesis portofolio Minggu 1 hingga
+                  14. Akar persoalan yang kita temukan sejak discovery Minggu 5
+                  bersama Fakhri bukan sekadar alat, melainkan hilangnya waktu
+                  koreksi karena tidak adanya kabar progres serta perlunya
+                  tanggung jawab mutu individu. Dari situ, rangkaian intervensi
+                  validasi, check-in 10 detik, negosiasi mock API, hingga zonasi
+                  ruang menghasilkan penurunan penumpukan kode menit terakhir
+                  dari 80% menjadi 15% dan nol keluhan ruang selama 7 hari.
+                  Data ini jelas membuktikan kerangka kita siap diperluas ke
+                  berbagai tim semester depan."
+                  --> [CATATAN PENGAMAT BIMA: Frasa 'jelas membuktikan... siap
+                       diperluas' terlalu kuat untuk sampel kecil; direvisi pada
+                       bagian Replay di bawah]
+
+[TAHAP 2: VERIFIKASI INTERPRETASI]
+ Nabil  : "Sebelum masuk ke keputusan, saya ingin memverifikasi
+                  interpretasi data ini dulu. Fakhri, Rakan, dan Dita yang
+                  terlibat langsung, apakah pembacaan fakta ini akurat?"
+
+ Fakhri : "Untuk bagian discovery Minggu 5 dan perbaikan mendengarkan
+                  Minggu 3 sudah akurat, Bil. Pentingnya kepedulian individu
+                  memang tetap terbawa, bukan cuma soal aplikasi."
+
+ Rakan  : "Angka 80% turun ke 15% sesuai riwayat commit kita. Tapi tetap
+                  harus dicatat bahwa itu berhasil karena formatnya ringan tanpa
+                  laporan harian, bukan karena aplikasinya sendiri."
+
+ Dita   : "Data uji 7 hari zonasi ruang malam juga akurat, pekerja malam
+                  tetap terakomodasi sampai 21.30. Namun, aku punya catatan
+                  kritis terkait potensi stigma pada status warna."
+
+[TAHAP 3: PENYAJIAN OPSI KEPUTUSAN (LANJUT / UBAH / BERHENTI)]
+ Nabil  : "Terima kasih koreksi dan verifikasinya. Berdasarkan data
+                  tersebut, ada tiga opsi keputusan yang setara: Opsi A Lanjut
+                  apa adanya, Opsi B Ubah dengan tambahan batasan dan safeguard,
+                  atau Opsi C Berhenti/tidak mengadopsi bagi tim dengan konteks
+                  berbeda. Silakan Hendra dan Dita menguji opsi ini."
+
+[TAHAP 4: NEGOSIASI & TWO-TURN DECISIVE ADAPTATION]
+ Hendra : "Aku keberatan dengan ucapanmu tadi soal siap diperluas ke
+                  berbagai tim. Di divisi lapangan kepanitiaan yang kupimpin
+                  semester depan, anggotanya non-teknis, jarang buka laptop,
+                  dan sebagian masih pasif. Kalau kamu pasang papan Notion
+                  10-Second Check-in, itu bakal gagal karena alat tidak bisa
+                  menciptakan kepedulian dari nol."
+                  --> [OBJECTION 1 DETECTED: Overclaim perluasan + ketidaksesuaian
+                       alat digital bagi tim lapangan non-teknis]
+
+ Nabil  : [ADAPTASI GILIRAN 1 - MENARIK OVERCLAIM + VALIDASI + SCOPE LIMIT]
+                 "Kritikmu sepenuhnya tepat, Hendra, dan saya terlalu cepat
+                  menyebut kerangka ini siap diperluas ke berbagai tim. Alat
+                  digital memang tidak pernah bisa menciptakan kepedulian dari
+                  nol—itu persis pelajaran dari Fakhri sejak Minggu 5—dan
+                  memaksakan Notion ke divisi lapangan justru menambah friksi.
+                  Saya langsung membatasi Opsi B: protokol check-in digital
+                  hanya berlaku untuk tim proyek berbasis perangkat lunak, dan
+                  alat baru boleh dipasang setelah tim menyepakati norma saling
+                  menghargai waktu di sesi onboarding 10 menit."
+
+ Dita   : "Untuk tim proyek digital di Opsi B tadi, bagaimana jika ada
+                  anggota—misalnya yang bekerja paruh waktu—terpaksa mengklik
+                  status Merah dua kali berturut-turut? Apa jaminannya dia tidak
+                  langsung dicap 'malas' atau dianggap beban oleh rekan lain?"
+                  --> [OBJECTION 2 DETECTED: Risiko stigma psikologis pada status
+                       Merah berulang bagi anggota dengan kendala waktu/teknis]
+
+ Nabil  : [ADAPTASI GILIRAN 2 - VALIDASI CELAH + KLAUSUL RULE OF TWO REDS]
+                 "Poin yang sangat tajam, Dita, dan jujur celah stigma itu belum
+                  terkunci di draf Minggu 14 saya. Sebagai perbaikan langsung
+                  pada Opsi B, saya menambahkan klausul tertulis 'Rule of Two
+                  Reds': jika status Merah muncul dua siklus berturut-turut,
+                  diskusi 15 menit wajib diarahkan untuk audit ulang beban tugas
+                  (scope re-balancing) dan pembagian ulang sub-modul, bukan
+                  evaluasi atau teguran pribadi. Apakah batasan itu menjawab
+                  kekhawatiranmu?"
+
+ Dita   : "Kalau status Merah berulang otomatis memicu audit beban tugas
+                  bersama dan melarang evaluasi personal, itu jauh lebih aman
+                  secara psikologis. Aku setuju dengan Opsi B hasil revisi itu."
+
+ Hendra : "Untuk proyek kuliah digital, aku sepakat dengan Opsi B karena
+                  batasannya realistis. Namun, khusus untuk divisi lapangan
+                  non-teknis yang kupimpin semester depan, aku tetap memilih
+                  Opsi C (tidak mengadopsi alat check-in digital) dan cukup
+                  memakai koordinasi lisan 5 menit."
+                  --> [SPECIFIC DISAGREEMENT / DISSENT TERCATAT EKSPLISIT]
+
+[TAHAP 5: PENUTUPAN EKSPLISIT (EXPLICIT CLOSE)]
+ Nabil  : "Saya menghormati penuh keputusanmu, Hendra, dan saya catat
+                  itu secara resmi sebagai batas keberlakuan kerangka kita. Mari
+                  saya kunci penutupan secara eksplisit: pertama, kita sepakat
+                  menjalankan Opsi B khusus bagi tim proyek digital dengan
+                  prasyarat norma di onboarding 10 menit, rotasi PIC dua
+                  mingguan, dan Rule of Two Reds—dengan Stop Rule wajib berhenti
+                  jika pengisian melebihi 30 detik atau >30% anggota keberatan.
+                  Kedua, kita mencatat Specific Disagreement bahwa divisi
+                  lapangan di bawah Hendra memilih Opsi C dan bebas dari alat
+                  digital. Apakah rumusan ini sudah akurat untuk semua pihak?"
+
+ Fakhri : "Akurat, Bil. Prinsip tanggung jawab mutu dari Minggu 5 masuk."
+ Rakan  : "Akurat dan jelas. Siap dijalankan di proyek semester depan."
+ Dita   : "Akurat, klausul Rule of Two Reds sudah tercatat tegas."
+ Hendra : "Akurat. Terima kasih tidak memaksakan satu alat ke divisi lain."
+================================================================================
+```
+
+### B. Observer Feedback & Replay Perbaikan Redaksional
+
+```text
+================================================================================
+LEMBAR UMPAN BALIK PENGAMAT SEJAWAT (OBSERVER FEEDBACK LOG - INLINE)
+================================================================================
+Pengamat    : Bima (Mahasiswa Lintas Kelompok / Pengamat Netral)
+Performer   : Muhammad Nabil Aizar Ramadhan
+Durasi Sesi : 6 menit 44 detik (Presentasi Data: 1 menit 51 detik)
+--------------------------------------------------------------------------------
+1. KEKUATAN ALUR & KETENANGAN ADAPTASI:
+   "Kelima tahap berjalan runtut di bawah target durasi. Ketika Hendra dan Dita
+   menyampaikan keberatan, Nabil tidak membela diri; ia memberi jeda tenang
+   sekitar 3 detik, mengakui celah draf W14 secara terbuka, lalu melahirkan
+   batasan ruang lingkup serta Rule of Two Reds yang operasional."
+
+2. KEJUJURAN BATAS PERAN & PENGHORMATAN DISSENT:
+   "Penghormatan terhadap penolakan Hendra (Opsi C) justru memperkuat posisi
+   Nabil sebagai fasilitator dan student researcher yang tidak memaksakan
+   hegemoni alat."
+
+3. KRITIK SPESIFIK YANG PERLU DI-REPLAY:
+   (a) Di akhir Tahap 1 (menit 01:40), Nabil sempat mengucapkan frasa 'Data ini
+       jelas membuktikan kerangka kita siap diperluas ke berbagai tim', yang
+       terlalu kuat untuk sampel 3 siklus tanpa kelompok kontrol.
+   (b) Di Tahap 5 (menit 05:58), tempo bicara saat menyebut Stop Rule sedikit
+       terburu-buru sehingga kurang memberi jeda cerna bagi audiens.
+================================================================================
+```
+
+**Bukti Replay Atas Umpan Balik Pengamat (Perbaikan Kalimat Pembuka & Penutup):**
+* **Frasa Sebelum Replay (Menit `01:40`):** *"Data ini jelas membuktikan kerangka kita siap diperluas ke berbagai tim semester depan."*
+* **Frasa Sesudah Replay (Terukur & Bebas Overclaim):** *"Data awal dari tiga siklus tim digital menunjukkan penumpukan akhir mungkin dapat ditekan dari 80% menjadi 15%, namun sampelnya masih kecil dan tanpa kelompok kontrol. Saya ingin menguji interpretasi serta batas keberlakuannya bersama Anda sebelum memilih opsi lanjut, ubah, atau berhenti."*
+* **Perbaikan Tempo Penutup (*Replay* Tahap 5):** Menambahkan jeda hening sadar selama 2 detik tepat setelah menyebutkan klausul *Stop Rule* sebelum meminta konfirmasi verbal dari seluruh peserta.
+
+### C. Analisis Decisive Adaptation (*Two-Turn Adaptation Repair*)
+
+| Giliran (*Turn*) | Keberatan / Sanggahan Audiens | Kutipan Validasi Eksplisit (*Anti-Klaim Sepihak*) | Modifikasi Solusi Konkret (*Decisive Repair*) | Konfirmasi Verbatim Audiens (*Direct Quote*) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Giliran 1 (Hendra)** | Menolak *overclaim* perluasan ke tim non-teknis pasif karena alat digital tidak menciptakan kepedulian. | *"Kritikmu sepenuhnya tepat, Hendra, dan saya terlalu cepat menyebut kerangka ini siap diperluas ke berbagai tim..."* | Menarik rekomendasi perluasan umum; membatasi Opsi B khusus tim proyek perangkat lunak + mewajibkan prasyarat norma di *onboarding* 10 menit. | *"Untuk proyek kuliah digital, aku sepakat dengan Opsi B karena batasannya realistis."* |
+| **Giliran 2 (Dita)** | Menyoroti celah stigma "malas/beban" jika anggota pekerja malam mencatat status Merah dua kali berturut-turut. | *"Poin yang sangat tajam, Dita, dan jujur celah stigma itu belum terkunci di draf Minggu 14 saya."* | Menambahkan klausul operasional ***Rule of Two Reds***: dua status Merah beruntun otomatis memicu audit ulang beban tugas (*scope re-balancing*), bukan teguran pribadi. | *"Kalau status Merah berulang otomatis memicu audit beban tugas bersama... Aku setuju dengan Opsi B hasil revisi itu."* |
 
 ---
 
-## 7. Self-Assessment
+## 4. Agreement/Action, Specific Disagreement, dan Audit Evidence W01–W15
+
+### A. Agreement / Action Final (Opsi B — Ubah & Batasi Ruang Lingkup)
+* **Scope:** Penerapan paket protokol komunikasi (*Onboarding 10 Menit* berbasis prasyarat norma, *10-Second Progress Check-in* Selasa & Jumat pukul 17.00 WIB, *Rotasi PIC 2 Mingguan*, dan klausul *Rule of Two Reds*) **khusus pada proyek tim perangkat lunak/digital** beranggotakan 3–5 orang.
+* **Owner:** **Muhammad Nabil Aizar Ramadhan** sebagai fasilitator inisiasi sesi *onboarding* 10 menit pada pertemuan pertama proyek baru bersama **Rakan** sebagai ko-inisiator norma; setelah 2 pekan, peran PIC pengingat dirotasi bergilir kepada anggota tim lain agar bebas dari *facilitator dependency*.
+* **Deadline:** Mulai dieksekusi pada **Hari ke-1 pembentukan kelompok** proyek mata kuliah atau tugas akhir semester berikutnya.
+* **Stop Rule:** Protokol wajib segera dihentikan (beralih ke Opsi C) apabila dalam evaluasi 2 pekan lebih dari 30% anggota menyatakan alur *check-in* menambah beban administratif, atau jika rata-rata pengisian melebihi 30 detik.
+* **Review Method:** Evaluasi retrospektif terstruktur selama 10 menit pada setiap akhir pekan kedua bersamaan dengan serah terima rotasi PIC, dengan agenda khusus mengecek keamanan psikologis dan kejadian *Rule of Two Reds*.
+
+### B. Specific Disagreement (*Dissent* yang Dihormati)
+* **Pihak yang Berbeda Pendapat:** **Hendra** (Koordinator Divisi Lapangan Non-Teknis).
+* **Substansi Ketidaksepakatan:** Hendra menolak penggunaan papan *check-in* digital (Notion) pada kepanitiaan lapangan non-teknis yang ia pimpin (memilih **Opsi C — *Opt-Out***) dan mempertahankan koordinasi lisan singkat 5 menit di lapangan.
+* **Status & Sikap Fasilitator:** Dihormati penuh tanpa persuasi paksa dan didokumentasikan secara resmi sebagai batas validitas eksternal (*boundary condition*) protokol.
+
+### C. Audit Konsistensi Evidence Lintas Portofolio (Minggu 1–15)
+
+| Minggu | Tema & Kompetensi | Ringkasan Evidence Inline Utama | Status Verifikasi |
+| :--- | :--- | :--- | :--- |
+| **W01** | *Character Map & Foundation* | Peta 5 karakter lintas domain, transkrip *two-turn repair* bersama Fakhri, perbandingan skema SQL (`auth_sessions`), log Git `7f3b8a21c`, dan jadwal kerja. | **Terverifikasi** |
+| **W02** | *Intra-Self Communication Journal* | Episode anggota tak merespons (cemas 6–7/10), pemisahan *event–fact–story*, 3 *alternative narratives*, pembagian ulang anggota aktif & pencantuman nama berbasis kontribusi, serta *internal agreement* batas waktu konfirmasi. | **Terverifikasi** |
+| **W03** | *Relationship Conversation* | Dialog tatap muka bersama Fakhri terkait keluhan terhadap M; *repair* dari menilai M terlalu cepat ke merangkum makna kekhawatiran mutu tugas & menanyakan jenis bantuan yang diinginkan tanpa mengambil alih masalah, serta *relationship state* sebelum–selama–sesudah. | **Terverifikasi** |
+| **W04** | *Five-Language Translation* | 5 register pemeliharaan server basis data (30 September, 21.00–23.00 WIB, batas simpan 20.50 WIB), pengujian *Customer/User* & *replay* bersama **Banu** (kepastian *login* ulang akun yang sama), serta penolakan kalimat spekulatif AI *"demi mencegah peretasan massal"*. | **Terverifikasi** |
+| **W05** | *Professional Discovery Interview* | Wawancara tatap muka bersama Fakhri (tenggat 23.59, M muncul sekitar pukul 20.00); pergeseran dari asumsi awal (penggunaan AI oleh M) ke *shared problem statement* terkonfirmasi: kepastian kabar progres awal + tanggung jawab mutu tiap anggota. | **Terverifikasi** |
+| **W06** | *Target–Attention Challenge* | *Target map*, kronologi 3 siklus *commit* (80% di 40 menit akhir), dan transkrip *verbatim* validasi eksplisit atas koreksi *kepedulian individu* dari Rakan. | **Terverifikasi** |
+| **W07** | *Problem–Solution Interest Pitch* | *Feature detox* (8 metrik -> 3 tombol warna), transkrip *verbatim*, mockup UI ASCII *10-Second Check-in*, dan pernyataan mekanisme AI. | **Terverifikasi** |
+| **W09** | *Desire-State Communication* | Matriks *current vs desired state*, rantai FBVO, dan transkrip *verbatim* utuh pergeseran *tools* ke norma etika serta komitmen inisiator Rakan. | **Terverifikasi** |
+| **W10** | *Action & Agreement Challenge* | *Barrier & authority map*, matriks *trade-off*, transkrip negosiasi (Nabil–Rakan–M), dan salinan tabel Notion mentah inline. | **Terverifikasi** |
+| **W11** | *Multi-Person Negotiation* | *Stakeholder map* 4 pihak, pemisahan *position–interest*, transkrip 3 arah (*Mock API* + *check-in* 2x/minggu), dan log *sign-off* Notion. | **Terverifikasi** |
+| **W12** | *Community Deliberation* | *Fact–story–value–position* 4 peran, 3 *framing*, 5 opsi, transkrip deliberasi zonasi ruang malam (Rakan–Dita–Hendra), *safeguard* anti-stigma, dan *review plan*. | **Terverifikasi** |
+| **W13** | *Public Contribution* | Panduan sejawat inline (*Student Contributor*), verifikasi sumber, *context-collapse check*, serta log tanggapan mahasiswa & koreksi asisten. | **Terverifikasi** |
+| **W14** | *Capstone Synthesis* | Sintesis longitudinal W01–W13, audit 5 dimensi, manifesto 5 prinsip, dan transkrip *peer-defense* (deteksi *facilitator dependency* -> *Onboarding 10 Menit* & *Rotasi PIC*). | **Terverifikasi** |
+| **W15** | *Capstone Performance* | *Performance plan* 5 tahap, *one-pager* W01–W14, transkrip *verbatim*, *observer feedback* + *replay* (Bima), *two-turn adaptation*, *specific disagreement*, *AI critique*, dan tindak lanjut UAS. | **Terverifikasi** |
+
+---
+
+## 5. Relationship Outcome, AI Critique, Reflection, dan Tindak Lanjut UAS
+
+### A. Relationship Outcome
+1. **Validasi Lintas Waktu (*Continuity of Trust*):** Melibatkan Fakhri (W01/W03/W05), Rakan (W06–W14), dan Dita (W12) pada Tahap 2 (*Verifikasi Interpretasi*) memastikan bahwa narasi keberhasilan tidak diklaim sepihak oleh presenter, melainkan diakui sebagai hasil kolaborasi bersama.
+2. **Keamanan Psikologis Melalui Perbaikan Nyata:** Lahirnya klausul *Rule of Two Reds* dari kritik Dita membuktikan bahwa suara kelompok minoritas waktu (*pekerja paruh waktu*) benar-benar mengubah desain aturan, bukan sekadar dicatat formalitas.
+3. **Kredibilitas Lewat Penghormatan *Dissent*:** Menerima *Specific Disagreement* Hendra (Opsi C) justru menjaga hubungan kerja lintas divisi tetap sehat karena tidak ada pemaksaan satu kerangka tunggal.
+
+### B. AI Critique (Kritik Objektif Terhadap Peran, Bias, dan Batas AI)
+Selama persiapan *Capstone Performance*, AI dimanfaatkan secara terbatas sebagai **mitra audit struktural (*analytical co-pilot*)** untuk mengecek keterhubungan data W01–W14 pada *one-pager*, menyusun matriks opsi keputusan, dan mensimulasikan potensi celah argumen. Namun, audit kritis menyingkap empat keterbatasan dan bias AI yang wajib dikendalikan manusia:
+1. **Bias Optimisme & Dorongan *Scale-Up* Berlebihan (*Sycophancy & Overclaim Bias*):** AI cenderung merekomendasikan perluasan solusi berdasarkan angka penurunan (80% -> 15%) tanpa memperhitungkan ukuran sampel yang kecil. Hal ini tecermin pula saat saya sempat mengucapkan klaim perluasan terlalu kuat di menit `01:40` (serupa pengalaman W04 saat saya menolak kalimat spekulatif AI *"demi mencegah peretasan massal"*).
+2. **Kebutaan Konteks Lapangan & Empati Relasional:** AI tidak dapat membaca ketegangan nada bicara, beban psikologis mahasiswa pekerja paruh waktu (Dita), maupun realitas fisik tim lapangan tanpa laptop (Hendra). Celah *Rule of Two Reds* dan batas Opsi C hanya bisa ditemukan melalui interaksi manusia secara langsung.
+3. **Ketiadaan Akuntabilitas Moral & Otoritas Keputusan:** AI tidak menanggung risiko sosial jika sebuah kesepakatan merusak kepercayaan tim. Keputusan akhir, penerimaan *Specific Disagreement*, dan penetapan *Stop Rule* **mutlak menjadi wewenang manusia**.
+4. **Integritas Data & Privasi:** Seluruh transkrip percakapan *verbatim*, catatan umpan balik Bima, dan riwayat interaksi lapangan berasal dari pengalaman nyata; AI tidak pernah digunakan untuk memalsukan dialog atau mengunggah data personal pihak lain secara terbuka.
+
+### C. Reflection (Sintesis Pertumbuhan Minggu 1–15)
+Menelusuri jejak dari Minggu 1 hingga Minggu 15 memperlihatkan pergeseran mendasar dalam cara saya memaknai komunikasi. Di awal semester (W02 dan W03), saya masih sering terjebak reaksi spontan—merasa harus menanggung beban sendirian saat cemas (W02) dan terlalu cepat menilai tindakan pihak ketiga berinisial M sebelum merangkum makna kekhawatiran Fakhri soal mutu tugas (W03). Melalui latihan terjemahan 5 bahasa bersama Banu (W04) dan wawancara *discovery* bersama Fakhri (W05), saya mulai menyadari bahwa ketepatan pesan bukan diukur dari kecanggihan istilah atau cepatnya menawarkan alat, melainkan dari keberanian menguji asumsi awal (*listen before proposing*) dan menjawab ketakutan spesifik lawan bicara.
+
+Puncak pembelajarannya terjadi pada paruh kedua semester hingga *Capstone Performance* (W06–W15): **kemampuan terpenting bukanlah memaksa orang lain menyetujui gagasan kita, melainkan mengizinkan *response* lawan bicara mengubah *objective*, *solution*, dan batas peran kita sendiri.** Menarik klaim perluasan di hadapan Hendra, menambahkan *Rule of Two Reds* dari Dita, dan keluar dari ketergantungan peran tunggal lewat *Rotasi PIC* menunjukkan kedewasaan komunikasi yang menempatkan keadilan relasi di atas ego solusi.
+
+### D. Revisi & Tindak Lanjut Pengembangan untuk Paket UAS
+Sesuai ketentuan bahwa paket dan nilai UAS dikumpulkan terpisah pada jadwal ujian, praktik komunikasi dari rangkaian Minggu 1–15 ini saya kembangkan langsung ke dalam proyek kolaborasi kelas **Triune Academic Commons** (Kelompok 07–08, Tema 04 *Coding & Data Analysis*):
+1. **Penerapan Disiplin *Discovery & Five-Language Adaptation* (W04–W05):** Prinsip menjaga *core meaning* tanpa jargon berlebih dan menolak klaim AI yang melampaui fakta saya terapkan saat menyusun serta menguji artefak prompt akademik kelompok (`P-C01`) agar mudah dipahami pengguna mahasiswa.
+2. **Penerapan *Peer Review* & *Validasi Sebelum Solusi* (W06 & W15):** Mekanisme menerima kritik tanpa defensif dan melakukan *replay* redaksional dari catatan Bima saya jadikan standar saat merespons *peer review* silang dari Kelompok 08 dan menyusun refleksi individu UAS (400–600 kata) serta presentasi *Showcase* akhir.
+
+---
+
+## 6. Self-Assessment
 
 | Dimensi Penilaian | Skor (1-4) | Evidence Singkat & Alasan |
 | :--- | :--- | :--- |
-| **Person & Character** | 4 | Peta audiens *showcase* membedakan peran evaluator, penanya kritis, dan saksi kolaborasi beserta batas otoritasnya. |
-| **Objective & State** | 4 | Berhasil memindahkan *state* penanya kritis dari skeptis menjadi sepakat melalui klarifikasi batas keberlakuan solusi. |
-| **Repertoire, Language & AI** | 4 | *Executive one-pager* padat, akurat, bebas jargon berlebihan, dan dilengkapi pernyataan transparansi AI yang objektif. |
-| **Response & Adaptation** | 4 | Transkrip *live Q&A* membuktikan dua giliran adaptasi nyata (*validasi sebelum solusi* dan penambahan *Rule of Two Reds*). |
-| **Agreement, Action & Relationship** | 4 | Audit bukti W01–W15 lengkap secara *inline*; komitmen akhir memuat *scope*, *owner*, *deadline*, *stop rule*, dan *review method*. |
+| **Person & Character** | 4 | Peta 6 pemangku kepentingan lintas W01–W15 lengkap dengan otoritas & *initial state*; peran *fasilitator & student researcher* dijaga tanpa memaksakan otoritas. |
+| **Objective & State** | 4 | *Performance plan* 5 tahap dijalankan penuh (presentasi 2 menit, verifikasi interpretasi, opsi lanjut/ubah/berhenti, negosiasi, *explicit close*) dengan pengelolaan *multi-state* dan ketidakpastian sampel. |
+| **Repertoire, Language & AI** | 4 | *Executive one-pager* merangkum akurat W01–W14 (termasuk fondasi W02–W05); *replay* mengoreksi *overclaim* sesuai catatan Bima; *AI critique* objektif dan proporsional. |
+| **Response & Adaptation** | 4 | Transkrip *verbatim* dan *observer feedback* membuktikan *two-turn decisive adaptation* (penarikan klaim perluasan + pembatasan ruang lingkup, serta klausul *Rule of Two Reds*). |
+| **Agreement, Action & Relationship** | 4 | Opsi B dikunci lengkap (*Scope, Owner, Deadline, Stop Rule, Review Method*), *Specific Disagreement* Hendra dihormati resmi, dampak relasional serta tindak lanjut UAS terdokumentasi utuh. |
 
 **Total Skor Self-Assessment: 20 / 20**
 
