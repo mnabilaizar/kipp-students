@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -261,7 +290,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Paket UAS KIPP 2026 — Tema 04: Coding &amp; Data Analysis</span></a>
   </div>
 </li>
     </ul>
@@ -295,37 +324,54 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/01-penugasan-kontribusi.html">Contoh</a></p>
-<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> [Isi].</p>
+<p><strong>Tim, tema, periode dan tautan repo resmi:</strong> Tim 07 (berpasangan dengan Tim 08) · Tema 04: <em>Coding &amp; Data Analysis</em> (<em>Coding &amp; Data Agent</em>) · Periode UAS KIPP 2026 · Repo resmi: <a href="https://github.com/azral1962/kipp-triune-academic-commons">azral1962/kipp-triune-academic-commons</a> (repo kerja tim: <code>Fkkhrri/uas-kipp-triune-academic-commons</code>).</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-<col style="width: 20%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>ID artefak / alur belajar</th>
-<th>Kebutuhan pengguna dan bukti discovery</th>
-<th>Penulis/peran tiap anggota</th>
-<th>Issue dan PR</th>
-<th>Status</th>
+<th style="text-align: left;">ID artefak / alur belajar</th>
+<th style="text-align: left;">Kebutuhan pengguna dan bukti discovery</th>
+<th style="text-align: left;">Penulis/peran tiap anggota</th>
+<th style="text-align: left;">Issue dan PR</th>
+<th style="text-align: left;">Status</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>[Isi]</td>
-<td>[Ringkas temuan minimal 3 calon pengguna per tim]</td>
-<td>[Isi]</td>
-<td>[Tautkan]</td>
-<td>[Isi status dan kendala]</td>
+<td style="text-align: left;"><strong>K-C01 (<code>04.01.01</code>)</strong> — Artefak <em>Knowledge</em> Tema 04 (Topik <code>01</code>)</td>
+<td style="text-align: left;">Mahasiswa pemula membutuhkan pemahaman terstruktur mengenai konsep dasar pemrograman Python/Pandas dan kriteria validitas data akademik sebelum menulis skrip pembersihan.</td>
+<td style="text-align: left;"><strong>Ragawa Bhramastya Aquila S (<code>18225037</code>):</strong> Menyusun materi konsep inti pemrograman dan validasi data akademik pada jalur <em>Learning by Teaching</em>.</td>
+<td style="text-align: left;">Terintegrasi pada paket Tema 04 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>)</td>
+<td style="text-align: left;"><strong><code>Merged</code> ke <code>main</code> (2026-12-07)</strong> — Bagian dari bundel integrasi Tema 04.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>S-C01 (<code>04.02.01</code>)</strong> — Artefak <em>Skills</em> Tema 04 (Topik <code>02</code>)</td>
+<td style="text-align: left;">Pengguna membutuhkan panduan praktik langkah demi langkah untuk menjalankan <em>profiling</em>, pembersihan data kotor, dan verifikasi keluaran di notebook secara reproduksibel.</td>
+<td style="text-align: left;"><strong>Maximillian Jose Andreas A (<code>18225023</code>):</strong> Mendokumentasikan praktik pengerjaan kode dan verifikasi data pada jalur <em>Learning by Doing</em>.</td>
+<td style="text-align: left;">Terintegrasi pada paket Tema 04 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>)</td>
+<td style="text-align: left;"><strong><code>Merged</code> ke <code>main</code> (2026-12-07)</strong> — Bagian dari bundel integrasi Tema 04.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>P-C01 (<code>04.03.01</code>)</strong> — <em>Code &amp; Data Analysis Assistant</em> (<em>Prompt</em>, Topik <code>03</code>)</td>
+<td style="text-align: left;">Dari identifikasi kebutuhan pengguna pada alur analisis data, mahasiswa kesulitan menyusun prompt pemrograman terstruktur dan sering langsung menerima keluaran AI tanpa mendeteksi anomali domain (misalnya <code>IPK &gt; 4.00</code> dan desimal koma).</td>
+<td style="text-align: left;"><strong>Muhammad Nabil Aizar Ramadhan (<code>18225087</code>):</strong> Merancang templat prompt 6-komponen (<em>Role, Context, Task, Constraints, Output Format, Verification Criteria</em>), menguji pada <code>datasets/04_akademik_survei_kotor.csv</code> (<code>v0.1</code> <span class="math inline">\(\to\)</span> <code>v0.2</code>), dan menerapkan saran <em>review</em> Tim 08.</td>
+<td style="text-align: left;"><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> (branch <code>tim-07/04-03-01-prompt</code>, terhubung ke <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>)</td>
+<td style="text-align: left;"><strong><code>Merged</code> ke <code>main</code> (2026-12-07)</strong> — <em>Approved</em> oleh Tim 08 (<code>@lvdis29</code>, <code>2026-12-05</code>); revisi <em>snippet</em> audit telah diterapkan.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>C-C01 (<code>04.04.01</code>)</strong> — <em>Learning Path</em> &amp; Studi Kasus PUDAL Tema 04 (<em>Analisis dataset akademik dengan verifikasi</em>)</td>
+<td style="text-align: left;">Pengguna membutuhkan alur belajar utuh berbasis siklus PUDAL (<em>Perceive–Understand–Decide–Act–Learn</em>) yang memadukan konsep, praktik kode, dan prompt AI pada kasus dataset survei kotor bersama.</td>
+<td style="text-align: left;"><strong>Fakhri Athallah Dwi Andeo (<code>18225029</code> — Leader <code>L/C</code>)</strong> &amp; <strong>Azka Fathiyya Haryadi (<code>18225041</code> — Kasus <code>C</code>)</strong> bersama Tim 08 (<strong>Eka Suci Ramadhani <code>18225063</code></strong> &amp; <strong>Muhammad Faisal Ramadhan <code>18225085</code></strong>): Menyusun <code>/learning-path</code> dan studi kasus gabungan Tema 04.</td>
+<td style="text-align: left;"><a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a></td>
+<td style="text-align: left;"><strong><code>Merged</code> ke <code>main</code> (2026-12-07)</strong> — Terhubung langsung dengan artefak pada PR <code>#20</code>.</td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.</p>
+<section id="ringkasan-bagian-yang-saya-kerjakan-muhammad-nabil-aizar-ramadhan-18225087" class="level4">
+<h4 class="anchored" data-anchor-id="ringkasan-bagian-yang-saya-kerjakan-muhammad-nabil-aizar-ramadhan-18225087">Ringkasan Bagian yang Saya Kerjakan (Muhammad Nabil Aizar Ramadhan — 18225087)</h4>
+<p>Saya bertanggung jawab penuh atas perancangan, pengujian, dan dokumentasi artefak prompt <strong>P-C01 (<code>04.03.01</code>)</strong> pada berkas <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code>. Kontribusi yang dapat diperiksa pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> meliputi penyusunan struktur prompt 6-komponen, pengujian empiris dua skenario terhadap <code>datasets/04_akademik_survei_kotor.csv</code> (kasus normal vs kasus jebakan <code>IPK &gt; 4.00</code> dan desimal koma), pencatatan perbaikan <code>v0.1</code> <span class="math inline">\(\to\)</span> <code>v0.2</code>, serta penambahan <em>snippet</em> perbandingan kode dan log audit setelah PR <code>#20</code> disetujui (<em>Approved</em>) oleh <em>reviewer</em> Tim 08 (<code>@lvdis29</code>) hingga resmi tergabung (<em>merged</em>) ke cabang <code>main</code>.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

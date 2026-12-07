@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Muhammad Nabil Aizar Ramadhan">
+<meta name="keywords" content="Prompt Engineering, Verifikasi Data Akademik, Pesan TAIDA, Problem Kontribusi, Triune Intelligence, PUDAL">
+
+<title>Menutup Celah Verifikasi Data pada Asisten AI Akademik melalui Arsitektur Prompt 6-Komponen (P-C01) – Portfolio KIPP-2</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../../assets/logo.png" rel="icon" type="image/png">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-569725e5e684e37541ceea1e82e1d97b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Tidak ada hasil",
+    "search-matching-documents-text": "dokumen cocok",
+    "search-copy-link-title": "Salin tautan untuk mencari",
+    "search-hide-matches-text": "Sembunyikan kecocokan lainnya",
+    "search-more-match-text": "kecocokan lainnya di dokumen ini",
+    "search-more-matches-text": "kecocokan lainnya di dokumen ini",
+    "search-clear-button-title": "Hapus",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Batal",
+    "search-submit-button-title": "Kirim",
+    "search-label": "Mencari"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<script src="../../site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="../../site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="../../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+</head>
+
+<body class="nav-sidebar docked nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Situs web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../../assets/logo.png" alt="" class="navbar-logo light-content">
+    <img src="../../assets/logo.png" alt="" class="navbar-logo dark-content">
+    </a>
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Portfolio KIPP-2</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Alihkan navigasi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../index.html"> 
+<span class="menu-text">Beranda</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../course/index.html"> 
+<span class="menu-text">Perkuliahan</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link active" href="../../portfolio/index.html" aria-current="page"> 
+<span class="menu-text">Portfolio</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../examples/index.html"> 
+<span class="menu-text">Contoh</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../lk/index.html"> 
+<span class="menu-text">Lembar Kerja</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../slides.html"> 
+<span class="menu-text">Slide</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../slides-pdf/index.html"> 
+<span class="menu-text">Slide PDF</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../assessment/index.html"> 
+<span class="menu-text">Assessment</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html"> 
+<span class="menu-text">Profil</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Mencari"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <nav class="quarto-secondary-nav" aria-label="Bilah alat">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Alihkan bilah sisi" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="Jalur"><ol class="breadcrumb"><li class="breadcrumb-item">Menutup Celah Verifikasi Data pada Asisten AI Akademik melalui Arsitektur Prompt 6-Komponen (P-C01)</li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto" aria-label="Seksi">
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Indeks Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Character Map &amp; Foundation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Intra-Self Communication Journal</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Relationship Conversation</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Five-Language Translation Portfolio — Pemeliharaan Server Basis Data</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Professional Discovery Interview</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Target–Attention Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Problem–Solution Interest Pitch</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Portfolio Minggu 8 — UTS KIPP</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-09.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Desire-State Communication</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-10.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Action &amp; Agreement Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-11.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Multi-Person Negotiation Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-12.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Community Communication Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-13.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Public Contribution Challenge</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-14.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Capstone Integration &amp; Communication Synthesis</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/week-15.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Capstone Performance Portfolio</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Paket UAS KIPP 2026 — Tema 04: Coding &amp; Data Analysis</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Daftar Isi</h2>
+   
+  <ul>
+  <li><a href="#pendahuluan" id="toc-pendahuluan" class="nav-link active" data-scroll-target="#pendahuluan"><span class="header-section-number">1</span> Pendahuluan</a>
+  <ul class="collapse">
+  <li><a href="#latar-belakang-dan-identifikasi-problem-kontribusi" id="toc-latar-belakang-dan-identifikasi-problem-kontribusi" class="nav-link" data-scroll-target="#latar-belakang-dan-identifikasi-problem-kontribusi"><span class="header-section-number">1.1</span> Latar Belakang dan Identifikasi <em>Problem Kontribusi</em></a></li>
+  <li><a href="#tujuan-dan-cakupan-kontribusi" id="toc-tujuan-dan-cakupan-kontribusi" class="nav-link" data-scroll-target="#tujuan-dan-cakupan-kontribusi"><span class="header-section-number">1.2</span> Tujuan dan Cakupan Kontribusi</a></li>
+  </ul></li>
+  <li><a href="#landasan-konseptual" id="toc-landasan-konseptual" class="nav-link" data-scroll-target="#landasan-konseptual"><span class="header-section-number">2</span> Landasan Konseptual</a>
+  <ul class="collapse">
+  <li><a href="#kerangka-pesan-taida-pada-lapisan-problem-kontribusi" id="toc-kerangka-pesan-taida-pada-lapisan-problem-kontribusi" class="nav-link" data-scroll-target="#kerangka-pesan-taida-pada-lapisan-problem-kontribusi"><span class="header-section-number">2.1</span> Kerangka Pesan TAIDA pada Lapisan <em>Problem Kontribusi</em></a></li>
+  <li><a href="#underspecified-prompting-dan-kegagalan-senyap-pembersihan-data" id="toc-underspecified-prompting-dan-kegagalan-senyap-pembersihan-data" class="nav-link" data-scroll-target="#underspecified-prompting-dan-kegagalan-senyap-pembersihan-data"><span class="header-section-number">2.2</span> <em>Underspecified Prompting</em> dan Kegagalan Senyap Pembersihan Data</a></li>
+  <li><a href="#keterpaduan-siklus-pudal-dan-triune-intelligence" id="toc-keterpaduan-siklus-pudal-dan-triune-intelligence" class="nav-link" data-scroll-target="#keterpaduan-siklus-pudal-dan-triune-intelligence"><span class="header-section-number">2.3</span> Keterpaduan Siklus PUDAL dan <em>Triune Intelligence</em></a></li>
+  </ul></li>
+  <li><a href="#metodologi-perancangan-dan-protokol-pengujian" id="toc-metodologi-perancangan-dan-protokol-pengujian" class="nav-link" data-scroll-target="#metodologi-perancangan-dan-protokol-pengujian"><span class="header-section-number">3</span> Metodologi Perancangan dan Protokol Pengujian</a>
+  <ul class="collapse">
+  <li><a href="#arsitektur-prompt-6-komponen-p-c01-v0.2" id="toc-arsitektur-prompt-6-komponen-p-c01-v0.2" class="nav-link" data-scroll-target="#arsitektur-prompt-6-komponen-p-c01-v0.2"><span class="header-section-number">3.1</span> Arsitektur Prompt 6-Komponen (<code>P-C01 v0.2</code>)</a></li>
+  <li><a href="#spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" id="toc-spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" class="nav-link" data-scroll-target="#spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi"><span class="header-section-number">3.2</span> Spesifikasi Dataset Uji Bersama dan Protokol Evaluasi</a></li>
+  </ul></li>
+  <li><a href="#hasil-pengujian-empiris-dan-pembahasan" id="toc-hasil-pengujian-empiris-dan-pembahasan" class="nav-link" data-scroll-target="#hasil-pengujian-empiris-dan-pembahasan"><span class="header-section-number">4</span> Hasil Pengujian Empiris dan Pembahasan</a>
+  <ul class="collapse">
+  <li><a href="#perbandingan-kuantitatif-v0.1-vs-v0.2" id="toc-perbandingan-kuantitatif-v0.1-vs-v0.2" class="nav-link" data-scroll-target="#perbandingan-kuantitatif-v0.1-vs-v0.2"><span class="header-section-number">4.1</span> Perbandingan Kuantitatif <code>v0.1</code> vs <code>v0.2</code></a></li>
+  <li><a href="#analisis-mekanisme-teknis-dan-bukti-kode-verbatim" id="toc-analisis-mekanisme-teknis-dan-bukti-kode-verbatim" class="nav-link" data-scroll-target="#analisis-mekanisme-teknis-dan-bukti-kode-verbatim"><span class="header-section-number">4.2</span> Analisis Mekanisme Teknis dan Bukti Kode Verbatim</a></li>
+  <li><a href="#implikasi-terhadap-validitas-statistik-lanjutan" id="toc-implikasi-terhadap-validitas-statistik-lanjutan" class="nav-link" data-scroll-target="#implikasi-terhadap-validitas-statistik-lanjutan"><span class="header-section-number">4.3</span> Implikasi terhadap Validitas Statistik Lanjutan</a></li>
+  </ul></li>
+  <li><a href="#validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai" id="toc-validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai" class="nav-link" data-scroll-target="#validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai"><span class="header-section-number">5</span> Validasi Lintas Tim, Integrasi Ekosistem, dan Integritas AI</a>
+  <ul class="collapse">
+  <li><a href="#bukti-peer-review-lintas-tim-tim-08-ke-tim-07" id="toc-bukti-peer-review-lintas-tim-tim-08-ke-tim-07" class="nav-link" data-scroll-target="#bukti-peer-review-lintas-tim-tim-08-ke-tim-07"><span class="header-section-number">5.1</span> Bukti <em>Peer Review</em> Lintas Tim (<code>Tim 08</code> ke <code>Tim 07</code>)</a></li>
+  <li><a href="#pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai" id="toc-pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai" class="nav-link" data-scroll-target="#pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai"><span class="header-section-number">5.2</span> Pembagian Peran Kolaboratif dan Transparansi Penggunaan AI</a></li>
+  </ul></li>
+  <li><a href="#batasan-kontribusi-dan-aturan-berhenti-stop-rule" id="toc-batasan-kontribusi-dan-aturan-berhenti-stop-rule" class="nav-link" data-scroll-target="#batasan-kontribusi-dan-aturan-berhenti-stop-rule"><span class="header-section-number">6</span> Batasan Kontribusi dan Aturan Berhenti (<em>Stop Rule</em>)</a></li>
+  <li><a href="#kesimpulan" id="toc-kesimpulan" class="nav-link" data-scroll-target="#kesimpulan"><span class="header-section-number">7</span> Kesimpulan</a></li>
+  <li><a href="#daftar-pustaka" id="toc-daftar-pustaka" class="nav-link" data-scroll-target="#daftar-pustaka">Daftar Pustaka</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Menutup Celah Verifikasi Data pada Asisten AI Akademik melalui Arsitektur Prompt 6-Komponen (P-C01)</h1>
+<p class="subtitle lead">Makalah Pesan TAIDA (Fokus: Problem Kontribusi) — Tema 04: Coding &amp; Data Analysis</p>
+</div>
+
+
+<div class="quarto-title-meta-author">
+  <div class="quarto-title-meta-heading">Penulis</div>
+  <div class="quarto-title-meta-heading">Afiliasi</div>
+  
+    <div class="quarto-title-meta-contents">
+    <p class="author">Muhammad Nabil Aizar Ramadhan </p>
+  </div>
+  <div class="quarto-title-meta-contents">
+        <p class="affiliation">
+            NIM 18225087 · Tim 07 (Mitra: Tim 08) · UAS KIPP 2026
+          </p>
+      </div>
+  </div>
+
+<div class="quarto-title-meta">
+
+      
+    <div>
+    <div class="quarto-title-meta-heading">Diterbitkan</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">7 Desember 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+<div>
+  <div class="abstract">
+    <div class="block-title">Abstrak</div>
+    <p>Penggunaan model bahasa besar (<em>Large Language Models</em>) untuk membantu mahasiswa membersihkan data survei akademik kerap menghasilkan skrip Python yang berjalan mulus tanpa galat sintaksis, tetapi merusak integritas statistik secara diam-diam. Dalam pengembangan portal terbuka <em>KIPP Triune Academic Commons</em>, ditemukan celah kontribusi berupa ketiadaan templat prompt pembersihan data akademik yang bersifat non-destruktif, mengenali format angka desimal lokal, serta mengunci verifikasi otomatis sebelum analisis lanjutan. Makalah ini mendokumentasikan perancangan, implementasi, dan evaluasi artefak <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>) menggunakan arsitektur prompt 6-komponen (<em>Role, Context, Task, Constraints, Output Format,</em> dan <em>Verification Criteria</em>) dalam kerangka komunikasi Pesan TAIDA dengan fokus <em>Problem Kontribusi</em>. Pengujian empiris pada dataset bersama <code>datasets/04_akademik_survei_kotor.csv</code> (<code>150</code> baris sintetis anonim; <code>142</code> mahasiswa unik) menunjukkan bahwa prompt bebas (<code>v0.1</code>) menghapus 44 mahasiswa sah (<code>31%</code> sampel) akibat tanda desimal koma (<code>"3,07"</code>) yang diikuti pemanggilan <code>df.dropna()</code>, meloloskan 3 <em>near-duplicate</em>, serta membiarkan 8 anomali domain (<code>IPK</code> hingga <code>4.78</code> dan <code>Kehadiran_Persen</code> hingga <code>122.0%</code>) masuk ke perhitungan statistik (<code>IPK_std = 0.573</code>). Sebaliknya, templat <code>P-C01 v0.2</code> mempertahankan <code>142/142</code> mahasiswa unik (<code>100%</code>), membuang tepat 8 baris duplikat melalui kunci primer <code>NIM</code>, mengkarantina <code>8/8</code> anomali domain sebelum imputasi median (<code>IPK_max = 3.98</code>; <code>IPK_std = 0.374</code>), dan lulus <code>6/6</code> pernyataan <code>assert</code> <em>fail-fast</em>. Artefak telah disetujui (<em>Approved</em>) melalui <em>peer review</em> lintas tim oleh Tim 08 (<code>@lvdis29</code>) dan resmi tergabung (<em>merged</em>) ke cabang <code>main</code> repositori kelas melalui PR <code>#20</code> dan PR <code>#16</code>, dilengkapi batasan metodologis serta aturan berhenti (<em>stop rule</em>) penghentian imputasi otomatis apabila proporsi data kosong atau anomali melampaui <code>15–20%</code>.</p>
+  </div>
+</div>
+
+<div>
+  <div class="keywords">
+    <div class="block-title">Kata kunci</div>
+    <p>Prompt Engineering, Verifikasi Data Akademik, Pesan TAIDA, Problem Kontribusi, Triune Intelligence, PUDAL</p>
+  </div>
+</div>
+
+</header>
+
+
+<p><a href="../../portfolio/UAS/index.html">Kembali ke Indeks UAS</a> · <a href="../../portfolio/UAS/slides-p-c01.html">Buka Slide Deck RevealJS (<code>slides-p-c01.qmd</code>)</a> · <a href="bukti/README.md">Indeks Bukti (<code>bukti/README.md</code>)</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20 (Merged)</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16 (Merged)</a></p>
+<section id="pendahuluan" class="level2" data-number="1">
+<h2 data-number="1" class="anchored" data-anchor-id="pendahuluan"><span class="header-section-number">1</span> Pendahuluan</h2>
+<section id="latar-belakang-dan-identifikasi-problem-kontribusi" class="level3" data-number="1.1">
+<h3 data-number="1.1" class="anchored" data-anchor-id="latar-belakang-dan-identifikasi-problem-kontribusi"><span class="header-section-number">1.1</span> Latar Belakang dan Identifikasi <em>Problem Kontribusi</em></h3>
+<p>Adopsi asisten berbasis <em>Large Language Models</em> (LLM) dalam mata kuliah pemrograman dan analisis data telah mengubah cara mahasiswa menyusun skrip pengolahan data menggunakan Python (<code>pandas</code> dan <code>numpy</code>). Di satu sisi, LLM mempercepat pembuatan prototipe kode pembersihan data (<em>data cleaning</em>). Di sisi lain, praktik penggunaan instruksi bebas (<em>free-form prompting</em>)—seperti sekadar meminta model “bersihkan berkas CSV ini agar siap dianalisis”—sering melahirkan ilusi keberhasilan komputasional. Skrip yang dihasilkan memang berjalan sampai selesai tanpa memunculkan pesan galat sintaksis (<em>syntax error</em>), namun secara diam-diam menghapus observasi yang sebenarnya sah atau membiarkan nilai mustahil masuk ke dalam perhitungan statistik deskriptif dan inferensial.</p>
+<p>Dalam pengembangan proyek terbuka kelas <em>KIPP Triune Academic Commons</em> (<code>azral1962/kipp-triune-academic-commons</code>) pada <strong>Tema 04 (<em>Coding &amp; Data Analysis</em>)</strong>, analisis kebutuhan awal memperlihatkan celah kontribusi yang nyata. Meskipun ekosistem materi Tema 04 telah merencanakan modul pemahaman konsep (<code>K-C01</code>) dan panduan praktik notebook (<code>S-C01</code>), belum tersedia templat prompt terstandar di repositori kelas yang secara khusus mengendalikan asisten AI agar bersifat non-destruktif, peka terhadap konvensi angka desimal koma lokal di Indonesia, serta memaksa adanya gerbang verifikasi otomatis sebelum data diteruskan ke tahap pemodelan statistik. Ketiadaan templat semacam ini menempatkan mahasiswa pemula pada risiko tinggi mengalami <em>automation bias</em>, yaitu kecenderungan menerima keluaran kode AI begitu saja hanya karena kode tersebut berhasil dieksekusi.</p>
+</section>
+<section id="tujuan-dan-cakupan-kontribusi" class="level3" data-number="1.2">
+<h3 data-number="1.2" class="anchored" data-anchor-id="tujuan-dan-cakupan-kontribusi"><span class="header-section-number">1.2</span> Tujuan dan Cakupan Kontribusi</h3>
+<p>Makalah ini mendokumentasikan perancangan, implementasi, pengujian empiris, dan validasi lintas tim atas artefak <strong><code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>)</strong> yang tersimpan pada berkas <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code>. Secara spesifik, kontribusi yang dibahas dalam makalah ini bertujuan untuk:</p>
+<ol type="1">
+<li>Merumuskan celah verifikasi data pada asisten AI pemrograman akademik ke dalam struktur komunikasi <strong>Pesan TAIDA</strong> dengan fokus lapisan <strong>c.&nbsp;Problem Kontribusi</strong>.</li>
+<li>Merancang arsitektur prompt 6-komponen (<code>P-C01 v0.2</code>) yang mengunci urutan pemrosesan data secara deterministik dan menutup ruang penghapusan sampel secara global.</li>
+<li>Membuktikan efektivitas arsitektur tersebut secara kuantitatif dan reproduksibel terhadap dataset survei kotor bersama (<code>datasets/04_akademik_survei_kotor.csv</code>) dibandingkan dengan pendekatan prompt bebas (<code>v0.1</code>).</li>
+<li>Mendokumentasikan integrasi artefak dalam siklus <strong>PUDAL</strong> (<em>Perceive–Understand–Decide–Act–Learn</em>) bersama Tim 07 dan Tim 08, catatan <em>peer review</em> lintas tim, serta batas keberlakuan (<em>stop rule</em>) secara transparan.</li>
+</ol>
+</section>
+</section>
+<section id="landasan-konseptual" class="level2" data-number="2">
+<h2 data-number="2" class="anchored" data-anchor-id="landasan-konseptual"><span class="header-section-number">2</span> Landasan Konseptual</h2>
+<section id="kerangka-pesan-taida-pada-lapisan-problem-kontribusi" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="kerangka-pesan-taida-pada-lapisan-problem-kontribusi"><span class="header-section-number">2.1</span> Kerangka Pesan TAIDA pada Lapisan <em>Problem Kontribusi</em></h3>
+<p>Komunikasi publik dan akademik yang bertanggung jawab menuntut kejelasan sasaran, bukti yang dapat diuji, serta kejujuran mengenai batas peran komunikator. Dalam penulisan artefak dan makalah ini, penulis menempatkan diri dalam peran <em>Student Contributor</em>, yakni perancang templat terbuka dan fasilitator pembelajaran yang menyediakan alat uji bagi sesama mahasiswa, bukan otoritas pengambil keputusan metodologis atas riset pengguna.</p>
+<p>Untuk memastikan gagasan rekayasa prompt dapat dipahami dan diadopsi secara praktis tanpa retorika berlebihan, narasi kontribusi <code>P-C01</code> disusun mengikuti lima transisi keadaan dalam <strong>Pesan TAIDA</strong> (<em>Target, Attention, Interest, Desire, Action</em>), sebagaimana dipetakan pada <a href="#tbl-taida" class="quarto-xref">Tabel&nbsp;1</a>.</p>
+<div id="tbl-taida" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-taida-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabel&nbsp;1: Pemetaan Strategi Komunikasi Pesan TAIDA (Fokus: <em>Problem Kontribusi</em>) pada Artefak <code>P-C01</code>
+</figcaption>
+<div aria-describedby="tbl-taida-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tahap TAIDA</th>
+<th style="text-align: left;">Sasaran Keadaan Audiens</th>
+<th style="text-align: left;">Strategi Komunikasi pada Artefak <code>P-C01</code> (<code>04.03.01</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Target (<code>T</code>)</strong></td>
+<td style="text-align: left;">Mahasiswa sarjana dan asisten praktikum pengguna Python (<code>pandas</code>/<code>numpy</code>).</td>
+<td style="text-align: left;">Menyasar kebutuhan spesifik pengolahan data survei dan praktikum akademik yang rawan format kotor lokal.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Attention (<code>A</code>)</strong></td>
+<td style="text-align: left;">Menyadari risiko kegagalan senyap di balik kode AI yang bebas <em>error</em>.</td>
+<td style="text-align: left;">Menyajikan bukti empiris kegagalan baseline <code>v0.1</code>: <strong>44 dari 142 mahasiswa sah (<code>31%</code>) hilang</strong> dan <strong>8 nilai mustahil lolos</strong>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Interest (<code>I</code>)</strong></td>
+<td style="text-align: left;">Memahami akar teknis masalah secara masuk akal.</td>
+<td style="text-align: left;">Menguraikan mekanisme <em>underspecified prompting</em>, yakni konversi numerik dan <code>df.dropna()</code> yang berjalan sebelum normalisasi koma dan karantina domain.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Desire (<code>D</code>)</strong></td>
+<td style="text-align: left;">Melihat kelayakan dan manfaat nyata solusi yang ditawarkan.</td>
+<td style="text-align: left;">Menawarkan arsitektur prompt 6-komponen (<code>v0.2</code>) yang ringan, tanpa biaya API tambahan, menjaga kendali manusia, dan terhubung ke alur PUDAL Tema 04.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Action (<code>A</code>)</strong></td>
+<td style="text-align: left;">Mampu langsung menerapkan langkah verifikasi secara mandiri.</td>
+<td style="text-align: left;">Mengarahkan pengguna menyalin <code>04-03-01-p-c01.qmd</code> dari PR <code>#20</code>, mengisi blok <code>[CONTEXT]</code> tanpa PII, dan menjalankan 6 uji <code>assert</code> lokal.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="underspecified-prompting-dan-kegagalan-senyap-pembersihan-data" class="level3" data-number="2.2">
+<h3 data-number="2.2" class="anchored" data-anchor-id="underspecified-prompting-dan-kegagalan-senyap-pembersihan-data"><span class="header-section-number">2.2</span> <em>Underspecified Prompting</em> dan Kegagalan Senyap Pembersihan Data</h3>
+<p>Dalam pengolahan data tabular menggunakan <code>pandas</code>, kegagalan paling berbahaya bukanlah <em>runtime exception</em> yang langsung menghentikan program, melainkan <em>silent data corruption</em> yang tetap menghasilkan angka rata-rata dan standar deviasi yang tampak sah. Ketika pengguna memberikan prompt yang terlalu umum (<em>underspecified</em>), model bahasa cenderung memilih pola kode terpendek yang paling sering muncul pada korpus pelatihan internasional. Pola tersebut biasanya mengasumsikan pemisah desimal selalu berupa tanda titik (<code>.</code>), tidak memeriksa keunikan kunci primer terhadap kasus <em>near-duplicate</em>, dan menuntaskan nilai kosong dengan perintah <code>df.dropna()</code> secara global. Akibatnya, satu ketidakcocokan format angka lokal pada kolom numerik sudah cukup untuk memicu penghapusan massal terhadap observasi responden yang sebenarnya valid.</p>
+</section>
+<section id="keterpaduan-siklus-pudal-dan-triune-intelligence" class="level3" data-number="2.3">
+<h3 data-number="2.3" class="anchored" data-anchor-id="keterpaduan-siklus-pudal-dan-triune-intelligence"><span class="header-section-number">2.3</span> Keterpaduan Siklus PUDAL dan <em>Triune Intelligence</em></h3>
+<p>Ekosistem <em>KIPP Triune Academic Commons</em> dibangun di atas prinsip <strong><em>Triune Intelligence</em></strong> yang memadukan <strong><em>Individual Intelligence</em> (<code>II</code>)</strong>, <strong><em>Collective Intelligence</em> (<code>CI</code>)</strong>, dan <strong><em>Artificial Intelligence</em> (<code>AI</code>)</strong> ke dalam alur belajar <strong>PUDAL</strong>. Pada Tema 04 (<em>Coding &amp; Data Agent</em>), alur kolaborasi lintas artefak antara Tim 07 dan Tim 08 dirancang sebagai satu rantai kendali mutu yang saling melengkapi (<a href="#fig-pudal" class="quarto-xref">Gambar&nbsp;1</a>):</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div id="fig-pudal" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-fig figure">
+<div aria-describedby="fig-pudal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<div>
+
+</div>
+</div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-pudal-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Gambar&nbsp;1: Posisi artefak P-C01 dalam rantai integrasi siklus PUDAL Tema 04 (Tim 07 dan Tim 08).
+</figcaption>
+</figure>
+</div>
+</div>
+</div>
+<p>Dalam rantai kerja tersebut, <code>P-C01</code> menempati posisi krusial pada tahap <strong>Act</strong> dan <strong>Learn</strong> di sisi hulu pengolahan data. Artefak ini menerima aturan validitas domain dari modul <em>Knowledge</em> (<code>K-C01</code>) dan prosedur praktis dari modul <em>Skills</em> (<code>S-C01</code>), lalu memastikan bahwa dataset mentah telah bersih secara non-destruktif sebelum masuk ke tahap audit interpretasi korelasi dan regresi di sisi hilir (<code>P-C02</code>).</p>
+</section>
+</section>
+<section id="metodologi-perancangan-dan-protokol-pengujian" class="level2" data-number="3">
+<h2 data-number="3" class="anchored" data-anchor-id="metodologi-perancangan-dan-protokol-pengujian"><span class="header-section-number">3</span> Metodologi Perancangan dan Protokol Pengujian</h2>
+<section id="arsitektur-prompt-6-komponen-p-c01-v0.2" class="level3" data-number="3.1">
+<h3 data-number="3.1" class="anchored" data-anchor-id="arsitektur-prompt-6-komponen-p-c01-v0.2"><span class="header-section-number">3.1</span> Arsitektur Prompt 6-Komponen (<code>P-C01 v0.2</code>)</h3>
+<p>Untuk menghilangkan kebebasan destruktif model dalam menentukan urutan operasi pembersihan data, artefak <code>P-C01 v0.2</code> dirancang menggunakan struktur enam komponen baku yang memisahkan instruksi tetap (<em>fixed guardrails</em>) dari parameter skema yang disesuaikan oleh pengguna (<a href="#tbl-komponen" class="quarto-xref">Tabel&nbsp;2</a>).</p>
+<div id="tbl-komponen" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-komponen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabel&nbsp;2: Struktur Arsitektur Prompt 6-Komponen pada Artefak <code>P-C01 v0.2</code>
+</figcaption>
+<div aria-describedby="tbl-komponen-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Komponen</th>
+<th style="text-align: left;">Tujuan Pengendalian</th>
+<th style="text-align: left;">Ketentuan Operasional yang Dikunci</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong><code>[ROLE]</code></strong></td>
+<td style="text-align: left;">Menetapkan perspektif dan standar kehati-hatian AI.</td>
+<td style="text-align: left;">Tutor Pemrograman Python &amp; Auditor Kualitas Data yang non-destruktif dan mengutamakan reproduksibilitas.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong><code>[CONTEXT]</code></strong></td>
+<td style="text-align: left;">Mengikat model pada skema dan aturan domain nyata.</td>
+<td style="text-align: left;">Nama berkas, kolom, kunci primer (<code>NIM</code>), rentang sah (<code>IPK</code> <span class="math inline">\(\in [0.0, 4.0]\)</span>, <code>Kehadiran_Persen</code> <span class="math inline">\(\in [0.0, 100.0]\)</span>), serta larangan data pribadi (<em>PII</em>).</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong><code>[TASK]</code></strong></td>
+<td style="text-align: left;">Memaksa urutan eksekusi deterministik 6 tahap.</td>
+<td style="text-align: left;">(1) <em>Profiling</em> awal, (2) normalisasi koma ke titik, (3) deduplikasi <code>subset=["NIM"]</code>, (4) karantina anomali ke <code>NaN</code>, (5) imputasi median terukur, dan (6) uji <code>assert</code>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong><code>[CONSTRAINTS]</code></strong></td>
+<td style="text-align: left;">Menutup celah kegagalan senyap yang muncul di <code>v0.1</code>.</td>
+<td style="text-align: left;">Larangan keras <code>df.dropna()</code> global pada kolom numerik dan larangan mengarang angka statistik sebelum kode dijalankan di kernel lokal.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong><code>[OUTPUT FORMAT]</code></strong></td>
+<td style="text-align: left;">Menjaga keterbacaan dan kemudahan audit manusia.</td>
+<td style="text-align: left;">Empat bagian wajib: diagnosis risiko data kotor, skrip Python berkomentar, ceklist verifikasi manusia, dan catatan batas teknis.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong><code>[VERIFICATION CRITERIA]</code></strong></td>
+<td style="text-align: left;">Menyediakan gerbang kelulusan otomatis (<em>fail-fast</em>).</td>
+<td style="text-align: left;">Enam pernyataan <code>assert</code> yang menguji jumlah baris unik, keunikan kunci primer, rentang domain, dan ketiadaan <code>NaN</code> pasca-imputasi.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Bentuk utuh templat prompt <code>P-C01 v0.2</code> yang dipublikasikan melalui PR <code>#20</code> dan siap disalin oleh mahasiswa disajikan pada cuplikan berikut:</p>
+<pre class="text"><code>[ROLE]
+Anda adalah Tutor Pemrograman Python dan Auditor Kualitas Data Akademik. Tugas Anda
+adalah membantu menyusun skrip pembersihan data (pandas/numpy) yang non-destruktif,
+transparan, mudah dipahami mahasiswa, dan dapat diverifikasi ulang secara lokal.
+
+[CONTEXT]
+- Berkas data: `datasets/04_akademik_survei_kotor.csv` (data sintetis anonim, bebas PII)
+- Kunci primer entitas: `NIM`
+- Kolom numerik utama dan batas domain sah:
+  * `IPK`: rentang sah [0.0, 4.0] (rawan tanda desimal koma lokal, mis. "3,07")
+  * `Kehadiran_Persen`: rentang sah [0.0, 100.0]
+
+[TASK]
+Susun skrip Python terstruktur yang menjalankan urutan pemrosesan berikut secara ketat:
+1. Lakukan profiling awal (jumlah baris, jumlah NIM unik, tipe data, dan nilai kosong).
+2. Normalisasi tanda desimal koma (`,`) menjadi titik (`.`) sebelum konversi numerik.
+3. Hapus baris duplikat berdasarkan kunci primer `subset=["NIM"]` agar exact duplicate
+   dan near-duplicate tertangani tanpa menghilangkan entitas unik.
+4. Karantina seluruh nilai di luar batas domain sah menjadi `np.nan` (jangan hapus baris).
+5. Lakukan imputasi median terukur pada nilai kosong, dengan catatan penghentian otomatis
+   (stop rule) apabila proporsi data kosong/anomali pada satu kolom melebihi 15-20%.
+6. Tutup skrip dengan blok verifikasi `assert` fail-fast untuk mengunci integritas akhir.
+
+[CONSTRAINTS]
+- DILARANG menggunakan `df.dropna()` secara global yang menghapus baris responden sah.
+- DILARANG mengarang atau menebak hasil statistik/log output sebelum kode dijalankan
+  langsung oleh pengguna di kernel Python lokal.
+- Pertahankan komentar singkat berbahasa Indonesia pada setiap tahapan transformasi.
+
+[OUTPUT FORMAT]
+Sajikan keluaran dalam empat bagian berurutan:
+1. Diagnosis risiko kualitas data pada skema yang diberikan.
+2. Skrip Python lengkap siap jalankan beserta blok `assert`.
+3. Ceklist pemeriksaan manual bagi manusia setelah menjalankan skrip.
+4. Catatan keterbatasan teknis dan kondisi berlakunya stop rule (15-20%).
+
+[VERIFICATION CRITERIA]
+Skrip dinyatakan lulus hanya apabila seluruh 6 pemeriksaan `assert` berikut bernilai True
+setelah dijalankan di komputer lokal:
+1. Jumlah baris akhir tepat sama dengan jumlah `NIM` unik yang teridentifikasi.
+2. Tidak ada duplikasi tersisa pada kolom `NIM` (`df["NIM"].is_unique`).
+3. Tidak ada nilai `IPK` &lt; 0.0 atau &gt; 4.0.
+4. Tidak ada nilai `Kehadiran_Persen` &lt; 0.0 atau &gt; 100.0.
+5. Tidak ada nilai kosong (`NaN`) tersisa pada kolom numerik utama pasca-imputasi.
+6. Ringkasan statistik pasca-pembersihan tercetak jelas untuk audit visual manusia.</code></pre>
+</section>
+<section id="spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi"><span class="header-section-number">3.2</span> Spesifikasi Dataset Uji Bersama dan Protokol Evaluasi</h3>
+<p>Evaluasi empiris dilakukan pada lingkungan kernel lokal <strong>Python <code>3.13.7</code></strong> dengan pustaka <code>pandas</code> dan <code>numpy</code>, mengacu pada alur verifikasi di <code>notebooks/04_02_01_analisis_verifikasi_akademik.ipynb</code>. Dataset uji yang digunakan adalah dataset bersama Tema 04, yakni <code>datasets/04_akademik_survei_kotor.csv</code>, yang berisi <strong><code>150</code> baris</strong> data survei akademik sintetis anonim (berpola <code>NIM 18229xxx</code> sehingga sepenuhnya bebas dari data pribadi/<em>PII</em>) yang merepresentasikan <strong><code>142</code> mahasiswa unik</strong>.</p>
+<p>Untuk menguji ketahanan prompt secara realistis, dataset tersebut memuat empat kategori jebakan kualitas data yang lazim ditemui dalam pengumpulan data mahasiswa di Indonesia:</p>
+<ol type="1">
+<li><strong>Ketidakseragaman Format Desimal Lokal:</strong> Sebanyak <strong><code>21</code> baris</strong> pada kolom <code>IPK</code> dicatat menggunakan tanda desimal koma (misalnya <code>"3,07"</code>), sehingga terbaca sebagai tipe data teks (<em>string/object</em>).</li>
+<li><strong>Duplikasi Entitas Kunci Primer:</strong> Terdapat <strong><code>8</code> baris duplikat <code>NIM</code></strong>, terdiri atas <code>5</code> <em>exact duplicate</em> (seluruh kolom identik) dan <code>3</code> <em>near-duplicate</em> (<code>NIM</code> sama tetapi terdapat variasi kecil pada kolom lain).</li>
+<li><strong>Anomali Domain <code>IPK</code>:</strong> Terdapat <strong><code>4</code> nilai mustahil</strong> di luar rentang <code>[0.0, 4.0]</code>, yaitu <code>4.45</code>, <code>4.32</code>, <code>4.78</code>, dan <code>-0.45</code>.</li>
+<li><strong>Anomali Domain <code>Kehadiran_Persen</code>:</strong> Terdapat <strong><code>4</code> nilai mustahil</strong> di luar rentang <code>[0.0, 100.0]</code>, yaitu <code>115.0</code>, <code>108.5</code>, <code>122.0</code>, dan <code>-12.0</code>.</li>
+</ol>
+<p>Pengujian membandingkan dua skenario secara terkendali: (a) <strong>Baseline (<code>v0.1</code>)</strong>, yakni skrip hasil prompt bebas tanpa pagar enam komponen; dan (b) <strong>Kontribusi (<code>v0.2</code>)</strong>, yakni skrip hasil eksekusi templat <code>P-C01 v0.2</code>. Evaluasi diukur berdasarkan lima metrik objektif: keberhasilan normalisasi desimal koma, ketepatan deduplikasi kunci primer, tingkat retensi sampel mahasiswa unik, rasio karantina anomali domain, dan kelulusan pernyataan <code>assert</code>.</p>
+</section>
+</section>
+<section id="hasil-pengujian-empiris-dan-pembahasan" class="level2" data-number="4">
+<h2 data-number="4" class="anchored" data-anchor-id="hasil-pengujian-empiris-dan-pembahasan"><span class="header-section-number">4</span> Hasil Pengujian Empiris dan Pembahasan</h2>
+<section id="perbandingan-kuantitatif-v0.1-vs-v0.2" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="perbandingan-kuantitatif-v0.1-vs-v0.2"><span class="header-section-number">4.1</span> Perbandingan Kuantitatif <code>v0.1</code> vs <code>v0.2</code></h3>
+<p>Hasil eksekusi komparatif terhadap <code>datasets/04_akademik_survei_kotor.csv</code> memperlihatkan perbedaan integritas data yang tajam antara pendekatan prompt bebas (<code>v0.1</code>) dan arsitektur 6-komponen (<code>v0.2</code>), sebagaimana dirangkum pada <a href="#tbl-hasil" class="quarto-xref">Tabel&nbsp;3</a>.</p>
+<div id="tbl-hasil" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-hasil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabel&nbsp;3: Perbandingan Kuantitatif Hasil Pembersihan Data antara Baseline <code>v0.1</code> dan <code>P-C01 v0.2</code> pada <code>datasets/04_akademik_survei_kotor.csv</code> (<code>n = 150</code> baris; <code>142</code> mahasiswa unik)
+</figcaption>
+<div aria-describedby="tbl-hasil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 22%">
+<col style="width: 27%">
+<col style="width: 27%">
+<col style="width: 22%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Indikator Audit Kualitas Data</th>
+<th style="text-align: center;">Baseline Prompt Bebas (<code>v0.1</code>)</th>
+<th style="text-align: center;">Kontribusi Terstruktur (<code>v0.2</code>)</th>
+<th style="text-align: left;">Dampak terhadap Validitas Analisis</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Penanganan <code>21</code> <code>IPK</code> berkoma (<code>"3,07"</code>)</td>
+<td style="text-align: center;">Gagal (berubah menjadi <code>NaN</code>)</td>
+<td style="text-align: center;">Dinormalisasi <code>"," -&gt; "."</code> sebelum konversi</td>
+<td style="text-align: left;"><code>21</code> observasi mahasiswa berhasil diselamatkan</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Deduplikasi kunci primer <code>NIM</code></td>
+<td style="text-align: center;"><code>drop_duplicates()</code> standar (<code>3</code> <em>near-duplicate</em> lolos)</td>
+<td style="text-align: center;"><code>drop_duplicates(subset=["NIM"])</code></td>
+<td style="text-align: left;">Tepat <code>8</code> duplikat dibuang; <code>142</code> entitas unik</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Retensi sampel mahasiswa unik</td>
+<td style="text-align: center;"><code>98 / 142</code> (<strong>hilang <code>44</code> mahasiswa / <code>31%</code></strong>)</td>
+<td style="text-align: center;"><strong><code>142 / 142</code> (<code>100%</code> utuh)</strong></td>
+<td style="text-align: left;">Menghilangkan bias seleksi akibat penghapusan baris</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Karantina anomali domain (<code>8</code> nilai)</td>
+<td style="text-align: center;"><code>0 / 8</code> tertangkap (<code>IPK_max = 4.78</code>)</td>
+<td style="text-align: center;"><strong><code>8 / 8</code> dikarantina</strong> ke <code>NaN</code> (<code>IPK_max = 3.98</code>)</td>
+<td style="text-align: left;">Distribusi akurat (<code>IPK_std = 0.374</code> vs <code>0.573</code>)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Rentang akhir <code>Kehadiran_Persen</code></td>
+<td style="text-align: center;">Maksimum <code>122.0%</code> tetap lolos</td>
+<td style="text-align: center;">Seluruh baris berada pada <code>[0.0, 100.0]</code></td>
+<td style="text-align: left;">Memenuhi aturan domain akademik secara penuh</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Pengujian otomatis <code>assert</code> <em>fail-fast</em></td>
+<td style="text-align: center;"><code>0</code> (tidak tersedia)</td>
+<td style="text-align: center;"><strong><code>6 / 6</code> pernyataan <code>assert</code> PASS</strong></td>
+<td style="text-align: left;">Menghentikan eksekusi bila aturan dilanggar</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="analisis-mekanisme-teknis-dan-bukti-kode-verbatim" class="level3" data-number="4.2">
+<h3 data-number="4.2" class="anchored" data-anchor-id="analisis-mekanisme-teknis-dan-bukti-kode-verbatim"><span class="header-section-number">4.2</span> Analisis Mekanisme Teknis dan Bukti Kode Verbatim</h3>
+<p>Temuan terpenting dari <a href="#tbl-hasil" class="quarto-xref">Tabel&nbsp;3</a> adalah munculnya dua kerusakan bersamaan pada versi <code>v0.1</code>. Pertama, karena <code>pd.to_numeric(..., errors="coerce")</code> dijalankan sebelum mengganti koma menjadi titik, seluruh <code>21</code> baris <code>IPK</code> berdesimal koma berubah menjadi <code>NaN</code>. Ketika skrip <code>v0.1</code> melanjutkan eksekusi dengan <code>df.dropna()</code>, seluruh baris tersebut bersama baris lain yang memiliki kekosongan parsial ikut terhapus hingga menyisakan hanya <code>98</code> dari <code>142</code> mahasiswa unik—kehilangan sebesar <strong><code>31%</code> ukuran sampel</strong>. Kedua, perintah <code>drop_duplicates()</code> tanpa argumen <code>subset=["NIM"]</code> hanya membuang <code>5</code> <em>exact duplicate</em> dan meloloskan <code>3</code> <em>near-duplicate</em>, sementara ketiadaan filter batas domain menyebabkan nilai mustahil seperti <code>IPK = 4.78</code> dan <code>Kehadiran_Persen = 122.0%</code> bertahan hingga tahap agregasi.</p>
+<p>Sebaliknya, penguncian urutan transformasi pada <code>P-C01 v0.2</code> memastikan setiap baris responden sah dipertahankan dan hanya nilai anomalinya yang dikarantina sebelum imputasi median. Cuplikan kode dan ringkasan log audit berikut merupakan implementasi langsung yang ditambahkan ke <code>04-03-01-p-c01.qmd</code> sebagai bagian dari tindak lanjut <em>peer review</em>:</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># === RINGKASAN LOG PERBANDINGAN v0.1 (DESTRUKTIF) vs v0.2 (NON-DESTRUKTIF) ===</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># [v0.1] df["IPK"] = pd.to_numeric(df["IPK"], errors="coerce") -&gt; df.dropna()</span></span>
+<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a><span class="co">#        Hasil v0.1: 98 baris tersisa (44 responden sah hilang) | IPK_max=4.78 | IPK_std=0.573</span></span>
+<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="co"># [v0.2] Tahap 2-4: Normalisasi koma -&gt; Deduplikasi NIM -&gt; Karantina domain ke NaN</span></span>
+<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>df[<span class="st">"IPK"</span>] <span class="op">=</span> pd.to_numeric(df[<span class="st">"IPK"</span>].astype(<span class="bu">str</span>).<span class="bu">str</span>.replace(<span class="st">","</span>, <span class="st">"."</span>), errors<span class="op">=</span><span class="st">"coerce"</span>)</span>
+<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>df <span class="op">=</span> df.drop_duplicates(subset<span class="op">=</span>[<span class="st">"NIM"</span>]).copy()</span>
+<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>df.loc[(df[<span class="st">"IPK"</span>] <span class="op">&lt;</span> <span class="fl">0.0</span>) <span class="op">|</span> (df[<span class="st">"IPK"</span>] <span class="op">&gt;</span> <span class="fl">4.0</span>), <span class="st">"IPK"</span>] <span class="op">=</span> np.nan</span>
+<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>df.loc[(df[<span class="st">"Kehadiran_Persen"</span>] <span class="op">&lt;</span> <span class="fl">0.0</span>) <span class="op">|</span> (df[<span class="st">"Kehadiran_Persen"</span>] <span class="op">&gt;</span> <span class="fl">100.0</span>), <span class="st">"Kehadiran_Persen"</span>] <span class="op">=</span> np.nan</span>
+<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co"># [v0.2] Tahap 5-6: Imputasi median terukur &amp; 6 pernyataan assert fail-fast</span></span>
+<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> col <span class="kw">in</span> [<span class="st">"IPK"</span>, <span class="st">"Kehadiran_Persen"</span>]:</span>
+<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a>    df[col] <span class="op">=</span> df[col].fillna(df[col].median())</span>
+<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> <span class="bu">len</span>(df) <span class="op">==</span> <span class="dv">142</span> <span class="kw">and</span> df[<span class="st">"NIM"</span>].is_unique</span>
+<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> df[<span class="st">"IPK"</span>].between(<span class="fl">0.0</span>, <span class="fl">4.0</span>).<span class="bu">all</span>()</span>
+<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> df[<span class="st">"Kehadiran_Persen"</span>].between(<span class="fl">0.0</span>, <span class="fl">100.0</span>).<span class="bu">all</span>()</span>
+<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a><span class="cf">assert</span> df[[<span class="st">"IPK"</span>, <span class="st">"Kehadiran_Persen"</span>]].isna().<span class="bu">sum</span>().<span class="bu">sum</span>() <span class="op">==</span> <span class="dv">0</span></span>
+<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a><span class="co"># Log Audit v0.2: 142 unik utuh | 8/8 anomali karantina | IPK_max=3.98 | IPK_std=0.374 | 6/6 ASSERT PASS</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
+<section id="implikasi-terhadap-validitas-statistik-lanjutan" class="level3" data-number="4.3">
+<h3 data-number="4.3" class="anchored" data-anchor-id="implikasi-terhadap-validitas-statistik-lanjutan"><span class="header-section-number">4.3</span> Implikasi terhadap Validitas Statistik Lanjutan</h3>
+<p>Dampak koreksi <code>v0.2</code> tampak langsung pada parameter sebaran data. Pada <code>v0.1</code>, lolosnya nilai ekstrem di luar rentang sah (<code>4.78</code> dan <code>-0.45</code>) menggelembungkan simpangan baku <code>IPK</code> menjadi <strong><code>0.573</code></strong> sekaligus menyusutkan ukuran sampel dari <code>142</code> menjadi <code>98</code>. Dalam analisis korelasi dan regresi berganda di tahap hilir (<code>P-C02</code>), kombinasi antara penyusutan sampel sebesar <code>31%</code> dan keberadaan <em>outlier</em> mustahil dapat mengubah koefisien korelasi, melebarkan <em>standard error</em>, serta memicu kesimpulan hubungan antarvariabel yang bias. Setelah dikarantina dan diimputasi menggunakan median—yang jauh lebih kebal terhadap kemencengan dibandingkan rata-rata—nilai maksimum <code>IPK</code> terkoreksi ke <strong><code>3.98</code></strong> dan simpangan baku kembali proporsional pada <strong><code>0.374</code></strong> dengan seluruh <code>142</code> mahasiswa tetap terwakili.</p>
+</section>
+</section>
+<section id="validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai"><span class="header-section-number">5</span> Validasi Lintas Tim, Integrasi Ekosistem, dan Integritas AI</h2>
+<section id="bukti-peer-review-lintas-tim-tim-08-ke-tim-07" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="bukti-peer-review-lintas-tim-tim-08-ke-tim-07"><span class="header-section-number">5.1</span> Bukti <em>Peer Review</em> Lintas Tim (<code>Tim 08</code> ke <code>Tim 07</code>)</h3>
+<p>Kualitas dan reproduksibilitas artefak <code>P-C01</code> divalidasi melalui mekanisme <em>peer review</em> silang pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> oleh <strong>Eka Suci Ramadhani (<code>18225063</code> / <code>@lvdis29</code> — Tim 08)</strong> pada <strong>5 Desember 2026</strong>. Berdasarkan pemeriksaan terhadap lima aspek rubrik proyek kelas—kebenaran dan referensi, kemudahan dipahami, reproduksibilitas uji, kegunaan bagi sasaran, serta privasi dan etika AI—<em>reviewer</em> memberikan keputusan <strong><code>Approve</code></strong>:</p>
+<blockquote class="blockquote">
+<p><em>“Struktur template prompt 6-komponen (<code>Role</code>, <code>Context</code>, <code>Task</code>, <code>Constraints</code>, <code>Output Format</code>, <code>Verification Criteria</code>) sudah tepat dan selaras dengan karakteristik anomali pada <code>datasets/04_akademik_survei_kotor.csv</code> (termasuk deteksi jebakan <code>IPK &gt; 4.00</code>, koma desimal, dan duplikat NIM). Saran tindak lanjut: tambahkan satu contoh ringkas bagian keluaran (<em>snippet</em> kode/log ringkasan audit) pada skenario uji kasus jebakan <code>IPK &gt; 4.00</code> agar pembaca dapat langsung melihat perbandingan bentuk respons AI sebelum (<code>v0.1</code>) dan sesudah (<code>v0.2</code>), serta perbarui bagian tautan PR setelah seluruh review lintas tim selesai.”</em> — <strong>Eka Suci Ramadhani (<code>@lvdis29</code>, Tim 08), PR #20 (2026-12-05)</strong></p>
+</blockquote>
+<p>Saran tindak lanjut tersebut langsung diterapkan melalui <em>commit</em> revisi pada <code>04-03-01-p-c01.qmd</code> beserta pembaruan deskripsi PR <code>#20</code> untuk menautkannya ke PR integrasi <code>#16</code>. Pada <strong>7 Desember 2026</strong>, baik <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> maupun <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a> resmi <strong><code>Merged</code> ke cabang <code>main</code></strong> repositori kelas. Sebagai catatan faktual dan transparan, tidak dilakukan ulasan (<em>review</em>) keluar pada PR tim lain sesuai konfirmasi dosen pengampu bahwa status pengumpulan telah aman.</p>
+</section>
+<section id="pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai" class="level3" data-number="5.2">
+<h3 data-number="5.2" class="anchored" data-anchor-id="pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai"><span class="header-section-number">5.2</span> Pembagian Peran Kolaboratif dan Transparansi Penggunaan AI</h3>
+<p>Integrasi Tema 04 pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a> merealisasikan kerja sama lintas tim antara Tim 07—Ragawa Bhramastya Aquila S (<code>18225037</code>, <code>K-C01</code>), Maximillian Jose Andreas A (<code>18225023</code>, <code>S-C01</code>), Muhammad Nabil Aizar Ramadhan (<code>18225087</code>, <code>P-C01</code>), Fakhri Athallah Dwi Andeo (<code>18225029</code>, Leader &amp; <code>C-C01</code>), dan Azka Fathiyya Haryadi (<code>18225041</code>, <code>C-C01</code>)—dengan Tim 08, yaitu Tio Christian Doly Silitonga (<code>18225057</code>, <code>P-C02</code>), Eka Suci Ramadhani (<code>18225063</code>), dan Muhammad Faisal Ramadhan (<code>18225085</code>).</p>
+<p>Dalam penyusunan artefak dan makalah ini, peran AI dibatasi dan dideklarasikan secara terbuka sesuai prinsip <em>Triune Intelligence</em>:</p>
+<ul>
+<li><strong>Peran yang Didelegasikan ke AI:</strong> AI digunakan sebagai objek uji untuk menjalankan skenario pembersihan data <code>v0.1</code> vs <code>v0.2</code> dan sebagai asisten penyelarasan bahasa dokumentasi agar ringkas serta konsisten.</li>
+<li><strong>Kendali dan Pemeriksaan Manusia (<code>II</code>):</strong> Penulis menetapkan sendiri aturan batas domain, menyusun skenario jebakan <code>IPK &gt; 4.00</code> dan desimal koma, mengeksekusi kode di kernel Python <code>3.13.7</code>, menolak keluaran <code>v0.1</code> yang bersifat destruktif, serta memverifikasi setiap angka keluaran secara manual terhadap <code>datasets/04_akademik_survei_kotor.csv</code>.</li>
+<li><strong>Privasi dan Ketiadaan Fabrikasi:</strong> Seluruh pengujian memakai dataset sintetis anonim (<code>NIM 18229xxx</code>), bebas dari informasi identitas pribadi (<em>PII</em>), kredensial/API <em>key</em>, maupun rujukan karangan.</li>
+</ul>
+</section>
+</section>
+<section id="batasan-kontribusi-dan-aturan-berhenti-stop-rule" class="level2" data-number="6">
+<h2 data-number="6" class="anchored" data-anchor-id="batasan-kontribusi-dan-aturan-berhenti-stop-rule"><span class="header-section-number">6</span> Batasan Kontribusi dan Aturan Berhenti (<em>Stop Rule</em>)</h2>
+<p>Kejujuran metodologis mengharuskan pengguna memahami kondisi batas saat templat <code>P-C01 v0.2</code> aman dipakai dan kapan otomatisasi wajib dihentikan:</p>
+<ol type="1">
+<li><strong>Cakupan Empiris Terbatas:</strong> Pengujian kuantitatif pada makalah ini baru dilakukan terhadap satu dataset survei tabular sintetis berukuran <code>150</code> baris (<code>142</code> entitas unik) dengan dua variabel numerik utama. Penerapan pada dataset berdimensi tinggi, tabel relasional dengan banyak kunci asing (<em>foreign keys</em>), atau data deret waktu (<em>time series</em>) menuntut penyesuaian ulang pada blok <code>[CONTEXT]</code> dan aturan validasi <code>assert</code>.</li>
+<li><strong>Aturan Berhenti (<em>Stop Rule</em> <code>15–20%</code>):</strong> Imputasi median efektif hanya ketika proporsi nilai kosong atau anomali relatif kecil. Apabila pada suatu variabel proporsi data hilang atau nilai di luar batas domain melampaui <strong><code>15–20%</code> dari total sampel unik</strong>, pengguna <strong>wajib menghentikan imputasi median otomatis</strong> dan mengaudit instrumen pengumpulan data primer secara manual. Pemaksaan imputasi median pada kerusakan data masif akan menekan varians secara artifisial dan merusak validitas kesimpulan ilmiah.</li>
+<li><strong>Batas Jaminan <code>assert</code>:</strong> Kelulusan <code>6/6</code> pernyataan <code>assert</code> menjamin bahwa data keluaran mematuhi batas rentang dan aturan tipe data yang didefinisikan manusia, bukan menggantikan penilaian kritis peneliti terhadap validitas desain survei atau bias pengambilan sampel.</li>
+</ol>
+</section>
+<section id="kesimpulan" class="level2" data-number="7">
+<h2 data-number="7" class="anchored" data-anchor-id="kesimpulan"><span class="header-section-number">7</span> Kesimpulan</h2>
+<p>Artefak <strong><code>P-C01</code> (<code>04.03.01</code>)</strong> menutup celah kontribusi pada <em>KIPP Triune Academic Commons</em> dengan mentransformasi pola interaksi asisten AI pemrograman dari instruksi bebas yang rentan merusak data menjadi arsitektur prompt 6-komponen yang non-destruktif dan terverifikasi otomatis. Pembuktian empiris pada <code>datasets/04_akademik_survei_kotor.csv</code> menunjukkan bahwa pengendalian urutan transformasi—normalisasi desimal koma, deduplikasi kunci primer <code>NIM</code>, karantina anomali domain, imputasi median terukur, dan penguncian 6 pernyataan <code>assert</code> <em>fail-fast</em>—berhasil meningkatkan retensi sampel mahasiswa dari <code>69%</code> (<code>98/142</code>) menjadi <code>100%</code> (<code>142/142</code>), menangkap seluruh <code>8/8</code> anomali domain, serta mengoreksi simpangan baku <code>IPK</code> dari <code>0.573</code> menjadi <code>0.374</code>. Dengan diterimanya artefak ini melalui <em>peer review</em> lintas tim Tim 08 (<code>@lvdis29</code>) dan digabungkannya PR <code>#20</code> serta PR <code>#16</code> ke cabang <code>main</code> repositori kelas, mahasiswa kini memiliki panduan terbuka yang praktis, reproduksibel, dan etis untuk menjaga kendali kebenaran data di era kolaborasi dengan AI.</p>
+</section>
+<section id="daftar-pustaka" class="level2 unnumbered">
+<h2 class="unnumbered anchored" data-anchor-id="daftar-pustaka">Daftar Pustaka</h2>
+<ol type="1">
+<li>Azral1962 &amp; Tim 07–08 KIPP 2026. (2026). <em>KIPP Triune Academic Commons — Artefak <code>P-C01</code> (<code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code>), Pull Request #20 (Merged)</em>. GitHub. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20" class="uri">https://github.com/azral1962/kipp-triune-academic-commons/pull/20</a></li>
+<li>Tim 07 &amp; Tim 08 Tema 04 KIPP 2026. (2026). <em>Integrasi Learning Path dan Studi Kasus PUDAL Tema 04 (Coding &amp; Data Agent), Pull Request #16 (Merged)</em>. GitHub. <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16" class="uri">https://github.com/azral1962/kipp-triune-academic-commons/pull/16</a></li>
+<li>Tim 07 &amp; Tim 08 Tema 04 KIPP 2026. (2026). <em>Dataset Survei Akademik Sintetis Kotor (<code>datasets/04_akademik_survei_kotor.csv</code>) dan Notebook Verifikasi (<code>notebooks/04_02_01_analisis_verifikasi_akademik.ipynb</code>)</em>. Repositori <code>azral1962/kipp-triune-academic-commons</code>. <a href="https://github.com/azral1962/kipp-triune-academic-commons" class="uri">https://github.com/azral1962/kipp-triune-academic-commons</a></li>
+<li>The pandas development team. (2026). <em>pandas API Reference: <code>pandas.to_numeric</code>, <code>DataFrame.drop_duplicates</code>, <code>Series.between</code>, dan <code>DataFrame.fillna</code></em>. <a href="https://pandas.pydata.org/docs/" class="uri">https://pandas.pydata.org/docs/</a></li>
+<li>NumPy Developers. (2026). <em>NumPy Documentation: Constants (<code>numpy.nan</code>) and Numerical Array Operations</em>. <a href="https://numpy.org/doc/" class="uri">https://numpy.org/doc/</a></li>
+</ol>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Disalin!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Disalin!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/mnabilaizar\.github\.io\/kipp-students\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Kode yang dapat digulir","output":"Keluaran yang dapat digulir"};
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Portfolio KIPP-2 · Muhammad Nabil Aizar Ramadhan</p>
+</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+<p>Dibangun dengan Quarto</p>
+</div>
+  </div>
+</footer>
+
+
+
+
+<script src="../../site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

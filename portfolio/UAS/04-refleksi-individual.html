@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -261,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Paket UAS KIPP 2026 — Tema 04: Coding &amp; Data Analysis</span></a>
   </div>
 </li>
     </ul>
@@ -269,14 +269,8 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Di halaman ini</h2>
-   
-  <ul>
-  <li><a href="#nama-nim" id="toc-nama-nim" class="nav-link active" data-scroll-target="#nama-nim">[Nama — NIM]</a></li>
-  </ul>
-</nav>
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+        
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
@@ -301,14 +295,13 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/04-refleksi-individual.html">Contoh</a></p>
-<p>Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.</p>
-<section id="nama-nim" class="level2">
-<h2 class="anchored" data-anchor-id="nama-nim">[Nama — NIM]</h2>
+<section id="muhammad-nabil-aizar-ramadhan-18225087" class="level4">
+<h4 class="anchored" data-anchor-id="muhammad-nabil-aizar-ramadhan-18225087">Muhammad Nabil Aizar Ramadhan — 18225087</h4>
 <ul>
-<li><strong>Kontribusi:</strong> [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].</li>
-<li><strong>Komunikasi dan kolaborasi:</strong> [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].</li>
-<li><strong>Integritas AI:</strong> [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].</li>
-<li><strong>Pembelajaran:</strong> [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].</li>
+<li><p><strong>Kontribusi:</strong> Dalam proyek UAS <em>KIPP Triune Academic Commons</em> untuk Tim 07 (Tema 04: <em>Coding &amp; Data Analysis</em>, berpasangan dengan Tim 08), saya bertanggung jawab merancang, menguji, dan mendokumentasikan artefak prompt <strong>P-C01 (<code>04.03.01</code>) — <em>Code &amp; Data Analysis Assistant</em></strong> pada berkas <code>04-03-01-p-c01.qmd</code>. Keputusan desain utama yang saya ambil adalah menyusun templat prompt berbasis enam komponen wajib (<em>Role, Context, Task, Constraints, Output Format,</em> dan <em>Verification Criteria</em>) agar mahasiswa terdorong memeriksa logika analisis, bukan sekadar menyalin kode secara instan. Saya menguji prompt tersebut secara langsung menggunakan <code>datasets/04_akademik_survei_kotor.csv</code> melalui dua skenario—skenario data normal dan skenario jebakan nilai anomali (<code>IPK &gt; 4.00</code> serta desimal koma)—lalu mencatat perbaikan dari versi <code>v0.1</code> (<code>44</code> entitas terhapus keliru, <code>8</code> anomali lolos) ke <code>v0.2</code> (<code>142</code> entitas unik dipertahankan utuh, <code>8</code> anomali dikarantina, <code>6</code> pernyataan <code>assert</code> lulus). Seluruh jejak kerja, <em>branch</em> <code>tim-07/04-03-01-prompt</code>, daftar periksa pengajuan, dan log pengujian dapat diperiksa pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> yang terhubung ke PR integrasi studi kasus dan <em>Learning Path</em> Tema 04 milik tim (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>), di mana keduanya telah resmi tergabung (<em>merged</em>) ke cabang <code>main</code>.</p></li>
+<li><p><strong>Komunikasi dan kolaborasi:</strong> Keputusan teknis dan tata cara pengajuan PR saya berubah secara nyata setelah berkoordinasi dengan Fakhri dan anggota Tim 07 menjelang pembukaan Pull Request, serta saat menerima <em>peer review</em> dari Tim 08. Awalnya saya berencana mengajukan PR secara terpisah tanpa menautkannya ke alur besar tim, tetapi setelah berdiskusi dengan rekan tim saya menyesuaikan judul, merapikan <em>checklist</em> Markdown, dan menautkannya ke PR integrasi <code>#16</code>. Selanjutnya, pada 5 Desember 2026, PR <code>#20</code> mendapat persetujuan (<em>Approve</em>) dari Eka Suci Ramadhani (<code>18225063</code> / <code>@lvdis29</code>, Tim 08) disertai saran menambahkan contoh ringkas <em>snippet</em> kode dan log ringkasan audit perbandingan <code>v0.1</code> vs <code>v0.2</code> pada kasus jebakan <code>IPK &gt; 4.00</code>. Masukan tersebut langsung saya tindaklanjuti melalui <em>commit</em> revisi pada <code>04-03-01-p-c01.qmd</code> sehingga keterbacaan bukti audit meningkat hingga akhirnya disahkan dan di-<em>merge</em> ke cabang utama.</p></li>
+<li><p><strong>Integritas AI:</strong> Saya menggunakan AI sebagai objek uji untuk menjalankan prompt <code>P-C01</code> pada dataset survei kotor dan sebagai alat bantu penyelarasan bahasa dokumentasi agar ringkas serta bebas jargon berlebih. Namun, seluruh perancangan kriteria verifikasi, pemilihan skenario uji jebakan (<code>IPK &gt; 4.00</code>), pemeriksaan keluaran kode terhadap isi <code>04_akademik_survei_kotor.csv</code>, dan pencatatan keterbatasan dilakukan secara manual. Pengujian awal <code>v0.1</code> membuktikan keterbatasan nyata AI: tanpa batasan dan kriteria verifikasi yang eksplisit, keluaran AI cenderung memproses data kotor tanpa memberi peringatan validitas domain. Saya menolak keluaran yang mengabaikan anomali tersebut dan memperketat bagian <em>Constraints</em> serta <em>Verification Criteria</em> pada versi <code>v0.2</code>. Tidak ada data pribadi, <em>secrets</em>, maupun referensi karangan yang dipublikasikan.</p></li>
+<li><p><strong>Pembelajaran:</strong> Perubahan terbesar yang saya alami adalah bergeser dari cara pandang “membuat prompt agar AI cepat menghasilkan jawaban” menjadi “merancang instruksi dan kriteria cek agar manusia tetap memegang kendali kebenaran data”. Langkah perbaikan konkret yang dapat diperiksa berikutnya adalah memperluas pengujian templat <code>P-C01 v0.2</code> pada dataset praktikum nyata di luar dataset sintetis kelas (termasuk data dengan skema kolom berbeda) serta mendokumentasikan masukan audiens dari sesi <em>Showcase</em> UAS pada berkas <code>03-showcase.qmd</code> agar aturan <em>stop rule</em> <code>15–20%</code> semakin mudah diterapkan oleh pengguna baru.</p></li>
 </ul>
 
 

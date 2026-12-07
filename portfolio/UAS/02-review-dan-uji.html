@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -77,6 +77,35 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -261,7 +290,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Paket UAS KIPP 2026 — Tema 04: Coding &amp; Data Analysis</span></a>
   </div>
 </li>
     </ul>
@@ -295,40 +324,56 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> [Tautkan].</p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>, <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20 (Approved &amp; Merged)</a> · Terhubung ke PR integrasi Tema 04 Tim 07+08 <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16 (Merged)</a>.</p>
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
-<th>Bukti</th>
-<th>Temuan/masukan</th>
-<th>Tindakan dan hasil revisi</th>
-<th>Kontributor dan tautan</th>
+<th style="text-align: left;">Bukti</th>
+<th style="text-align: left;">Temuan/masukan</th>
+<th style="text-align: left;">Tindakan dan hasil revisi</th>
+<th style="text-align: left;">Kontributor dan tautan</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Review lintas tim</td>
-<td>[Isi reviewer, tanggal, komentar substantif]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td style="text-align: left;"><strong>Review lintas tim (masuk ke PR <code>#20</code>)</strong></td>
+<td style="text-align: left;"><strong>Eka Suci Ramadhani</strong> (<code>18225063</code> / <code>@lvdis29</code>, Tim 08 — <code>2026-12-05</code>) memberikan keputusan <strong>Approve</strong> (lolos 5 aspek: kebenaran, kemudahan dipahami, reproduksibilitas, kegunaan bagi sasaran, serta privasi &amp; etika AI). Saran tindak lanjut: tambahkan contoh ringkas <em>snippet</em> kode dan log ringkasan audit perbandingan <code>v0.1</code> vs <code>v0.2</code> pada kasus jebakan <code>IPK &gt; 4.00</code>, serta perbarui tautan PR setelah <em>review</em> selesai.</td>
+<td style="text-align: left;">Menambahkan blok perbandingan <em>snippet</em> kode dan log ringkasan audit <code>v0.1</code> vs <code>v0.2</code> pada skenario jebakan <code>IPK &gt; 4.00</code> ke dalam <code>04-03-01-p-c01.qmd</code>, membalas komentar <code>@lvdis29</code>, dan memperbarui tautan PR <code>#16</code> pada deskripsi PR <code>#20</code> hingga resmi <strong><code>Merged</code> ke <code>main</code></strong> (<code>2026-12-07</code>).</td>
+<td style="text-align: left;">Muhammad Nabil Aizar Ramadhan (<code>18225087</code>) &amp; <code>@lvdis29</code> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a></td>
 </tr>
 <tr class="even">
-<td>Uji pengguna di luar tim</td>
-<td>[Isi tugas, minimal 2 pengguna, hasil dan batas uji]</td>
-<td>[Isi]</td>
-<td>[Isi]</td>
+<td style="text-align: left;"><strong>Review lintas tim (keluar ke tim lain)</strong></td>
+<td style="text-align: left;">Tidak dilakukan <em>peer review</em> keluar pada PR tim lain; status ini telah dikonfirmasi langsung kepada dosen pengampu bahwa pengumpulan tetap aman tanpa ulasan keluar tambahan.</td>
+<td style="text-align: left;">Dicatat apa adanya sesuai fakta lapangan tanpa klaim <em>review</em> fiktif.</td>
+<td style="text-align: left;">Muhammad Nabil Aizar Ramadhan (<code>18225087</code>) — terkonfirmasi dosen</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Uji skenario &amp; validasi reproduksibilitas</strong></td>
+<td style="text-align: left;">Uji langsung pada <code>datasets/04_akademik_survei_kotor.csv</code> (<code>150</code> baris sintetis anonim; <code>142</code> mahasiswa unik; <code>Python 3.13.7</code>) serta pemeriksaan replikasi oleh <em>reviewer</em> Tim 08 (<code>@lvdis29</code>) menunjukkan baseline <code>v0.1</code> menghapus <code>44</code> responden sah (<code>31%</code>) akibat desimal koma (<code>"3,07"</code>) dan meloloskan <code>8</code> anomali (<code>IPK = 4.78</code>, <code>Kehadiran = 122.0%</code>). <strong>Batas uji:</strong> baru diuji pada 1 dataset survei tabular sintetis (<code>n = 150</code>); uji coba terpisah pada responden pengguna tambahan di luar tim belum dilaksanakan.</td>
+<td style="text-align: left;">Memperketat blok <code>[CONSTRAINTS]</code> (larangan <code>df.dropna()</code> global), mengunci urutan normalisasi koma <span class="math inline">\(\to\)</span> deduplikasi <code>subset=["NIM"]</code> <span class="math inline">\(\to\)</span> karantina anomali <span class="math inline">\(\to\)</span> imputasi median <span class="math inline">\(\to\)</span> <code>6/6 assert</code> <em>fail-fast</em> (<code>142/142</code> utuh, <code>8/8</code> anomali dikarantina, <code>IPK_max = 3.98</code>, <code>std = 0.374</code>), serta menetapkan <em>stop rule</em> jika nilai kosong/anomali melebihi <code>15–20%</code>.</td>
+<td style="text-align: left;">Muhammad Nabil Aizar Ramadhan (<code>18225087</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a></td>
 </tr>
 </tbody>
 </table>
-<p>Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.</p>
+<section id="daftar-sumber-yang-diperiksa" class="level4">
+<h4 class="anchored" data-anchor-id="daftar-sumber-yang-diperiksa">Daftar Sumber yang Diperiksa</h4>
+<ol type="1">
+<li>Repositori resmi proyek kelas: <code>azral1962/kipp-triune-academic-commons</code> — Artefak <code>04-03-01-p-c01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>) dan integrasi <em>Learning Path</em> &amp; <em>Case Study</em> Tema 04 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>).</li>
+<li>Dataset bersama &amp; notebook verifikasi Tema 04: <code>datasets/04_akademik_survei_kotor.csv</code> (<code>150</code> baris sintetis anonim berpola NIM <code>18229xxx</code>; <code>142</code> mahasiswa unik) dan <code>notebooks/04_02_01_analisis_verifikasi_akademik.ipynb</code>.</li>
+<li>Dokumentasi resmi <code>pandas</code> (<code>pandas.to_numeric</code>, <code>DataFrame.drop_duplicates</code>, <code>Series.between</code>) — <a href="https://pandas.pydata.org/docs/" class="uri">https://pandas.pydata.org/docs/</a>.</li>
+<li>Dokumentasi resmi <code>NumPy</code> (<code>numpy.nan</code>) — <a href="https://numpy.org/doc/" class="uri">https://numpy.org/doc/</a>.</li>
+</ol>
+</section>
+<section id="deklarasi-penggunaan-ai" class="level4">
+<h4 class="anchored" data-anchor-id="deklarasi-penggunaan-ai">Deklarasi Penggunaan AI</h4>
+<ul>
+<li><strong>Alat &amp; Tujuan:</strong> AI digunakan sebagai objek uji untuk menjalankan templat prompt <code>P-C01</code> pada dataset survei kotor (<code>v0.1</code> vs <code>v0.2</code>) serta sebagai alat bantu penyelarasan bahasa dokumentasi agar ringkas dan runtut.</li>
+<li><strong>Keluaran yang Ditolak &amp; Pemeriksaan Manual:</strong> Keluaran AI pada versi awal (<code>v0.1</code>) yang memakai <code>df.dropna()</code> secara global dan meloloskan nilai anomali (<code>IPK = 4.78</code>, <code>Kehadiran_Persen = 122.0</code>) ditolak setelah diperiksa manual terhadap isi <code>datasets/04_akademik_survei_kotor.csv</code>. Penulis memperketat bagian <code>[CONSTRAINTS]</code> dan <code>[VERIFICATION CRITERIA]</code> (<code>6</code> pernyataan <code>assert</code>) pada <code>v0.2</code> dan memverifikasi ulang seluruh <code>142</code> entitas unik di kernel Python <code>3.13.7</code>.</li>
+<li><strong>Keterbatasan &amp; Privasi:</strong> Prompt tidak menghilangkan risiko halusinasi model sehingga pemeriksaan akhir wajib dijalankan di kernel Python lokal oleh manusia. Seluruh pengujian memakai data sintetis anonim; tidak ada informasi identitas pribadi (<em>PII</em>), <em>secrets</em>, maupun referensi karangan yang dipublikasikan.</li>
+</ul>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

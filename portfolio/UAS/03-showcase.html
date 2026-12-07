@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-8417ab08df2eb038244ed910aa160236.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-8b3a920fafb54332ec0d8e7c11530369.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -261,7 +261,7 @@ ul.task-list li input[type="checkbox"] {
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="../../portfolio/UAS/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Portfolio UAS — KIPP Triune Academic Commons</span></a>
+ <span class="menu-text">Paket UAS KIPP 2026 — Tema 04: Coding &amp; Data Analysis</span></a>
   </div>
 </li>
     </ul>
@@ -295,10 +295,34 @@ ul.task-list li input[type="checkbox"] {
 
 
 <p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/03-showcase.html">Contoh</a></p>
-<p><strong>Tautan artefak/katalog dan bahan atau bukti showcase:</strong> [Isi].</p>
-<p>Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.</p>
+<p><strong>Tautan artefak/katalog dan bukti showcase:</strong> - Artefak Individual: <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>) pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20 (Merged)</a> - Integrasi Tema 04 (<em>Coding &amp; Data Agent</em> — Tim 07 &amp; Tim 08): <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16 (Merged)</a> - Dokumen Pendukung Presentasi: <a href="../../portfolio/UAS/paper-p-c01.html">Paper Pesan TAIDA (<code>paper-p-c01.qmd</code>)</a> · <a href="../../portfolio/UAS/slides-p-c01.html">Slide Deck RevealJS (<code>slides-p-c01.qmd</code>)</a></p>
+<section id="kebutuhan-pengguna-yang-diselesaikan" class="level4">
+<h4 class="anchored" data-anchor-id="kebutuhan-pengguna-yang-diselesaikan">1. Kebutuhan Pengguna yang Diselesaikan</h4>
+<p>Mahasiswa sarjana dan asisten praktikum yang mengolah data survei/praktikum menggunakan Python (<code>pandas</code>) sering mengandalkan prompt instruksi bebas ke AI (<em>“bersihkan CSV ini”</em>). Tanpa spesifikasi aturan domain lokal, AI berisiko mengonversi tanda desimal koma (<code>"3,07"</code>) menjadi <code>NaN</code>, menghapus baris mahasiswa sah dengan <code>df.dropna()</code>, dan meloloskan nilai di luar batas domain (<code>IPK &gt; 4.00</code> atau <code>Kehadiran_Persen &gt; 100</code>). Artefak <code>P-C01</code> menutup celah ini dengan menyediakan templat prompt 6-komponen yang non-destruktif dan terverifikasi otomatis.</p>
+</section>
+<section id="peragaan-artefak-hasil-uji-empiris" class="level4">
+<h4 class="anchored" data-anchor-id="peragaan-artefak-hasil-uji-empiris">2. Peragaan Artefak &amp; Hasil Uji Empiris</h4>
+<p>Pada sesi <em>Showcase</em> Tema 04 (<em>Coding &amp; Data Agent</em>), peragaan menunjukkan keterpaduan alur belajar <strong>PUDAL</strong> dari pemahaman konsep (<code>K-C01</code>), praktik kode (<code>S-C01</code>), eksekusi prompt terkendali (<code>P-C01</code>), audit statistik (<code>P-C02</code>), hingga studi kasus terpadu (<code>C-C01</code>): 1. <strong>Input Dataset Kotor (<code>datasets/04_akademik_survei_kotor.csv</code>):</strong> <code>150</code> baris sintetis anonim (<code>142</code> mahasiswa unik) dengan <code>21</code> <code>IPK</code> berdesimal koma, <code>8</code> duplikat <code>NIM</code> (<code>5</code> <em>exact</em> + <code>3</code> <em>near-duplicate</em>), serta <code>8</code> anomali domain (<code>4</code> pada <code>IPK</code> dan <code>4</code> pada <code>Kehadiran_Persen</code>). 2. <strong>Perbandingan <code>v0.1</code> vs <code>v0.2</code>:</strong> Prompt bebas <code>v0.1</code> menghilangkan <strong>44 mahasiswa sah (<code>31%</code>)</strong> dan meloloskan <strong>8 anomali domain</strong> (<code>max IPK = 4.78</code>, <code>std = 0.573</code>). Sebaliknya, templat 6-komponen <code>P-C01 v0.2</code> mempertahankan <strong><code>142/142</code> mahasiswa unik (<code>100%</code>)</strong>, mengkarantina <strong><code>8/8</code> anomali domain</strong> sebelum imputasi median, menurunkan standar deviasi IPK menjadi <code>0.374</code>, dan lulus <strong><code>6/6</code> pernyataan <code>assert</code> <em>fail-fast</em></strong>.</p>
+</section>
+<section id="penerapan-taida-dan-pembagian-peran-triune-intelligence-ii-ci-ai" class="level4">
+<h4 class="anchored" data-anchor-id="penerapan-taida-dan-pembagian-peran-triune-intelligence-ii-ci-ai">3. Penerapan TAIDA dan Pembagian Peran <em>Triune Intelligence</em> (II, CI, AI)</h4>
+<ul>
+<li><strong>Komunikasi TAIDA:</strong> Presentasi menargetkan mahasiswa pengguna Python (<em>Target</em>), membuka perhatian dengan bukti hilangnya <code>31%</code> responden sah (<em>Attention</em>), menjelaskan akar masalah <em>underspecified prompting</em> (<em>Interest</em>), menawarkan templat ringan 6-komponen tanpa biaya tambahan (<em>Desire</em>), dan mengajak audiens menyalin <code>04-03-01-p-c01.qmd</code> serta menjalankan <code>6</code> <code>assert</code> di kernel lokal (<em>Action</em>).</li>
+<li><strong>Individual Intelligence (<code>II</code>):</strong> Penulis menetapkan aturan domain (<code>IPK</code> 0–4, <code>Kehadiran</code> 0–100), merancang 6 blok prompt, dan memverifikasi hasil eksekusi di kernel Python lokal.</li>
+<li><strong>Collective Intelligence (<code>CI</code>):</strong> Artefak disinkronkan dalam alur PUDAL bersama Tim 07 dan Tim 08 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>) serta divalidasi melalui <em>peer review</em> lintas tim oleh <code>@lvdis29</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>).</li>
+<li><strong>Artificial Intelligence (<code>AI</code>):</strong> Berperan sebagai asisten pembuat skrip pembersihan data yang dibatasi secara ketat agar tidak menghapus baris responden sah maupun mengarang angka keluaran.</li>
+</ul>
+</section>
+<section id="keterbatasan-dan-aturan-berhenti-stop-rule" class="level4">
+<h4 class="anchored" data-anchor-id="keterbatasan-dan-aturan-berhenti-stop-rule">4. Keterbatasan dan Aturan Berhenti (<em>Stop Rule</em>)</h4>
+<p>Validasi empiris baru mencakup satu dataset survei tabular sintetis berukuran <code>150</code> baris (<code>142</code> entitas unik); untuk dataset multivariat berdimensi tinggi atau deret waktu, pengguna wajib menyesuaikan blok <code>[CONTEXT]</code>. Selain itu, apabila proporsi nilai kosong atau anomali domain melampaui <strong><code>15–20%</code></strong>, imputasi median otomatis harus dihentikan (<em>stop rule</em>) untuk audit manual pada sumber data primer.</p>
+</section>
+<section id="catatan-pertanyaan-saran-tim-lain-dan-tindak-lanjut" class="level4">
+<h4 class="anchored" data-anchor-id="catatan-pertanyaan-saran-tim-lain-dan-tindak-lanjut">5. Catatan Pertanyaan, Saran Tim Lain, dan Tindak Lanjut</h4>
+<p>Sesi <em>Showcase</em> dilaksanakan pada Minggu 16 menggunakan salindia <a href="../../portfolio/UAS/slides-p-c01.html"><code>slides-p-c01.qmd</code></a> (dilengkapi lampiran antisipasi tanya-jawab terkait pemilihan imputasi median, pemisahan peran <code>P-C01</code> vs <code>P-C02</code>, dan batas <em>stop rule</em> <code>15–20%</code>). Catatan pertanyaan serta masukan langsung dari panel dosen dan kelompok lain ditambahkan setelah sesi presentasi selesai.</p>
 
 
+</section>
 
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Kembali ke atas</a></main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
