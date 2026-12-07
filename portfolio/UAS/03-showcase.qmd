@@ -4,7 +4,27 @@ title: "Showcase dan Hasil"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/03-showcase.qmd)
 
+**Tautan artefak/katalog dan bukti showcase:**
+- Artefak Individual: `P-C01` (`04.03.01` — *Code & Data Analysis Assistant*) pada [PR #20 (Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)
+- Integrasi Tema 04 (*Coding & Data Agent* — Tim 07 & Tim 08): [PR #16 (Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)
+- Dokumen Pendukung Presentasi: [Paper Pesan TAIDA (`paper-p-c01.qmd`)](paper-p-c01.qmd) · [Slide Deck RevealJS (`slides-p-c01.qmd`)](slides-p-c01.qmd)
 
-**Tautan artefak/katalog dan bahan atau bukti showcase:** [Isi].
+#### 1. Kebutuhan Pengguna yang Diselesaikan
+Mahasiswa sarjana dan asisten praktikum yang mengolah data survei/praktikum menggunakan Python (`pandas`) sering mengandalkan prompt instruksi bebas ke AI (*"bersihkan CSV ini"*). Tanpa spesifikasi aturan domain lokal, AI berisiko mengonversi tanda desimal koma (`"3,07"`) menjadi `NaN`, menghapus baris mahasiswa sah dengan `df.dropna()`, dan meloloskan nilai di luar batas domain (`IPK > 4.00` atau `Kehadiran_Persen > 100`). Artefak `P-C01` menutup celah ini dengan menyediakan templat prompt 6-komponen yang non-destruktif dan terverifikasi otomatis.
 
-Jelaskan kebutuhan pengguna, peragakan penggunaan artefak, perlihatkan hasil uji, perubahan, dampak dan keterbatasan. Tunjukkan TAIDA dalam penyajian serta peran II, CI dan AI. Catat pertanyaan dan saran dari tim lain, jawaban, dan tindak lanjut.
+#### 2. Peragaan Artefak & Hasil Uji Empiris
+Pada sesi *Showcase* Tema 04 (*Coding & Data Agent*), peragaan menunjukkan keterpaduan alur belajar **PUDAL** dari pemahaman konsep (`K-C01`), praktik kode (`S-C01`), eksekusi prompt terkendali (`P-C01`), audit statistik (`P-C02`), hingga studi kasus terpadu (`C-C01`):
+1. **Input Dataset Kotor (`datasets/04_akademik_survei_kotor.csv`):** `150` baris sintetis anonim (`142` mahasiswa unik) dengan `21` `IPK` berdesimal koma, `8` duplikat `NIM` (`5` *exact* + `3` *near-duplicate*), serta `8` anomali domain (`4` pada `IPK` dan `4` pada `Kehadiran_Persen`).
+2. **Perbandingan `v0.1` vs `v0.2`:** Prompt bebas `v0.1` menghilangkan **44 mahasiswa sah (`31%`)** dan meloloskan **8 anomali domain** (`max IPK = 4.78`, `std = 0.573`). Sebaliknya, templat 6-komponen `P-C01 v0.2` mempertahankan **`142/142` mahasiswa unik (`100%`)**, mengkarantina **`8/8` anomali domain** sebelum imputasi median, menurunkan standar deviasi IPK menjadi `0.374`, dan lulus **`6/6` pernyataan `assert` *fail-fast***.
+
+#### 3. Penerapan TAIDA dan Pembagian Peran *Triune Intelligence* (II, CI, AI)
+- **Komunikasi TAIDA:** Presentasi menargetkan mahasiswa pengguna Python (*Target*), membuka perhatian dengan bukti hilangnya `31%` responden sah (*Attention*), menjelaskan akar masalah *underspecified prompting* (*Interest*), menawarkan templat ringan 6-komponen tanpa biaya tambahan (*Desire*), dan mengajak audiens menyalin `04-03-01-p-c01.qmd` serta menjalankan `6` `assert` di kernel lokal (*Action*).
+- **Individual Intelligence (`II`):** Penulis menetapkan aturan domain (`IPK` 0–4, `Kehadiran` 0–100), merancang 6 blok prompt, dan memverifikasi hasil eksekusi di kernel Python lokal.
+- **Collective Intelligence (`CI`):** Artefak disinkronkan dalam alur PUDAL bersama Tim 07 dan Tim 08 ([PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)) serta divalidasi melalui *peer review* lintas tim oleh `@lvdis29` ([PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)).
+- **Artificial Intelligence (`AI`):** Berperan sebagai asisten pembuat skrip pembersihan data yang dibatasi secara ketat agar tidak menghapus baris responden sah maupun mengarang angka keluaran.
+
+#### 4. Keterbatasan dan Aturan Berhenti (*Stop Rule*)
+Validasi empiris baru mencakup satu dataset survei tabular sintetis berukuran `150` baris (`142` entitas unik); untuk dataset multivariat berdimensi tinggi atau deret waktu, pengguna wajib menyesuaikan blok `[CONTEXT]`. Selain itu, apabila proporsi nilai kosong atau anomali domain melampaui **`15–20%`**, imputasi median otomatis harus dihentikan (*stop rule*) untuk audit manual pada sumber data primer.
+
+#### 5. Catatan Pertanyaan, Saran Tim Lain, dan Tindak Lanjut
+Sesi *Showcase* dilaksanakan pada Minggu 16 menggunakan salindia [`slides-p-c01.qmd`](slides-p-c01.qmd) (dilengkapi lampiran antisipasi tanya-jawab terkait pemilihan imputasi median, pemisahan peran `P-C01` vs `P-C02`, dan batas *stop rule* `15–20%`). Catatan pertanyaan serta masukan langsung dari panel dosen dan kelompok lain ditambahkan setelah sesi presentasi selesai.

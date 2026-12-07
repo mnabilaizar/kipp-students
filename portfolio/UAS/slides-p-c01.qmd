@@ -1,0 +1,217 @@
+---
+title: "Menutup Celah Verifikasi Data pada Asisten AI Akademik (P-C01)"
+subtitle: "Pesan TAIDA (Fokus: Problem Kontribusi) · Tema 04: Coding & Data Analysis"
+author: "Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07"
+institute: "UAS KIPP 2026 · KIPP Triune Academic Commons"
+date: "2026-12-07"
+format:
+  revealjs:
+    theme: simple
+    slide-level: 2
+    transition: slide
+    background-transition: fade
+    controls: true
+    controls-layout: edges
+    controls-tutorial: true
+    progress: true
+    slide-number: c/t
+    touch: true
+    keyboard: true
+    hash: true
+    center: false
+    width: 1280
+    height: 720
+    margin: 0.08
+    smaller: true
+    scrollable: false
+    footer: "P-C01 (04.03.01) · Tim 07 — UAS KIPP 2026 | [Indeks UAS](index.qmd) · [Paper Lengkap](paper-p-c01.qmd)"
+---
+
+## Identitas Artefak & Status Kontribusi
+
+::: {.columns}
+::: {.column width="55%"}
+* **Kontributor:** Muhammad Nabil Aizar Ramadhan (`18225087`) — **Tim 07**
+* **Mitra Tema 04:** **Tim 08** (*Coding & Data Agent*)
+* **Kode Artefak:** `P-C01` (`04.03.01`) — *Code & Data Analysis Assistant*
+* **Berkas Repo Kelas:** `topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd`
+* **Fokus Pesan TAIDA:** **c. Problem Kontribusi**
+:::
+
+::: {.column width="45%"}
+::: {.callout-tip title="Status Terverifikasi di Repositori Kelas"}
+* **PR Artefak:** [PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) — **Approved** oleh Tim 08 (`@lvdis29`, 5 Des 2026) & **`Merged` ke `main`** (7 Des 2026).
+* **PR Integrasi Tema 04:** [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) — **`Merged` ke `main`** (7 Des 2026).
+:::
+:::
+:::
+
+::: {.notes}
+Selamat pagi/siang Bapak/Ibu dosen dan rekan-rekan. Saya Muhammad Nabil Aizar Ramadhan (18225087) dari Tim 07 mempresentasikan artefak prompt P-C01 (04.03.01) dengan fokus Problem Kontribusi dalam kerangka Pesan TAIDA. Artefak ini telah disetujui Tim 08 dan resmi ter-merge ke main melalui PR #20 dan PR #16. (Target: 30 detik)
+:::
+
+## 1. *Target* & *Attention*: Kegagalan Senyap Prompt Bebas
+
+::: {.columns}
+::: {.column width="54%"}
+* **Target (*T*):** Mahasiswa sarjana dan asisten praktikum pengguna Python (`pandas`) yang memakai AI untuk membersihkan data survei akademik.
+* **Problem Kontribusi:** Di portal *Academic Commons* belum tersedia templat prompt pembersihan data yang non-destruktif, mengenali desimal koma lokal, dan mengunci uji `assert`.
+* **Attention (*A*):** Kode dari prompt bebas (`v0.1`) berjalan mulus **tanpa *syntax error***, tetapi diam-diam merusak sampel statistik.
+:::
+
+::: {.column width="46%"}
+::: {.callout-important title="Bukti Baseline v0.1 (n = 142 unik)"}
+* **31% Data Sah Terhapus:** `44` dari `142` mahasiswa unik hilang keliru akibat `df.dropna()`.
+* **8 Anomali Mustahil Lolos:** `IPK = 4.78` dan `Kehadiran = 122.0%` tetap masuk ke rata-rata.
+:::
+:::
+:::
+
+::: {.notes}
+Target pengguna artefak ini adalah mahasiswa pengguna Python/Pandas. Celah kontribusi yang saya tutup adalah ketiadaan templat prompt yang aman dari kegagalan senyap: pada pengujian baseline v0.1, skrip AI berjalan tanpa error tetapi diam-diam membuang 31% responden sah dan meloloskan 8 nilai mustahil seperti IPK 4.78. (Target: 45 detik)
+:::
+
+## 2. *Interest*: Mengapa Prompt Bebas (`v0.1`) Gagal?
+
+Akar persoalannya bukan sintaksis Python, melainkan ***underspecified prompting*** yang membuat urutan pemrosesan terbalik:
+
+```{mermaid}
+flowchart LR
+    A["v0.1 (Destruktif)"] --> B["to_numeric() paksa<br/>'3,07' jadi NaN"] --> C["df.dropna() global<br/>44 responden hilang"] --> D["Statistik bias<br/>IPK max 4.78"]
+    E["v0.2 (P-C01)"] --> F["Normalisasi<br/>',' ke '.'"] --> G["Deduplikasi<br/>subset=['NIM']"] --> H["Karantina Anomali<br/>ke NaN"] --> I["Imputasi Median<br/>+ 6x Assert"]
+```
+
+* **Biaya Kecil, Perlindungan Besar (*Trade-Off*):** Menambah 1–2 menit pengisian skema di awal menyelamatkan **31% observasi sah** dan mencegah kesimpulan keliru.
+
+::: {.notes}
+Masalah utamanya ada pada urutan kendali domain. Pada v0.1, 21 angka IPK berkoma lokal diubah paksa menjadi NaN lalu dibuang oleh dropna(). Versi P-C01 v0.2 membalik urutan itu: normalisasi koma dulu, deduplikasi berdasarkan NIM, karantina anomali ke NaN, baru imputasi median dan dikunci 6 assert. (Target: 40 detik)
+:::
+
+## 3. *Desire*: Arsitektur Prompt 6-Komponen (`P-C01 v0.2`)
+
+Templat terbuka tanpa biaya API tambahan yang menjaga kendali verifikasi tetap di tangan manusia:
+
+| Komponen Prompt | Peran Pengendalian terhadap Keluaran AI |
+| :--- | :--- |
+| **`[ROLE]`** | Mengunci AI sebagai Tutor Python & Auditor Kualitas Data yang non-destruktif |
+| **`[CONTEXT]`** | Menetapkan nama berkas, kolom, kunci primer `NIM`, batas sah (`IPK` 0–4, `Kehadiran` 0–100), tanpa PII |
+| **`[TASK]`** | Mengurutkan 6 langkah wajib: *profiling* $\rightarrow$ koma ke titik $\rightarrow$ deduplikasi $\rightarrow$ karantina $\rightarrow$ median $\rightarrow$ `assert` |
+| **`[CONSTRAINTS]`** | Melarang keras `df.dropna()` global dan melarang AI mengarang angka sebelum kode dijalankan |
+| **`[OUTPUT FORMAT]`** | Mewajibkan diagnosis risiko, skrip berkomentar, ceklist manusia, dan catatan batas teknis |
+| **`[VERIFICATION]`** | Menetapkan gerbang objektif berupa **6 pernyataan `assert` *fail-fast*** |
+
+::: {.notes}
+Solusinya adalah arsitektur prompt 6-komponen pada P-C01 v0.2. Setiap blok mengunci perilaku AI secara eksplisit, terutama larangan dropna() global di Constraints dan kewajiban 6 pernyataan assert di Verification Criteria. (Target: 45 detik)
+:::
+
+## 4. Bukti Uji Empiris (`v0.1` vs `v0.2`)
+
+Diuji pada `datasets/04_akademik_survei_kotor.csv` (`150` baris sintetis anonim; `142` NIM unik; Python `3.13.7`):
+
+| Indikator Audit Kualitas Data | Baseline `v0.1` | Kontribusi `v0.2` | Dampak Integritas |
+| :--- | :---: | :---: | :--- |
+| **21 `IPK` berdesimal koma (`"3,07"`)** | Berubah jadi `NaN` | Dinormalisasi `"," -> "."` | `21` observasi terselamatkan |
+| **Deduplikasi kunci primer `NIM`** | `3` *near-duplicate* lolos | Tepat `8` duplikat dibuang | `142` entitas unik akurat |
+| **Retensi sampel mahasiswa unik** | `98/142` (**hilang `31%`**) | **`142/142` (`100%` utuh)** | Bebas bias penghapusan |
+| **Karantina anomali domain (`8` nilai)** | `0/8` (`IPK_max = 4.78`) | **`8/8` dikarantina** (`3.98`) | `IPK_std` akurat (`0.374` vs `0.573`) |
+| **Pengujian otomatis `assert`** | Tidak tersedia | **`6/6` `assert` PASS** | Jaminan *fail-fast* lokal |
+
+::: {.notes}
+Hasil uji pada 150 baris dataset bersama menunjukkan lonjakan kualitas yang terukur: retensi sampel naik dari 69% menjadi 100%, deteksi anomali naik dari 0/8 menjadi 8/8, standar deviasi IPK terkoreksi dari 0.573 menjadi 0.374, dan seluruh 6 pernyataan assert lulus. (Target: 45 detik)
+:::
+
+## 5. Cuplikan Kode & Log Audit *Fail-Fast* (`v0.2`)
+
+Diterapkan pada `04-03-01-p-c01.qmd` sebagai tindak lanjut *peer review* Tim 08 ([PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)):
+
+```python
+# 1. Normalisasi tanda desimal koma & deduplikasi berbasis kunci primer NIM
+df["IPK"] = pd.to_numeric(df["IPK"].astype(str).str.replace(",", "."), errors="coerce")
+df = df.drop_duplicates(subset=["NIM"]).copy()
+
+# 2. Karantina anomali domain ke NaN tanpa membuang baris mahasiswa sah
+df.loc[(df["IPK"] < 0.0) | (df["IPK"] > 4.0), "IPK"] = np.nan
+df.loc[(df["Kehadiran_Persen"] < 0.0) | (df["Kehadiran_Persen"] > 100.0), "Kehadiran_Persen"] = np.nan
+
+# 3. Imputasi median terukur & 6 pernyataan assert fail-fast
+for col in ["IPK", "Kehadiran_Persen"]:
+    df[col] = df[col].fillna(df[col].median())
+
+assert len(df) == 142 and df["NIM"].is_unique
+assert df["IPK"].between(0.0, 4.0).all()
+assert df["Kehadiran_Persen"].between(0.0, 100.0).all()
+assert df[["IPK", "Kehadiran_Persen"]].isna().sum().sum() == 0
+# Log Audit v0.2: 142 unik utuh | 8/8 anomali karantina | IPK_max=3.98 | IPK_std=0.374 | 6/6 ASSERT PASS
+```
+
+::: {.notes}
+Ini cuplikan inti yang dihasilkan P-C01 v0.2 sekaligus bukti realisasi saran peer review dari Tim 08 agar pembaca dapat melihat langsung mekanisme penyelamatan data dan log audit fail-fast pada kasus jebakan IPK lebih dari 4.00. (Target: 35 detik)
+:::
+
+## 6. Integrasi PUDAL & *Triune Intelligence* Tema 04
+
+```{mermaid}
+flowchart LR
+    K["K-C01 (04.01.01)<br/>Ragawa · Tim 07"] --> S["S-C01 (04.02.01)<br/>Maximillian · Tim 07"]
+    S --> P1["P-C01 (04.03.01)<br/>Nabil · Tim 07 (PR #20)"]
+    P1 --> P2["P-C02 (04.03.02)<br/>Tio · Tim 08"]
+    P2 --> C["C-C01 (04.04.01)<br/>Tim 07 + Tim 08 (PR #16)"]
+```
+
+* ***Individual Intelligence* (`II`):** Menetapkan aturan domain, merancang skenario jebakan, mengeksekusi Python lokal, dan menolak keluaran `v0.1`.
+* ***Collective Intelligence* (`CI`):** Integrasi jalur belajar Tim 07 + Tim 08 ([PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)) dan *peer review* lintas tim ([PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)).
+* ***Artificial Intelligence* (`AI`):** Generator kandidat kode di dalam pagar `[CONSTRAINTS]` dan `[VERIFICATION CRITERIA]`.
+
+::: {.notes}
+Dalam siklus PUDAL Tema 04, P-C01 menjembatani teori K-C01 dan praktik S-C01 di hulu sebelum masuk ke audit statistik P-C02 milik Tim 08 dan studi kasus C-C01 di PR #16. Pembagian Triune Intelligence jelas: manusia memegang kendali aturan dan verifikasi, kolaborasi tim menyelaraskan standar, dan AI bekerja dalam koridor terkendali. (Target: 35 detik)
+:::
+
+## 7. Validasi *Peer Review* Tim 08 & Batasan Kontribusi
+
+::: {.columns}
+::: {.column width="52%"}
+**Validasi Lintas Tim ([PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)):**
+
+* **Reviewer:** Eka Suci Ramadhani (`18225063` / `@lvdis29`, Tim 08) — *5 Desember 2026*.
+* **Keputusan:** **Approve** (lolos 5 aspek rubrik) & **`Merged` ke `main`** (*7 Desember 2026*).
+* **Tindak Lanjut:** Menambahkan *snippet* kode dan log audit perbandingan `v0.1` vs `v0.2` serta memperbarui tautan PR `#16`.
+:::
+
+::: {.column width="48%"}
+::: {.callout-warning title="Batasan & Aturan Berhenti (Stop Rule)"}
+* Baru teruji pada **1 dataset survei sintetis** (`n = 150`; anonim `18229xxx`; bebas PII).
+* ***Stop Rule* `15–20%`:** Jika nilai kosong atau anomali melebihi **15–20%** sampel, hentikan imputasi median otomatis dan lakukan audit manual data primer.
+:::
+:::
+:::
+
+::: {.notes}
+Artefak ini sudah melewati pemeriksaan lima aspek oleh Eka Suci Ramadhani dari Tim 08 dengan keputusan Approve dan sudah ter-merge ke main. Secara transparan saya juga menegaskan batasannya: baru diuji pada satu dataset sintetis 150 baris dan wajib tunduk pada Stop Rule 15–20% agar imputasi otomatis tidak merusak distribusi asli. (Target: 40 detik)
+:::
+
+## 8. *Action*: 3 Langkah Adopsi `P-C01 v0.2`
+
+1. **Salin Templat:** Buka `topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd` di repositori kelas ([PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)).
+2. **Sesuaikan Blok `[CONTEXT]`:** Masukkan nama kolom, kunci primer, dan batas nilai sah dataset Anda (pastikan bebas data pribadi/PII).
+3. **Kunci dengan `assert`:** Jalankan skrip di kernel Python lokal dan pastikan **seluruh `assert` bernilai `True`** sebelum visualisasi atau kesimpulan.
+
+::: {.callout-note title="Tautan Verifikasi Langsung"}
+[PR #20 (Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) · [PR #16 (Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) · [Paper Lengkap](paper-p-c01.qmd) · [Indeks Bukti](bukti/README.md)
+:::
+
+::: {.notes}
+Sebagai penutup pada tahap Action, pengguna cukup melakukan tiga langkah: salin templat P-C01 v0.2, sesuaikan blok Context tanpa PII, dan pastikan seluruh assert lulus di kernel lokal sebelum menarik kesimpulan. Terima kasih, saya siap menerima pertanyaan dan masukan. (Target: 30 detik)
+:::
+
+## Lampiran: Antisipasi Tanya-Jawab (*Q&A Defense*) {visibility="uncounted"}
+
+* **Mengapa tidak memakai `df.dropna()` agar skrip lebih ringkas?**
+  * Karena angka berkoma lokal (`"3,07"`) berubah menjadi `NaN` saat konversi numerik; `dropna()` menghapus **44 mahasiswa sah (`31%` sampel)** secara keliru.
+* **Apa batas peran `P-C01` (Tim 07) terhadap `P-C02` (Tim 08)?**
+  * `P-C01` menjaga kebersihan dan keutuhan data mentah di **hulu** (normalisasi, deduplikasi, karantina anomali), sedangkan `P-C02` mengaudit interpretasi korelasi/regresi di **hilir** agar bebas klaim kausal berlebihan.
+* **Kapan imputasi median otomatis tidak boleh digunakan?**
+  * Saat proporsi data kosong atau anomali pada suatu variabel melampaui **`15–20%`** (*stop rule*), karena imputasi masif akan mengecilkan varians dan mendistorsi distribusi asli.
+
+::: {.notes}
+Slide cadangan untuk sesi tanya-jawab panel. Tidak dihitung dalam total nomor slide utama.
+:::

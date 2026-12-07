@@ -1,24 +1,26 @@
 ---
-title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
+title: "Paket UAS KIPP 2026 — Tema 04: Coding & Data Analysis"
+subtitle: "Artefak P-C01 (04.03.01) — Code & Data Analysis Assistant"
+author: "Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07"
+date: "2026-12-07"
 ---
 
-Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
+Halaman ini merangkum seluruh berkas dokumentasi, bukti validasi lintas tim, makalah ilmiah, dan salindia presentasi **Pesan TAIDA (Fokus: *Problem Kontribusi*)** untuk kontribusi proyek terbuka *KIPP Triune Academic Commons* (`azral1962/kipp-triune-academic-commons`).
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
+## Ringkasan Identitas Proyek
+- **Mahasiswa:** Muhammad Nabil Aizar Ramadhan (`18225087`)
+- **Tim & Mitra:** Tim 07 (berpasangan dengan Tim 08) — Tema 04: *Coding & Data Analysis* (*Coding & Data Agent*)
+- **Artefak Kontribusi:** `P-C01` (`04.03.01`) — `topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd`
+- **Tautan Repositori Resmi:** [PR #20 (Artefak P-C01 — Approved & Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) · [PR #16 (Integrasi Tema 04 Tim 07+08 — Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)
 
+## Daftar Dokumen Paket UAS
 
-- [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
-- [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
-- [Showcase dan Hasil](03-showcase.qmd)
-- [Refleksi Individual](04-refleksi-individual.qmd)
-
-## Pemeriksaan submisi
-
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
-- [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
-- [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
-
-[Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)
+| No | Dokumen | Fungsi & Isi Utama |
+| :-: | :--- | :--- |
+| 1 | [01 — Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd) | Peta tim (Tim 07 & Tim 08), kebutuhan pengguna, peran tiap anggota, serta status PR `#20` dan PR `#16` (`Merged`). |
+| 2 | [02 — Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd) | Bukti *peer review* Tim 08 (`@lvdis29`), hasil uji reproduksibel `v0.1` vs `v0.2`, daftar sumber, dan deklarasi AI. |
+| 3 | [03 — Showcase dan Hasil](03-showcase.qmd) | Alur demo *Showcase* Minggu 16, keterpaduan TAIDA & II/CI/AI, batasan artefak, dan catatan panel. |
+| 4 | [04 — Refleksi Individual](04-refleksi-individual.qmd) | Refleksi pribadi (400–600 kata) mencakup kontribusi, kolaborasi, integritas AI, dan pembelajaran. |
+| 5 | **[Paper Pesan TAIDA — `paper-p-c01.qmd`](paper-p-c01.qmd)** | Makalah lengkap fokus *Problem Kontribusi* memuat arsitektur 6-komponen, kode & log audit `v0.1` vs `v0.2`, serta bukti *peer review*. |
+| 6 | **[Slide Deck Presentasi — `slides-p-c01.qmd`](slides-p-c01.qmd)** | Salindia RevealJS beralur TAIDA lengkap dengan diagram PUDAL, *speaker notes* 6 menit, dan lampiran *Q&A Defense*. |
+| 7 | [Indeks Bukti Repositori — `bukti/README.md`](bukti/README.md) | Daftar terpusat seluruh tautan PR, log pengujian reproduksibel, dan status verifikasi aktual. |

@@ -4,12 +4,21 @@ title: "Review, Uji Pengguna, dan Revisi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/02-review-dan-uji.qmd)
 
-
-**ID artefak, PR, dan hasil validasi:** [Tautkan].
+**ID artefak, PR, dan hasil validasi:** `P-C01` (`04.03.01` — *Code & Data Analysis Assistant*, `topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd`) · [PR #20 (Approved & Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) · Terhubung ke PR integrasi Tema 04 Tim 07+08 [PR #16 (Merged)](https://github.com/azral1962/kipp-triune-academic-commons/pull/16).
 
 | Bukti | Temuan/masukan | Tindakan dan hasil revisi | Kontributor dan tautan |
-|---|---|---|---|
-| Review lintas tim | [Isi reviewer, tanggal, komentar substantif] | [Isi] | [Isi] |
-| Uji pengguna di luar tim | [Isi tugas, minimal 2 pengguna, hasil dan batas uji] | [Isi] | [Isi] |
+| :--- | :--- | :--- | :--- |
+| **Review lintas tim (masuk ke PR `#20`)** | **Eka Suci Ramadhani** (`18225063` / `@lvdis29`, Tim 08 — `2026-12-05`) memberikan keputusan **Approve** (lolos 5 aspek: kebenaran, kemudahan dipahami, reproduksibilitas, kegunaan bagi sasaran, serta privasi & etika AI). Saran tindak lanjut: tambahkan contoh ringkas *snippet* kode dan log ringkasan audit perbandingan `v0.1` vs `v0.2` pada kasus jebakan `IPK > 4.00`, serta perbarui tautan PR setelah *review* selesai. | Menambahkan blok perbandingan *snippet* kode dan log ringkasan audit `v0.1` vs `v0.2` pada skenario jebakan `IPK > 4.00` ke dalam `04-03-01-p-c01.qmd`, membalas komentar `@lvdis29`, dan memperbarui tautan PR `#16` pada deskripsi PR `#20` hingga resmi **`Merged` ke `main`** (`2026-12-07`). | Muhammad Nabil Aizar Ramadhan (`18225087`) & `@lvdis29` · [PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) |
+| **Review lintas tim (keluar ke tim lain)** | Tidak dilakukan *peer review* keluar pada PR tim lain; status ini telah dikonfirmasi langsung kepada dosen pengampu bahwa pengumpulan tetap aman tanpa ulasan keluar tambahan. | Dicatat apa adanya sesuai fakta lapangan tanpa klaim *review* fiktif. | Muhammad Nabil Aizar Ramadhan (`18225087`) — terkonfirmasi dosen |
+| **Uji skenario & validasi reproduksibilitas** | Uji langsung pada `datasets/04_akademik_survei_kotor.csv` (`150` baris sintetis anonim; `142` mahasiswa unik; `Python 3.13.7`) serta pemeriksaan replikasi oleh *reviewer* Tim 08 (`@lvdis29`) menunjukkan baseline `v0.1` menghapus `44` responden sah (`31%`) akibat desimal koma (`"3,07"`) dan meloloskan `8` anomali (`IPK = 4.78`, `Kehadiran = 122.0%`). **Batas uji:** baru diuji pada 1 dataset survei tabular sintetis (`n = 150`); uji coba terpisah pada responden pengguna tambahan di luar tim belum dilaksanakan. | Memperketat blok `[CONSTRAINTS]` (larangan `df.dropna()` global), mengunci urutan normalisasi koma $\to$ deduplikasi `subset=["NIM"]` $\to$ karantina anomali $\to$ imputasi median $\to$ `6/6 assert` *fail-fast* (`142/142` utuh, `8/8` anomali dikarantina, `IPK_max = 3.98`, `std = 0.374`), serta menetapkan *stop rule* jika nilai kosong/anomali melebihi `15–20%`. | Muhammad Nabil Aizar Ramadhan (`18225087`) · [PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20) · [PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16) |
 
-Cantumkan sumber yang diperiksa dan deklarasi AI: alat, tujuan, keluaran yang dipakai/ditolak, pemeriksaan manusia dan keterbatasan. Jangan publikasikan data pribadi atau materi tanpa izin.
+#### Daftar Sumber yang Diperiksa
+1. Repositori resmi proyek kelas: `azral1962/kipp-triune-academic-commons` — Artefak `04-03-01-p-c01.qmd` ([PR #20](https://github.com/azral1962/kipp-triune-academic-commons/pull/20)) dan integrasi *Learning Path* & *Case Study* Tema 04 ([PR #16](https://github.com/azral1962/kipp-triune-academic-commons/pull/16)).
+2. Dataset bersama & notebook verifikasi Tema 04: `datasets/04_akademik_survei_kotor.csv` (`150` baris sintetis anonim berpola NIM `18229xxx`; `142` mahasiswa unik) dan `notebooks/04_02_01_analisis_verifikasi_akademik.ipynb`.
+3. Dokumentasi resmi `pandas` (`pandas.to_numeric`, `DataFrame.drop_duplicates`, `Series.between`) — <https://pandas.pydata.org/docs/>.
+4. Dokumentasi resmi `NumPy` (`numpy.nan`) — <https://numpy.org/doc/>.
+
+#### Deklarasi Penggunaan AI
+- **Alat & Tujuan:** AI digunakan sebagai objek uji untuk menjalankan templat prompt `P-C01` pada dataset survei kotor (`v0.1` vs `v0.2`) serta sebagai alat bantu penyelarasan bahasa dokumentasi agar ringkas dan runtut.
+- **Keluaran yang Ditolak & Pemeriksaan Manual:** Keluaran AI pada versi awal (`v0.1`) yang memakai `df.dropna()` secara global dan meloloskan nilai anomali (`IPK = 4.78`, `Kehadiran_Persen = 122.0`) ditolak setelah diperiksa manual terhadap isi `datasets/04_akademik_survei_kotor.csv`. Penulis memperketat bagian `[CONSTRAINTS]` dan `[VERIFICATION CRITERIA]` (`6` pernyataan `assert`) pada `v0.2` dan memverifikasi ulang seluruh `142` entitas unik di kernel Python `3.13.7`.
+- **Keterbatasan & Privasi:** Prompt tidak menghilangkan risiko halusinasi model sehingga pemeriksaan akhir wajib dijalankan di kernel Python lokal oleh manusia. Seluruh pengujian memakai data sintetis anonim; tidak ada informasi identitas pribadi (*PII*), *secrets*, maupun referensi karangan yang dipublikasikan.
