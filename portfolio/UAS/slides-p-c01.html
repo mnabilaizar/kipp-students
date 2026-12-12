@@ -504,7 +504,7 @@ Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07
 </div>
 <ul>
 <li><strong><em>Individual Intelligence</em> (<code>II</code>):</strong> Menetapkan aturan domain, merancang skenario jebakan, mengeksekusi Python lokal, dan menolak keluaran <code>v0.1</code>.</li>
-<li><strong><em>Collective Intelligence</em> (<code>CI</code>):</strong> Integrasi jalur belajar Tim 07 + Tim 08 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>) dan <em>peer review</em> lintas tim (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>).</li>
+<li><strong><em>Collective Intelligence</em> (<code>CI</code>):</strong> Integrasi <em>Learning Path</em> Tim 07 + Tim 08 (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>, dikoordinasikan leader tim) dan <em>peer review</em> lintas tim (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>).</li>
 <li><strong><em>Artificial Intelligence</em> (<code>AI</code>):</strong> Generator kandidat kode di dalam pagar <code>[CONSTRAINTS]</code> dan <code>[VERIFICATION CRITERIA]</code>.</li>
 </ul>
 <aside class="notes">
@@ -529,7 +529,8 @@ Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07
 <ul>
 <li><strong>Reviewer:</strong> Eka Suci Ramadhani (<code>18225063</code> / <code>@lvdis29</code>, Tim 08) — <em>5 Desember 2026</em>.</li>
 <li><strong>Keputusan:</strong> <strong>Approve</strong> (lolos 5 aspek rubrik) &amp; <strong><code>Merged</code> ke <code>main</code></strong> (<em>7 Desember 2026</em>).</li>
-<li><strong>Tindak Lanjut:</strong> Menambahkan <em>snippet</em> kode dan log audit perbandingan <code>v0.1</code> vs <code>v0.2</code> serta memperbarui tautan PR <code>#16</code>.</li>
+<li><strong>Tindak Lanjut:</strong> Menambahkan <em>snippet</em> kode &amp; log audit <code>v0.1</code> vs <code>v0.2</code> serta memperbarui tautan PR <code>#16</code>.</li>
+<li><strong>Catatan Transparan:</strong> Tidak melakukan <em>review</em> keluar sesuai konfirmasi dosen saat UAS.</li>
 </ul>
 </div><div class="column" style="width:48%;">
 <div class="callout callout-warning callout-titled callout-style-default">
@@ -542,7 +543,7 @@ Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07
 </div>
 <div class="callout-content">
 <ul>
-<li>Baru teruji pada <strong>1 dataset survei sintetis</strong> (<code>n = 150</code>; anonim <code>18229xxx</code>; bebas PII).</li>
+<li>Baru teruji pada <strong>1 dataset survei sintetis</strong> (<code>n = 150</code>; anonim <code>18229xxx</code>; bebas PII) tanpa uji responden luar tim.</li>
 <li><strong><em>Stop Rule</em> <code>15–20%</code>:</strong> Jika nilai kosong atau anomali melebihi <strong>15–20%</strong> sampel, hentikan imputasi median otomatis dan lakukan audit manual data primer.</li>
 </ul>
 </div>
@@ -550,7 +551,7 @@ Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07
 </div>
 </div></div>
 <aside class="notes">
-<p>Artefak ini sudah melewati pemeriksaan lima aspek oleh Eka Suci Ramadhani dari Tim 08 dengan keputusan Approve dan sudah ter-merge ke main. Secara transparan saya juga menegaskan batasannya: baru diuji pada satu dataset sintetis 150 baris dan wajib tunduk pada Stop Rule 15–20% agar imputasi otomatis tidak merusak distribusi asli. (Target: 40 detik)</p>
+<p>Artefak ini sudah melewati pemeriksaan lima aspek oleh Eka Suci Ramadhani dari Tim 08 dengan keputusan Approve dan sudah ter-merge ke main. Secara transparan saya juga menegaskan batasannya: baru diuji pada satu dataset sintetis 150 baris, tidak melakukan review keluar sesuai konfirmasi dosen, dan wajib tunduk pada Stop Rule 15–20% agar imputasi otomatis tidak merusak distribusi asli. (Target: 40 detik)</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;
@@ -563,13 +564,37 @@ Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07
           display:block!important;
       }</style></aside>
 </section>
-<section id="action-3-langkah-adopsi-p-c01-v0.2" class="slide level2">
-<h2>8. <em>Action</em>: 3 Langkah Adopsi <code>P-C01 v0.2</code></h2>
-<ol type="1">
-<li><strong>Salin Templat:</strong> Buka <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code> di repositori kelas (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>).</li>
-<li><strong>Sesuaikan Blok <code>[CONTEXT]</code>:</strong> Masukkan nama kolom, kunci primer, dan batas nilai sah dataset Anda (pastikan bebas data pribadi/PII).</li>
-<li><strong>Kunci dengan <code>assert</code>:</strong> Jalankan skrip di kernel Python lokal dan pastikan <strong>seluruh <code>assert</code> bernilai <code>True</code></strong> sebelum visualisasi atau kesimpulan.</li>
-</ol>
+<section id="action-protokol-adopsi-15-menit-umpan-balik" class="slide level2">
+<h2>8. <em>Action</em>: Protokol Adopsi 15 Menit &amp; Umpan Balik</h2>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tahap &amp; Durasi</th>
+<th style="text-align: left;">Langkah Eksekusi Praktis</th>
+<th style="text-align: left;">Target Hasil Terukur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Salin (<code>Menit 0–3</code>)</strong></td>
+<td style="text-align: left;">Ambil <code>04-03-01-p-c01.qmd</code> dari <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20 (Merged)</a>.</td>
+<td style="text-align: left;">6 komponen prompt terpasang utuh.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Atur (<code>Menit 4–8</code>)</strong></td>
+<td style="text-align: left;">Isi kolom, kunci primer, &amp; batas domain di <code>[CONTEXT]</code> (bebas PII).</td>
+<td style="text-align: left;">Aturan domain terkunci sebelum kode dibuat.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Kunci (<code>Menit 9–15</code>)</strong></td>
+<td style="text-align: left;">Jalankan skrip di kernel lokal &amp; cek <code>assert</code> + <em>stop rule</em> <code>15–20%</code>.</td>
+<td style="text-align: left;"><strong>6/6 <code>assert</code> PASS</strong> sebelum analisis statistik.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Umpan Balik Hasil:</strong> Laporkan log audit (<code>NIM</code> unik, rasio karantina, &amp; <em>edge-case</em> skema baru) melalui komentar/Issue <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> dan register <a href="../../portfolio/UAS/02-review-dan-uji.html">02-review-dan-uji.qmd</a>.</li>
+</ul>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -584,7 +609,7 @@ Muhammad Nabil Aizar Ramadhan (18225087) — Tim 07
 </div>
 </div>
 <aside class="notes">
-<p>Sebagai penutup pada tahap Action, pengguna cukup melakukan tiga langkah: salin templat P-C01 v0.2, sesuaikan blok Context tanpa PII, dan pastikan seluruh assert lulus di kernel lokal sebelum menarik kesimpulan. Terima kasih, saya siap menerima pertanyaan dan masukan. (Target: 30 detik)</p>
+<p>Sebagai penutup pada tahap Action, adopsi P-C01 v0.2 dirancang selesai dalam 15 menit: menit 0 sampai 3 menyalin templat dari PR #20, menit 4 sampai 8 mengisi batas domain pada blok Context tanpa PII, dan menit 9 sampai 15 menjalankan kode di kernel lokal hingga seluruh 6 pernyataan assert lulus. Hasil log audit dan temuan skema baru dilaporkan kembali melalui komentar PR #20 dan register portofolio. Terima kasih, saya siap menerima pertanyaan dan masukan. (Target: 35 detik)</p>
 <style type="text/css">
         span.MJX_Assistive_MathML {
           position:absolute!important;

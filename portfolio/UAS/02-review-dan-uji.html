@@ -323,8 +323,8 @@ window.Quarto = {
 </header>
 
 
-<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
-<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>, <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20 (Approved &amp; Merged)</a> · Terhubung ke PR integrasi Tema 04 Tim 07+08 <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16 (Merged)</a>.</p>
+<p><a href="../../portfolio/UAS/index.html">Indeks</a> · <a href="../../portfolio/UAS/paper-p-c01.html">Paper Lengkap</a> · <a href="../../portfolio/UAS/slides-p-c01.html">Slide Deck</a> · <a href="../../examples/UAS/02-review-dan-uji.html">Contoh</a></p>
+<p><strong>ID artefak, PR, dan hasil validasi:</strong> <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>, <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20 (Approved &amp; Merged)</a> · Terintegrasi sebagai gerbang validasi hulu pada <em>Learning Path</em> &amp; <em>Case Study</em> Tema 04 Tim 07+08 <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16 (Merged)</a> (penyusunan dokumen induk <em>Learning Path</em> dikoordinasikan leader tim).</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -343,14 +343,14 @@ window.Quarto = {
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>Review lintas tim (keluar ke tim lain)</strong></td>
-<td style="text-align: left;">Tidak dilakukan <em>peer review</em> keluar pada PR tim lain; status ini telah dikonfirmasi langsung kepada dosen pengampu bahwa pengumpulan tetap aman tanpa ulasan keluar tambahan.</td>
+<td style="text-align: left;">Tidak dilakukan <em>peer review</em> keluar pada PR tim lain sesuai konfirmasi langsung kepada dosen pengampu saat UAS bahwa status pengumpulan telah aman tanpa ulasan keluar tambahan.</td>
 <td style="text-align: left;">Dicatat apa adanya sesuai fakta lapangan tanpa klaim <em>review</em> fiktif.</td>
 <td style="text-align: left;">Muhammad Nabil Aizar Ramadhan (<code>18225087</code>) — terkonfirmasi dosen</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Uji skenario &amp; validasi reproduksibilitas</strong></td>
 <td style="text-align: left;">Uji langsung pada <code>datasets/04_akademik_survei_kotor.csv</code> (<code>150</code> baris sintetis anonim; <code>142</code> mahasiswa unik; <code>Python 3.13.7</code>) serta pemeriksaan replikasi oleh <em>reviewer</em> Tim 08 (<code>@lvdis29</code>) menunjukkan baseline <code>v0.1</code> menghapus <code>44</code> responden sah (<code>31%</code>) akibat desimal koma (<code>"3,07"</code>) dan meloloskan <code>8</code> anomali (<code>IPK = 4.78</code>, <code>Kehadiran = 122.0%</code>). <strong>Batas uji:</strong> baru diuji pada 1 dataset survei tabular sintetis (<code>n = 150</code>); uji coba terpisah pada responden pengguna tambahan di luar tim belum dilaksanakan.</td>
-<td style="text-align: left;">Memperketat blok <code>[CONSTRAINTS]</code> (larangan <code>df.dropna()</code> global), mengunci urutan normalisasi koma <span class="math inline">\(\to\)</span> deduplikasi <code>subset=["NIM"]</code> <span class="math inline">\(\to\)</span> karantina anomali <span class="math inline">\(\to\)</span> imputasi median <span class="math inline">\(\to\)</span> <code>6/6 assert</code> <em>fail-fast</em> (<code>142/142</code> utuh, <code>8/8</code> anomali dikarantina, <code>IPK_max = 3.98</code>, <code>std = 0.374</code>), serta menetapkan <em>stop rule</em> jika nilai kosong/anomali melebihi <code>15–20%</code>.</td>
+<td style="text-align: left;">Memperketat blok <code>[CONSTRAINTS]</code> (larangan <code>df.dropna()</code> global), mengunci urutan normalisasi koma <span class="math inline">\(\to\)</span> deduplikasi <code>subset=["NIM"]</code> <span class="math inline">\(\to\)</span> karantina anomali <span class="math inline">\(\to\)</span> imputasi median <span class="math inline">\(\to\)</span> <code>6/6 assert</code> <em>fail-fast</em> (<code>142/142</code> utuh, <code>8/8</code> anomali dikarantina, <code>IPK_max = 3.98</code>, <code>std = 0.374</code>), menetapkan <em>stop rule</em> (<code>15–20%</code>), serta merumuskan protokol adopsi 15 menit dan mekanisme umpan balik log audit melalui komentar/Issue PR <code>#20</code>.</td>
 <td style="text-align: left;">Muhammad Nabil Aizar Ramadhan (<code>18225087</code>) · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> · <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a></td>
 </tr>
 </tbody>

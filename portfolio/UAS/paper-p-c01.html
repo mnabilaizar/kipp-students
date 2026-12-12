@@ -357,7 +357,8 @@ window.Quarto = {
   <li><a href="#metodologi-perancangan-dan-protokol-pengujian" id="toc-metodologi-perancangan-dan-protokol-pengujian" class="nav-link" data-scroll-target="#metodologi-perancangan-dan-protokol-pengujian"><span class="header-section-number">3</span> Metodologi Perancangan dan Protokol Pengujian</a>
   <ul class="collapse">
   <li><a href="#arsitektur-prompt-6-komponen-p-c01-v0.2" id="toc-arsitektur-prompt-6-komponen-p-c01-v0.2" class="nav-link" data-scroll-target="#arsitektur-prompt-6-komponen-p-c01-v0.2"><span class="header-section-number">3.1</span> Arsitektur Prompt 6-Komponen (<code>P-C01 v0.2</code>)</a></li>
-  <li><a href="#spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" id="toc-spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" class="nav-link" data-scroll-target="#spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi"><span class="header-section-number">3.2</span> Spesifikasi Dataset Uji Bersama dan Protokol Evaluasi</a></li>
+  <li><a href="#protokol-adopsi-awal-15-menit-dan-mekanisme-umpan-balik-hasil" id="toc-protokol-adopsi-awal-15-menit-dan-mekanisme-umpan-balik-hasil" class="nav-link" data-scroll-target="#protokol-adopsi-awal-15-menit-dan-mekanisme-umpan-balik-hasil"><span class="header-section-number">3.2</span> Protokol Adopsi Awal (15 Menit) dan Mekanisme Umpan Balik Hasil</a></li>
+  <li><a href="#spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" id="toc-spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" class="nav-link" data-scroll-target="#spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi"><span class="header-section-number">3.3</span> Spesifikasi Dataset Uji Bersama dan Protokol Evaluasi</a></li>
   </ul></li>
   <li><a href="#hasil-pengujian-empiris-dan-pembahasan" id="toc-hasil-pengujian-empiris-dan-pembahasan" class="nav-link" data-scroll-target="#hasil-pengujian-empiris-dan-pembahasan"><span class="header-section-number">4</span> Hasil Pengujian Empiris dan Pembahasan</a>
   <ul class="collapse">
@@ -367,7 +368,7 @@ window.Quarto = {
   </ul></li>
   <li><a href="#validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai" id="toc-validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai" class="nav-link" data-scroll-target="#validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai"><span class="header-section-number">5</span> Validasi Lintas Tim, Integrasi Ekosistem, dan Integritas AI</a>
   <ul class="collapse">
-  <li><a href="#bukti-peer-review-lintas-tim-tim-08-ke-tim-07" id="toc-bukti-peer-review-lintas-tim-tim-08-ke-tim-07" class="nav-link" data-scroll-target="#bukti-peer-review-lintas-tim-tim-08-ke-tim-07"><span class="header-section-number">5.1</span> Bukti <em>Peer Review</em> Lintas Tim (<code>Tim 08</code> ke <code>Tim 07</code>)</a></li>
+  <li><a href="#register-bukti-validasi-dan-interaksi-lintas-tim" id="toc-register-bukti-validasi-dan-interaksi-lintas-tim" class="nav-link" data-scroll-target="#register-bukti-validasi-dan-interaksi-lintas-tim"><span class="header-section-number">5.1</span> Register Bukti Validasi dan Interaksi Lintas Tim</a></li>
   <li><a href="#pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai" id="toc-pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai" class="nav-link" data-scroll-target="#pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai"><span class="header-section-number">5.2</span> Pembagian Peran Kolaboratif dan Transparansi Penggunaan AI</a></li>
   </ul></li>
   <li><a href="#batasan-kontribusi-dan-aturan-berhenti-stop-rule" id="toc-batasan-kontribusi-dan-aturan-berhenti-stop-rule" class="nav-link" data-scroll-target="#batasan-kontribusi-dan-aturan-berhenti-stop-rule"><span class="header-section-number">6</span> Batasan Kontribusi dan Aturan Berhenti (<em>Stop Rule</em>)</a></li>
@@ -416,7 +417,7 @@ window.Quarto = {
 <div>
   <div class="abstract">
     <div class="block-title">Abstrak</div>
-    <p>Penggunaan model bahasa besar (<em>Large Language Models</em>) untuk membantu mahasiswa membersihkan data survei akademik kerap menghasilkan skrip Python yang berjalan mulus tanpa galat sintaksis, tetapi merusak integritas statistik secara diam-diam. Dalam pengembangan portal terbuka <em>KIPP Triune Academic Commons</em>, ditemukan celah kontribusi berupa ketiadaan templat prompt pembersihan data akademik yang bersifat non-destruktif, mengenali format angka desimal lokal, serta mengunci verifikasi otomatis sebelum analisis lanjutan. Makalah ini mendokumentasikan perancangan, implementasi, dan evaluasi artefak <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>) menggunakan arsitektur prompt 6-komponen (<em>Role, Context, Task, Constraints, Output Format,</em> dan <em>Verification Criteria</em>) dalam kerangka komunikasi Pesan TAIDA dengan fokus <em>Problem Kontribusi</em>. Pengujian empiris pada dataset bersama <code>datasets/04_akademik_survei_kotor.csv</code> (<code>150</code> baris sintetis anonim; <code>142</code> mahasiswa unik) menunjukkan bahwa prompt bebas (<code>v0.1</code>) menghapus 44 mahasiswa sah (<code>31%</code> sampel) akibat tanda desimal koma (<code>"3,07"</code>) yang diikuti pemanggilan <code>df.dropna()</code>, meloloskan 3 <em>near-duplicate</em>, serta membiarkan 8 anomali domain (<code>IPK</code> hingga <code>4.78</code> dan <code>Kehadiran_Persen</code> hingga <code>122.0%</code>) masuk ke perhitungan statistik (<code>IPK_std = 0.573</code>). Sebaliknya, templat <code>P-C01 v0.2</code> mempertahankan <code>142/142</code> mahasiswa unik (<code>100%</code>), membuang tepat 8 baris duplikat melalui kunci primer <code>NIM</code>, mengkarantina <code>8/8</code> anomali domain sebelum imputasi median (<code>IPK_max = 3.98</code>; <code>IPK_std = 0.374</code>), dan lulus <code>6/6</code> pernyataan <code>assert</code> <em>fail-fast</em>. Artefak telah disetujui (<em>Approved</em>) melalui <em>peer review</em> lintas tim oleh Tim 08 (<code>@lvdis29</code>) dan resmi tergabung (<em>merged</em>) ke cabang <code>main</code> repositori kelas melalui PR <code>#20</code> dan PR <code>#16</code>, dilengkapi batasan metodologis serta aturan berhenti (<em>stop rule</em>) penghentian imputasi otomatis apabila proporsi data kosong atau anomali melampaui <code>15–20%</code>.</p>
+    <p>Penggunaan model bahasa besar (<em>Large Language Models</em>) untuk membantu mahasiswa membersihkan data survei akademik kerap menghasilkan skrip Python yang berjalan mulus tanpa galat sintaksis, tetapi merusak integritas statistik secara diam-diam. Dalam pengembangan portal terbuka <em>KIPP Triune Academic Commons</em>, ditemukan celah kontribusi berupa ketiadaan templat prompt pembersihan data akademik yang bersifat non-destruktif, mengenali format angka desimal lokal, serta mengunci verifikasi otomatis sebelum analisis lanjutan. Makalah ini mendokumentasikan perancangan, implementasi, dan evaluasi artefak <code>P-C01</code> (<code>04.03.01</code> — <em>Code &amp; Data Analysis Assistant</em>) menggunakan arsitektur prompt 6-komponen (<em>Role, Context, Task, Constraints, Output Format,</em> dan <em>Verification Criteria</em>) dalam kerangka komunikasi Pesan TAIDA dengan fokus <em>Problem Kontribusi</em>. Pengujian empiris pada dataset bersama <code>datasets/04_akademik_survei_kotor.csv</code> (<code>150</code> baris sintetis anonim; <code>142</code> mahasiswa unik) menunjukkan bahwa prompt bebas (<code>v0.1</code>) menghapus 44 mahasiswa sah (<code>31%</code> sampel) akibat tanda desimal koma (<code>"3,07"</code>) yang diikuti pemanggilan <code>df.dropna()</code>, meloloskan 3 <em>near-duplicate</em>, serta membiarkan 8 anomali domain (<code>IPK</code> hingga <code>4.78</code> dan <code>Kehadiran_Persen</code> hingga <code>122.0%</code>) masuk ke perhitungan statistik (<code>IPK_std = 0.573</code>). Sebaliknya, templat <code>P-C01 v0.2</code> mempertahankan <code>142/142</code> mahasiswa unik (<code>100%</code>), membuang tepat 8 baris duplikat melalui kunci primer <code>NIM</code>, mengkarantina <code>8/8</code> anomali domain sebelum imputasi median (<code>IPK_max = 3.98</code>; <code>IPK_std = 0.374</code>), dan lulus <code>6/6</code> pernyataan <code>assert</code> <em>fail-fast</em>. Artefak dirancang untuk diadopsi melalui protokol awal 15 menit disertai mekanisme umpan balik log audit pada repositori kelas, telah disetujui (<em>Approved</em>) oleh Tim 08 (<code>@lvdis29</code>), dan resmi tergabung (<em>merged</em>) ke cabang <code>main</code> melalui PR <code>#20</code> dan PR <code>#16</code> dengan batasan aturan berhenti (<em>stop rule</em>) apabila anomali melampaui <code>15–20%</code>.</p>
   </div>
 </div>
 
@@ -445,7 +446,7 @@ window.Quarto = {
 <li>Merumuskan celah verifikasi data pada asisten AI pemrograman akademik ke dalam struktur komunikasi <strong>Pesan TAIDA</strong> dengan fokus lapisan <strong>c.&nbsp;Problem Kontribusi</strong>.</li>
 <li>Merancang arsitektur prompt 6-komponen (<code>P-C01 v0.2</code>) yang mengunci urutan pemrosesan data secara deterministik dan menutup ruang penghapusan sampel secara global.</li>
 <li>Membuktikan efektivitas arsitektur tersebut secara kuantitatif dan reproduksibel terhadap dataset survei kotor bersama (<code>datasets/04_akademik_survei_kotor.csv</code>) dibandingkan dengan pendekatan prompt bebas (<code>v0.1</code>).</li>
-<li>Mendokumentasikan integrasi artefak dalam siklus <strong>PUDAL</strong> (<em>Perceive–Understand–Decide–Act–Learn</em>) bersama Tim 07 dan Tim 08, catatan <em>peer review</em> lintas tim, serta batas keberlakuan (<em>stop rule</em>) secara transparan.</li>
+<li>Mendokumentasikan protokol adopsi awal 15 menit beserta mekanisme umpan baliknya, integrasi artefak dalam siklus <strong>PUDAL</strong> (<em>Perceive–Understand–Decide–Act–Learn</em>) bersama Tim 07 dan Tim 08, catatan <em>peer review</em> lintas tim, serta batas keberlakuan (<em>stop rule</em>) secara transparan.</li>
 </ol>
 </section>
 </section>
@@ -497,8 +498,8 @@ Tabel&nbsp;1: Pemetaan Strategi Komunikasi Pesan TAIDA (Fokus: <em>Problem Kontr
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>Action (<code>A</code>)</strong></td>
-<td style="text-align: left;">Mampu langsung menerapkan langkah verifikasi secara mandiri.</td>
-<td style="text-align: left;">Mengarahkan pengguna menyalin <code>04-03-01-p-c01.qmd</code> dari PR <code>#20</code>, mengisi blok <code>[CONTEXT]</code> tanpa PII, dan menjalankan 6 uji <code>assert</code> lokal.</td>
+<td style="text-align: left;">Mampu mengeksekusi adopsi awal terukur dan melaporkan hasilnya.</td>
+<td style="text-align: left;">Memandu pengguna menjalankan <strong>protokol 15 menit pertama</strong> (<code>Menit 0–3</code> salin templat di PR <code>#20</code>, <code>Menit 4–8</code> isi <code>[CONTEXT]</code> bebas PII, <code>Menit 9–15</code> eksekusi 6 <code>assert</code> lokal) dan melaporkan log audit atau <em>edge-case</em> melalui komentar/Issue PR <code>#20</code> serta <code>02-review-dan-uji.qmd</code>.</td>
 </tr>
 </tbody>
 </table>
@@ -512,7 +513,7 @@ Tabel&nbsp;1: Pemetaan Strategi Komunikasi Pesan TAIDA (Fokus: <em>Problem Kontr
 </section>
 <section id="keterpaduan-siklus-pudal-dan-triune-intelligence" class="level3" data-number="2.3">
 <h3 data-number="2.3" class="anchored" data-anchor-id="keterpaduan-siklus-pudal-dan-triune-intelligence"><span class="header-section-number">2.3</span> Keterpaduan Siklus PUDAL dan <em>Triune Intelligence</em></h3>
-<p>Ekosistem <em>KIPP Triune Academic Commons</em> dibangun di atas prinsip <strong><em>Triune Intelligence</em></strong> yang memadukan <strong><em>Individual Intelligence</em> (<code>II</code>)</strong>, <strong><em>Collective Intelligence</em> (<code>CI</code>)</strong>, dan <strong><em>Artificial Intelligence</em> (<code>AI</code>)</strong> ke dalam alur belajar <strong>PUDAL</strong>. Pada Tema 04 (<em>Coding &amp; Data Agent</em>), alur kolaborasi lintas artefak antara Tim 07 dan Tim 08 dirancang sebagai satu rantai kendali mutu yang saling melengkapi (<a href="#fig-pudal" class="quarto-xref">Gambar&nbsp;1</a>):</p>
+<p>Ekosistem <em>KIPP Triune Academic Commons</em> dibangun di atas prinsip <strong><em>Triune Intelligence</em></strong> yang memadukan <strong><em>Individual Intelligence</em> (<code>II</code>)</strong>, <strong><em>Collective Intelligence</em> (<code>CI</code>)</strong>, dan <strong><em>Artificial Intelligence</em> (<code>AI</code>)</strong> ke dalam alur belajar <strong>PUDAL</strong>. Pada Tema 04 (<em>Coding &amp; Data Agent</em>), penyusunan dokumen induk <em>Learning Path</em> (<code>learning-paths/04-coding-data.qmd</code> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>) dikoordinasikan oleh pemimpin tim (<code>Fakhri Athallah Dwi Andeo</code> dari Tim 07 dan <code>Eka Suci Ramadhani</code> dari Tim 08), sementara artefak <code>P-C01</code> yang dirancang penulis menjadi gerbang wajib tahap <strong>Act</strong> dan <strong>Learn</strong> di dalam rantai kendali mutu lintas tim tersebut (<a href="#fig-pudal" class="quarto-xref">Gambar&nbsp;1</a>):</p>
 <div class="cell" data-layout-align="default">
 <div class="cell-output-display">
 <div id="fig-pudal" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -529,7 +530,7 @@ Gambar&nbsp;1: Posisi artefak P-C01 dalam rantai integrasi siklus PUDAL Tema 04 
 </div>
 </div>
 </div>
-<p>Dalam rantai kerja tersebut, <code>P-C01</code> menempati posisi krusial pada tahap <strong>Act</strong> dan <strong>Learn</strong> di sisi hulu pengolahan data. Artefak ini menerima aturan validitas domain dari modul <em>Knowledge</em> (<code>K-C01</code>) dan prosedur praktis dari modul <em>Skills</em> (<code>S-C01</code>), lalu memastikan bahwa dataset mentah telah bersih secara non-destruktif sebelum masuk ke tahap audit interpretasi korelasi dan regresi di sisi hilir (<code>P-C02</code>).</p>
+<p>Dalam rantai kerja tersebut, <code>P-C01</code> menerima aturan validitas domain dari modul <em>Knowledge</em> (<code>K-C01</code>) dan prosedur praktis dari modul <em>Skills</em> (<code>S-C01</code>), lalu memastikan bahwa dataset mentah telah bersih secara non-destruktif sebelum masuk ke tahap audit interpretasi korelasi dan regresi di sisi hilir (<code>P-C02</code>).</p>
 </section>
 </section>
 <section id="metodologi-perancangan-dan-protokol-pengujian" class="level2" data-number="3">
@@ -602,8 +603,8 @@ transparan, mudah dipahami mahasiswa, dan dapat diverifikasi ulang secara lokal.
 - Berkas data: `datasets/04_akademik_survei_kotor.csv` (data sintetis anonim, bebas PII)
 - Kunci primer entitas: `NIM`
 - Kolom numerik utama dan batas domain sah:
-  * `IPK`: rentang sah [0.0, 4.0] (rawan tanda desimal koma lokal, mis. "3,07")
-  * `Kehadiran_Persen`: rentang sah [0.0, 100.0]
+  - `IPK`: rentang sah [0.0, 4.0] (rawan tanda desimal koma lokal, mis. "3,07")
+  - `Kehadiran_Persen`: rentang sah [0.0, 100.0]
 
 [TASK]
 Susun skrip Python terstruktur yang menjalankan urutan pemrosesan berikut secara ketat:
@@ -639,8 +640,56 @@ setelah dijalankan di komputer lokal:
 5. Tidak ada nilai kosong (`NaN`) tersisa pada kolom numerik utama pasca-imputasi.
 6. Ringkasan statistik pasca-pembersihan tercetak jelas untuk audit visual manusia.</code></pre>
 </section>
-<section id="spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" class="level3" data-number="3.2">
-<h3 data-number="3.2" class="anchored" data-anchor-id="spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi"><span class="header-section-number">3.2</span> Spesifikasi Dataset Uji Bersama dan Protokol Evaluasi</h3>
+<section id="protokol-adopsi-awal-15-menit-dan-mekanisme-umpan-balik-hasil" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="protokol-adopsi-awal-15-menit-dan-mekanisme-umpan-balik-hasil"><span class="header-section-number">3.2</span> Protokol Adopsi Awal (15 Menit) dan Mekanisme Umpan Balik Hasil</h3>
+<p>Agar ajakan pada tahap <strong>Action</strong> dapat dieksekusi dan dievaluasi secara terukur oleh mahasiswa maupun asisten praktikum, penerapan <code>P-C01 v0.2</code> ditetapkan dalam alur kerja awal berdurasi <strong>15 menit</strong> dengan indikator keberhasilan serta kanal umpan balik eksplisit (<a href="#tbl-adopsi" class="quarto-xref">Tabel&nbsp;3</a>):</p>
+<div id="tbl-adopsi" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-adopsi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabel&nbsp;3: Protokol Adopsi Awal 15 Menit untuk Penerapan Templat <code>P-C01 v0.2</code>
+</figcaption>
+<div aria-describedby="tbl-adopsi-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tahap Adopsi Awal</th>
+<th style="text-align: center;">Durasi Target</th>
+<th style="text-align: left;">Tindakan Konkret Pengguna</th>
+<th style="text-align: left;">Indikator Keberhasilan Terukur</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Akuisisi Templat</strong></td>
+<td style="text-align: center;"><code>Menit 0–3</code></td>
+<td style="text-align: left;">Menyalin blok prompt <code>P-C01 v0.2</code> dari <code>topics/04-coding-data/03-ai-prompts/04-03-01-p-c01.qmd</code> (<a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>) ke sesi LLM pilihan.</td>
+<td style="text-align: left;">Seluruh 6 komponen (<code>[ROLE]</code> s.d. <code>[VERIFICATION CRITERIA]</code>) termuat utuh tanpa pemotongan.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Konfigurasi <code>[CONTEXT]</code></strong></td>
+<td style="text-align: center;"><code>Menit 4–8</code></td>
+<td style="text-align: left;">Mengganti nama berkas, kolom, kunci primer (<code>NIM</code>), dan rentang domain sah (<code>IPK</code> <span class="math inline">\(\in [0.0, 4.0]\)</span>, <code>Kehadiran_Persen</code> <span class="math inline">\(\in [0.0, 100.0]\)</span>) serta memverifikasi ketiadaan PII.</td>
+<td style="text-align: left;">Aturan skema &amp; domain terkunci eksplisit; 0 kolom identitas pribadi dikirim ke LLM.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Eksekusi &amp; Kunci <code>assert</code></strong></td>
+<td style="text-align: center;"><code>Menit 9–15</code></td>
+<td style="text-align: left;">Menjalankan skrip Python hasil generasi di kernel lokal serta mengecek log audit terhadap ambang <em>stop rule</em> (<code>15–20%</code>).</td>
+<td style="text-align: left;"><strong>6/6 pernyataan <code>assert</code> bernilai <code>True</code></strong>; 100% entitas unik utuh &amp; 0 anomali lolos.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Untuk menjaga siklus perbaikan berkelanjutan setelah tahap <strong>Action</strong>, hasil replikasi pengguna dikelola melalui dua mekanisme umpan balik:</p>
+<ol type="1">
+<li><strong>Pelaporan Log Audit pada Repositori Kelas (<code>PR #20</code> / <em>Issues</em> Tema 04):</strong> Pengguna yang mereplikasi <code>P-C01 v0.2</code> pada dataset akademik lain didorong mengirimkan ringkasan log audit (jumlah baris awal, rasio anomali terkarantina, status <code>assert</code>, dan temuan format kotor baru) melalui kolom komentar <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> atau <em>Issue</em> Tema 04 sebagai dasar pembaruan versi templat berikutnya.</li>
+<li><strong>Pencatatan Reproduksibilitas pada Register Portofolio (<code>02-review-dan-uji.qmd</code>):</strong> Setiap kegiatan validasi, waktu tempuh eksekusi, dan tindak lanjut revisi redaksional didokumentasikan secara terstruktur pada lembar register bukti portofolio agar dapat diaudit ulang secara terbuka.</li>
+</ol>
+</section>
+<section id="spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi" class="level3" data-number="3.3">
+<h3 data-number="3.3" class="anchored" data-anchor-id="spesifikasi-dataset-uji-bersama-dan-protokol-evaluasi"><span class="header-section-number">3.3</span> Spesifikasi Dataset Uji Bersama dan Protokol Evaluasi</h3>
 <p>Evaluasi empiris dilakukan pada lingkungan kernel lokal <strong>Python <code>3.13.7</code></strong> dengan pustaka <code>pandas</code> dan <code>numpy</code>, mengacu pada alur verifikasi di <code>notebooks/04_02_01_analisis_verifikasi_akademik.ipynb</code>. Dataset uji yang digunakan adalah dataset bersama Tema 04, yakni <code>datasets/04_akademik_survei_kotor.csv</code>, yang berisi <strong><code>150</code> baris</strong> data survei akademik sintetis anonim (berpola <code>NIM 18229xxx</code> sehingga sepenuhnya bebas dari data pribadi/<em>PII</em>) yang merepresentasikan <strong><code>142</code> mahasiswa unik</strong>.</p>
 <p>Untuk menguji ketahanan prompt secara realistis, dataset tersebut memuat empat kategori jebakan kualitas data yang lazim ditemui dalam pengumpulan data mahasiswa di Indonesia:</p>
 <ol type="1">
@@ -656,11 +705,11 @@ setelah dijalankan di komputer lokal:
 <h2 data-number="4" class="anchored" data-anchor-id="hasil-pengujian-empiris-dan-pembahasan"><span class="header-section-number">4</span> Hasil Pengujian Empiris dan Pembahasan</h2>
 <section id="perbandingan-kuantitatif-v0.1-vs-v0.2" class="level3" data-number="4.1">
 <h3 data-number="4.1" class="anchored" data-anchor-id="perbandingan-kuantitatif-v0.1-vs-v0.2"><span class="header-section-number">4.1</span> Perbandingan Kuantitatif <code>v0.1</code> vs <code>v0.2</code></h3>
-<p>Hasil eksekusi komparatif terhadap <code>datasets/04_akademik_survei_kotor.csv</code> memperlihatkan perbedaan integritas data yang tajam antara pendekatan prompt bebas (<code>v0.1</code>) dan arsitektur 6-komponen (<code>v0.2</code>), sebagaimana dirangkum pada <a href="#tbl-hasil" class="quarto-xref">Tabel&nbsp;3</a>.</p>
+<p>Hasil eksekusi komparatif terhadap <code>datasets/04_akademik_survei_kotor.csv</code> memperlihatkan perbedaan integritas data yang tajam antara pendekatan prompt bebas (<code>v0.1</code>) dan arsitektur 6-komponen (<code>v0.2</code>), sebagaimana dirangkum pada <a href="#tbl-hasil" class="quarto-xref">Tabel&nbsp;4</a>.</p>
 <div id="tbl-hasil" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-hasil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabel&nbsp;3: Perbandingan Kuantitatif Hasil Pembersihan Data antara Baseline <code>v0.1</code> dan <code>P-C01 v0.2</code> pada <code>datasets/04_akademik_survei_kotor.csv</code> (<code>n = 150</code> baris; <code>142</code> mahasiswa unik)
+Tabel&nbsp;4: Perbandingan Kuantitatif Hasil Pembersihan Data antara Baseline <code>v0.1</code> dan <code>P-C01 v0.2</code> pada <code>datasets/04_akademik_survei_kotor.csv</code> (<code>n = 150</code> baris; <code>142</code> mahasiswa unik)
 </figcaption>
 <div aria-describedby="tbl-hasil-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
@@ -723,7 +772,7 @@ Tabel&nbsp;3: Perbandingan Kuantitatif Hasil Pembersihan Data antara Baseline <c
 </section>
 <section id="analisis-mekanisme-teknis-dan-bukti-kode-verbatim" class="level3" data-number="4.2">
 <h3 data-number="4.2" class="anchored" data-anchor-id="analisis-mekanisme-teknis-dan-bukti-kode-verbatim"><span class="header-section-number">4.2</span> Analisis Mekanisme Teknis dan Bukti Kode Verbatim</h3>
-<p>Temuan terpenting dari <a href="#tbl-hasil" class="quarto-xref">Tabel&nbsp;3</a> adalah munculnya dua kerusakan bersamaan pada versi <code>v0.1</code>. Pertama, karena <code>pd.to_numeric(..., errors="coerce")</code> dijalankan sebelum mengganti koma menjadi titik, seluruh <code>21</code> baris <code>IPK</code> berdesimal koma berubah menjadi <code>NaN</code>. Ketika skrip <code>v0.1</code> melanjutkan eksekusi dengan <code>df.dropna()</code>, seluruh baris tersebut bersama baris lain yang memiliki kekosongan parsial ikut terhapus hingga menyisakan hanya <code>98</code> dari <code>142</code> mahasiswa unik—kehilangan sebesar <strong><code>31%</code> ukuran sampel</strong>. Kedua, perintah <code>drop_duplicates()</code> tanpa argumen <code>subset=["NIM"]</code> hanya membuang <code>5</code> <em>exact duplicate</em> dan meloloskan <code>3</code> <em>near-duplicate</em>, sementara ketiadaan filter batas domain menyebabkan nilai mustahil seperti <code>IPK = 4.78</code> dan <code>Kehadiran_Persen = 122.0%</code> bertahan hingga tahap agregasi.</p>
+<p>Temuan terpenting dari <a href="#tbl-hasil" class="quarto-xref">Tabel&nbsp;4</a> adalah munculnya dua kerusakan bersamaan pada versi <code>v0.1</code>. Pertama, karena <code>pd.to_numeric(..., errors="coerce")</code> dijalankan sebelum mengganti koma menjadi titik, seluruh <code>21</code> baris <code>IPK</code> berdesimal koma berubah menjadi <code>NaN</code>. Ketika skrip <code>v0.1</code> melanjutkan eksekusi dengan <code>df.dropna()</code>, seluruh baris tersebut bersama baris lain yang memiliki kekosongan parsial ikut terhapus hingga menyisakan hanya <code>98</code> dari <code>142</code> mahasiswa unik—kehilangan sebesar <strong><code>31%</code> ukuran sampel</strong>. Kedua, perintah <code>drop_duplicates()</code> tanpa argumen <code>subset=["NIM"]</code> hanya membuang <code>5</code> <em>exact duplicate</em> dan meloloskan <code>3</code> <em>near-duplicate</em>, sementara ketiadaan filter batas domain menyebabkan nilai mustahil seperti <code>IPK = 4.78</code> dan <code>Kehadiran_Persen = 122.0%</code> bertahan hingga tahap agregasi.</p>
 <p>Sebaliknya, penguncian urutan transformasi pada <code>P-C01 v0.2</code> memastikan setiap baris responden sah dipertahankan dan hanya nilai anomalinya yang dikarantina sebelum imputasi median. Cuplikan kode dan ringkasan log audit berikut merupakan implementasi langsung yang ditambahkan ke <code>04-03-01-p-c01.qmd</code> sebagai bagian dari tindak lanjut <em>peer review</em>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># === RINGKASAN LOG PERBANDINGAN v0.1 (DESTRUKTIF) vs v0.2 (NON-DESTRUKTIF) ===</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="co"># [v0.1] df["IPK"] = pd.to_numeric(df["IPK"], errors="coerce") -&gt; df.dropna()</span></span>
@@ -752,13 +801,52 @@ Tabel&nbsp;3: Perbandingan Kuantitatif Hasil Pembersihan Data antara Baseline <c
 </section>
 <section id="validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai" class="level2" data-number="5">
 <h2 data-number="5" class="anchored" data-anchor-id="validasi-lintas-tim-integrasi-ekosistem-dan-integritas-ai"><span class="header-section-number">5</span> Validasi Lintas Tim, Integrasi Ekosistem, dan Integritas AI</h2>
-<section id="bukti-peer-review-lintas-tim-tim-08-ke-tim-07" class="level3" data-number="5.1">
-<h3 data-number="5.1" class="anchored" data-anchor-id="bukti-peer-review-lintas-tim-tim-08-ke-tim-07"><span class="header-section-number">5.1</span> Bukti <em>Peer Review</em> Lintas Tim (<code>Tim 08</code> ke <code>Tim 07</code>)</h3>
-<p>Kualitas dan reproduksibilitas artefak <code>P-C01</code> divalidasi melalui mekanisme <em>peer review</em> silang pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> oleh <strong>Eka Suci Ramadhani (<code>18225063</code> / <code>@lvdis29</code> — Tim 08)</strong> pada <strong>5 Desember 2026</strong>. Berdasarkan pemeriksaan terhadap lima aspek rubrik proyek kelas—kebenaran dan referensi, kemudahan dipahami, reproduksibilitas uji, kegunaan bagi sasaran, serta privasi dan etika AI—<em>reviewer</em> memberikan keputusan <strong><code>Approve</code></strong>:</p>
+<section id="register-bukti-validasi-dan-interaksi-lintas-tim" class="level3" data-number="5.1">
+<h3 data-number="5.1" class="anchored" data-anchor-id="register-bukti-validasi-dan-interaksi-lintas-tim"><span class="header-section-number">5.1</span> Register Bukti Validasi dan Interaksi Lintas Tim</h3>
+<p>Kualitas, reproduksibilitas, dan jejak kolaborasi artefak <code>P-C01</code> tercatat dalam register bukti pada <a href="#tbl-register" class="quarto-xref">Tabel&nbsp;5</a>:</p>
+<div id="tbl-register" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-register-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabel&nbsp;5: Register Bukti Validasi, Interaksi Lintas Tim, dan Status Integrasi Artefak <code>P-C01</code>
+</figcaption>
+<div aria-describedby="tbl-register-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">ID &amp; Jenis Bukti</th>
+<th style="text-align: left;">Pelaku &amp; Tanggal</th>
+<th style="text-align: left;">Temuan / Hasil Utama</th>
+<th style="text-align: left;">Tindakan &amp; Tautan Resmi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. <em>Peer Review</em> Lintas Tim (Masuk ke <code>PR #20</code>)</strong></td>
+<td style="text-align: left;"><strong>Eka Suci Ramadhani</strong> (<code>18225063</code> / <code>@lvdis29</code> — Tim 08) · <code>2026-12-05</code></td>
+<td style="text-align: left;">Keputusan <strong><code>Approve</code></strong> (memenuhi 5 aspek rubrik: kebenaran &amp; referensi, kemudahan dipahami, reproduksibilitas uji, kegunaan bagi sasaran, serta privasi &amp; etika AI). Saran tindak lanjut: menyertakan cuplikan perbandingan kode &amp; log audit <code>v0.1</code> vs <code>v0.2</code> pada skenario jebakan <code>IPK &gt; 4.00</code> serta memperbarui tautan PR integrasi.</td>
+<td style="text-align: left;">Menerapkan <em>commit</em> revisi pada <code>04-03-01-p-c01.qmd</code>, membalas ulasan <code>@lvdis29</code>, dan memperbarui tautan ke PR <code>#16</code> pada <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a>.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. <em>Merge</em> Artefak &amp; Integrasi <em>Learning Path</em> (<code>PR #16</code>)</strong></td>
+<td style="text-align: left;"><strong>Tim 07 &amp; Tim 08</strong> (<code>Fakhri</code>, <code>Azka</code>, <code>Nabil</code>, <code>Tio</code>, <code>Eka</code>, <code>Faisal</code>) · <code>2026-12-07</code></td>
+<td style="text-align: left;">Penulisan dokumen induk <em>Learning Path</em> dikoordinasikan oleh leader tim (<code>Fakhri</code> &amp; <code>Eka</code>), sedangkan <code>P-C01</code> dikunci sebagai gerbang validasi hulu sebelum <code>P-C02</code> dan studi kasus <code>C-C01</code>.</td>
+<td style="text-align: left;">Kedua PR resmi berstatus <strong><code>Merged</code> ke <code>main</code></strong>: <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> dan <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a>.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Klarifikasi <em>Peer Review</em> Keluar &amp; Batas Uji Pengguna</strong></td>
+<td style="text-align: left;"><strong>Muhammad Nabil Aizar Ramadhan</strong> (<code>18225087</code>) · <code>2026-12-07</code></td>
+<td style="text-align: left;">Tidak dilakukan ulasan tertulis keluar ke PR individual tim lain sesuai konfirmasi dosen pengampu saat UAS bahwa status pengumpulan telah aman; pengujian reproduksibel dijalankan oleh penulis dan diverifikasi ulang oleh <em>reviewer</em> Tim 08 pada <code>n = 150</code> baris (<code>142</code> unik).</td>
+<td style="text-align: left;">Dicatat apa adanya secara transparan tanpa klaim <em>review</em> maupun uji responden eksternal tambahan yang tidak dilaksanakan.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Berikut adalah kutipan catatan <em>review</em> resmi dari perwakilan Tim 08 pada PR <code>#20</code>:</p>
 <blockquote class="blockquote">
 <p><em>“Struktur template prompt 6-komponen (<code>Role</code>, <code>Context</code>, <code>Task</code>, <code>Constraints</code>, <code>Output Format</code>, <code>Verification Criteria</code>) sudah tepat dan selaras dengan karakteristik anomali pada <code>datasets/04_akademik_survei_kotor.csv</code> (termasuk deteksi jebakan <code>IPK &gt; 4.00</code>, koma desimal, dan duplikat NIM). Saran tindak lanjut: tambahkan satu contoh ringkas bagian keluaran (<em>snippet</em> kode/log ringkasan audit) pada skenario uji kasus jebakan <code>IPK &gt; 4.00</code> agar pembaca dapat langsung melihat perbandingan bentuk respons AI sebelum (<code>v0.1</code>) dan sesudah (<code>v0.2</code>), serta perbarui bagian tautan PR setelah seluruh review lintas tim selesai.”</em> — <strong>Eka Suci Ramadhani (<code>@lvdis29</code>, Tim 08), PR #20 (2026-12-05)</strong></p>
 </blockquote>
-<p>Saran tindak lanjut tersebut langsung diterapkan melalui <em>commit</em> revisi pada <code>04-03-01-p-c01.qmd</code> beserta pembaruan deskripsi PR <code>#20</code> untuk menautkannya ke PR integrasi <code>#16</code>. Pada <strong>7 Desember 2026</strong>, baik <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/20">PR #20</a> maupun <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/16">PR #16</a> resmi <strong><code>Merged</code> ke cabang <code>main</code></strong> repositori kelas. Sebagai catatan faktual dan transparan, tidak dilakukan ulasan (<em>review</em>) keluar pada PR tim lain sesuai konfirmasi dosen pengampu bahwa status pengumpulan telah aman.</p>
 </section>
 <section id="pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai" class="level3" data-number="5.2">
 <h3 data-number="5.2" class="anchored" data-anchor-id="pembagian-peran-kolaboratif-dan-transparansi-penggunaan-ai"><span class="header-section-number">5.2</span> Pembagian Peran Kolaboratif dan Transparansi Penggunaan AI</h3>
@@ -775,14 +863,14 @@ Tabel&nbsp;3: Perbandingan Kuantitatif Hasil Pembersihan Data antara Baseline <c
 <h2 data-number="6" class="anchored" data-anchor-id="batasan-kontribusi-dan-aturan-berhenti-stop-rule"><span class="header-section-number">6</span> Batasan Kontribusi dan Aturan Berhenti (<em>Stop Rule</em>)</h2>
 <p>Kejujuran metodologis mengharuskan pengguna memahami kondisi batas saat templat <code>P-C01 v0.2</code> aman dipakai dan kapan otomatisasi wajib dihentikan:</p>
 <ol type="1">
-<li><strong>Cakupan Empiris Terbatas:</strong> Pengujian kuantitatif pada makalah ini baru dilakukan terhadap satu dataset survei tabular sintetis berukuran <code>150</code> baris (<code>142</code> entitas unik) dengan dua variabel numerik utama. Penerapan pada dataset berdimensi tinggi, tabel relasional dengan banyak kunci asing (<em>foreign keys</em>), atau data deret waktu (<em>time series</em>) menuntut penyesuaian ulang pada blok <code>[CONTEXT]</code> dan aturan validasi <code>assert</code>.</li>
+<li><strong>Cakupan Empiris Terbatas:</strong> Pengujian kuantitatif pada makalah ini baru dilakukan terhadap satu dataset survei tabular sintetis berukuran <code>150</code> baris (<code>142</code> entitas unik) dengan dua variabel numerik utama serta belum mencakup uji coba pada responden pengguna tambahan di luar tim. Penerapan pada dataset berdimensi tinggi, tabel relasional dengan banyak kunci asing (<em>foreign keys</em>), atau data deret waktu (<em>time series</em>) menuntut penyesuaian ulang pada blok <code>[CONTEXT]</code> dan aturan validasi <code>assert</code>.</li>
 <li><strong>Aturan Berhenti (<em>Stop Rule</em> <code>15–20%</code>):</strong> Imputasi median efektif hanya ketika proporsi nilai kosong atau anomali relatif kecil. Apabila pada suatu variabel proporsi data hilang atau nilai di luar batas domain melampaui <strong><code>15–20%</code> dari total sampel unik</strong>, pengguna <strong>wajib menghentikan imputasi median otomatis</strong> dan mengaudit instrumen pengumpulan data primer secara manual. Pemaksaan imputasi median pada kerusakan data masif akan menekan varians secara artifisial dan merusak validitas kesimpulan ilmiah.</li>
 <li><strong>Batas Jaminan <code>assert</code>:</strong> Kelulusan <code>6/6</code> pernyataan <code>assert</code> menjamin bahwa data keluaran mematuhi batas rentang dan aturan tipe data yang didefinisikan manusia, bukan menggantikan penilaian kritis peneliti terhadap validitas desain survei atau bias pengambilan sampel.</li>
 </ol>
 </section>
 <section id="kesimpulan" class="level2" data-number="7">
 <h2 data-number="7" class="anchored" data-anchor-id="kesimpulan"><span class="header-section-number">7</span> Kesimpulan</h2>
-<p>Artefak <strong><code>P-C01</code> (<code>04.03.01</code>)</strong> menutup celah kontribusi pada <em>KIPP Triune Academic Commons</em> dengan mentransformasi pola interaksi asisten AI pemrograman dari instruksi bebas yang rentan merusak data menjadi arsitektur prompt 6-komponen yang non-destruktif dan terverifikasi otomatis. Pembuktian empiris pada <code>datasets/04_akademik_survei_kotor.csv</code> menunjukkan bahwa pengendalian urutan transformasi—normalisasi desimal koma, deduplikasi kunci primer <code>NIM</code>, karantina anomali domain, imputasi median terukur, dan penguncian 6 pernyataan <code>assert</code> <em>fail-fast</em>—berhasil meningkatkan retensi sampel mahasiswa dari <code>69%</code> (<code>98/142</code>) menjadi <code>100%</code> (<code>142/142</code>), menangkap seluruh <code>8/8</code> anomali domain, serta mengoreksi simpangan baku <code>IPK</code> dari <code>0.573</code> menjadi <code>0.374</code>. Dengan diterimanya artefak ini melalui <em>peer review</em> lintas tim Tim 08 (<code>@lvdis29</code>) dan digabungkannya PR <code>#20</code> serta PR <code>#16</code> ke cabang <code>main</code> repositori kelas, mahasiswa kini memiliki panduan terbuka yang praktis, reproduksibel, dan etis untuk menjaga kendali kebenaran data di era kolaborasi dengan AI.</p>
+<p>Artefak <strong><code>P-C01</code> (<code>04.03.01</code>)</strong> menutup celah kontribusi pada <em>KIPP Triune Academic Commons</em> dengan mentransformasi pola interaksi asisten AI pemrograman dari instruksi bebas yang rentan merusak data menjadi arsitektur prompt 6-komponen yang non-destruktif dan terverifikasi otomatis. Pembuktian empiris pada <code>datasets/04_akademik_survei_kotor.csv</code> menunjukkan bahwa pengendalian urutan transformasi—normalisasi desimal koma, deduplikasi kunci primer <code>NIM</code>, karantina anomali domain, imputasi median terukur, dan penguncian 6 pernyataan <code>assert</code> <em>fail-fast</em>—berhasil meningkatkan retensi sampel mahasiswa dari <code>69%</code> (<code>98/142</code>) menjadi <code>100%</code> (<code>142/142</code>), menangkap seluruh <code>8/8</code> anomali domain, serta mengoreksi simpangan baku <code>IPK</code> dari <code>0.573</code> menjadi <code>0.374</code>. Dilengkapi protokol adopsi awal 15 menit beserta mekanisme umpan balik log audit, diterimanya artefak ini melalui <em>peer review</em> lintas tim Tim 08 (<code>@lvdis29</code>), dan digabungkannya PR <code>#20</code> serta PR <code>#16</code> ke cabang <code>main</code> repositori kelas, mahasiswa kini memiliki panduan terbuka yang praktis, reproduksibel, dan etis untuk menjaga kendali kebenaran data di era kolaborasi dengan AI.</p>
 </section>
 <section id="daftar-pustaka" class="level2 unnumbered">
 <h2 class="unnumbered anchored" data-anchor-id="daftar-pustaka">Daftar Pustaka</h2>
