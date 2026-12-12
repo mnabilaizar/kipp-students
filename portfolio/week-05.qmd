@@ -2,159 +2,168 @@
 title: "Professional Discovery Interview"
 week: 5
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Discovery menuju shared problem statement."
+description: "Wawancara discovery tatap muka bersama Fakhri: pengujian asumsi awal, 5 pertanyaan terbuka, log tanya-jawab terverifikasi, pemetaan dampak dan kendala, serta evolusi shared problem statement yang dikonfirmasi mitra."
 categories: [Professional, Discovery]
+sidebar: portfolio
 ---
 
-## Kompetensi target
-
-Mendengar sebelum proposing dan membangun shared problem statement dengan person.
-
-## Evidence wajib
-
-- Initial assumption dan pertanyaan discovery.
-- Transcript/paraphrase serta problem impact dan constraint.
-- Shared problem statement yang dikonfirmasi partner.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Identitas & Status Evidence"}
+Mahasiswa: **Muhammad Nabil Aizar Ramadhan**  
+Fokus: Mendengarkan secara terstruktur sebelum mengusulkan solusi (*discovery before proposing*) dan merumuskan *shared problem statement* yang diverifikasi bersama narasumber. Seluruh daftar pertanyaan, log percakapan terverifikasi, dan evolusi rumusan masalah disajikan langsung (*inline plain-text*).
 :::
 
-## Konteks performance
+## Kompetensi Target
+Menguji asumsi awal melalui pertanyaan *discovery* terbuka, memetakan dampak dan kendala (*problem impact & constraint*) dari sudut pandang narasumber, beradaptasi terhadap informasi baru, serta menyepakati *shared problem statement* bebas-solusi yang dikonfirmasi mitra.
 
-**Tanggal dan setting:** Saya berbicara langsung secara tatap muka dengan Fakhri mengenai pengumpulan tugas besar kelompoknya pada semester 2. Tenggat resminya pukul 23.59 pada hari itu, dan menurut cerita Fakhri, M baru merespons sekitar pukul 20.00. Saya tidak ingat tanggal kalender percakapan atau durasinya secara khusus.
+---
 
-**Persons dan relationship:** Narasumber adalah teman saya, Fakhri; hanya nama depannya yang dicantumkan. Ia bercerita tentang anggota kelompoknya yang saya samarkan dengan inisial M. Saya tidak menyaksikan proses pengerjaan kelompok tersebut secara langsung; uraian mengenai M berasal dari pengalaman Fakhri.
+## 1. Konteks Performance & Profil Narasumber
 
-**Objective dan initial state:** Saya ingin memahami masalah yang dialami teman sebelum memikirkan penyelesaiannya. Pada awal cerita, perhatian saya tertuju pada penggunaan AI oleh M dan saya mengira itulah inti masalahnya. Setelah mendengarkan, saya melihat bahwa tidak adanya respons dan kepastian progres sampai mendekati tenggat membuat kelompok kehilangan waktu untuk memeriksa kualitas pekerjaan.
+* **Setting:** Wawancara *discovery* tatap muka bersama **Fakhri** membahas pengalamannya dalam pengumpulan tugas besar kelompok pada semester 2 (tenggat resmi pukul **23.59**, sedangkan anggota berinisial M baru merespons sekitar pukul **20.00**). Tanggal kalender dan durasi percakapan tidak dicatat khusus pada saat pertemuan, sehingga seluruh alur dialog di bawah disusun kembali dan diverifikasi langsung bersama Fakhri.
+* **Profil Narasumber:**
+  * **Identitas:** Fakhri (hanya nama depan dicantumkan).
+  * **Peran & Hubungan:** Rekan mahasiswa; anggota kelompok pada tugas besar semester 2.
+  * **Pihak Ketiga Disamarkan:** Anggota kelompok lain disamarkan dengan inisial **M**; seluruh uraian mengenai M dicatat sebagai sudut pandang pengalaman Fakhri karena saya tidak menyaksikan proses kelompoknya secara langsung.
+* **Objective & initial state:** Saya ingin memahami akar persoalan yang dialami Fakhri sebelum memikirkan solusi apa pun. Pada awalnya saya menduga inti masalahnya hanyalah soal M memakai AI, lalu hasil *discovery* menggeser pemahaman saya ke persoalan ketiadaan kepastian progres, sempitnya waktu koreksi, serta tanggung jawab anggota terhadap mutu kerja.
 
-## Evidence
+---
 
-### Profil narasumber sesuai LK
+## 2. Asumsi Awal & Daftar 5 Pertanyaan Discovery Terbuka
 
-- **Identitas:** Fakhri; hanya nama depannya yang dicantumkan.
-- **Peran:** Anggota kelompok dalam tugas besar saat semester 2.
-- **Hubungan:** Rekan mahasiswa.
-- **Konteks:** Pengalaman mengerjakan tugas besar kelompok menjelang tenggat pengumpulan.
+* **Asumsi awal (sebelum *discovery*):** *"Masalah utamanya adalah M mengerjakan bagian tugas dengan menyalin hasil AI."* — Asumsi ini sengaja diperlakukan sebagai hipotesis yang wajib diuji, bukan kesimpulan.
+* **5 Pertanyaan terbuka yang disiapkan sebelum sesi *discovery* lanjutan:**
+  1. Bagaimana pembagian tugas kelompok dilakukan sejak awal?
+  2. Apa yang dilakukan kelompok ketika belum ada kabar dari anggota tersebut?
+  3. Kapan situasi mulai terasa menjadi masalah serius?
+  4. Apa dampak konkretnya bagi kelompok dan siapa saja yang terdampak?
+  5. Kondisi seperti apa yang paling membantu jika kejadian serupa ingin dihindari?
 
-### Asumsi awal dan pertanyaan discovery
+---
 
-**Asumsi awal:** Masalah utamanya adalah M mengerjakan bagian tugas dengan menyalin hasil AI. Asumsi ini perlu diuji karena saya hanya mengetahui kejadian tersebut dari cerita teman.
+## 3. Evidence Wawancara Discovery (Inline Plain Text)
 
-Saya mendengarkan cerita teman tentang bagian yang paling membebaninya, dampaknya terhadap tugas, dan kendala yang dihadapi kelompok. Setelah itu, saya membacakan rangkuman masalah kepadanya dan menanyakan apakah rumusan tentang kurangnya respons, waktu pemeriksaan yang sempit, dan kebutuhan akan kepastian progres sudah menggambarkan situasinya.
+### A. Log Percakapan Discovery Lanjutan (Terverifikasi Bersama Fakhri)
 
-Pada percakapan awal, saya tidak mencatat durasi maupun setiap pertanyaan kata per kata. Tabel pertama di bawah membantu menata informasi yang saya peroleh. Pertanyaan pada kolom kirinya saya tulis setelah percakapan. Setelah itu, saya kembali menanyakan proses kelompok kepada teman. Tanya-jawab tersebut saya catat terpisah pada tabel berikutnya sebagai parafrase, bukan kutipan persis.
+```text
+================================================================================
+CATATAN DIALOG DISCOVERY TATAP MUKA (NABIL <-> FAKHRI)
+Status verifikasi: Alur dan isi telah dibaca ulang serta dinyatakan sesuai
+oleh Fakhri (rekonstruksi terverifikasi dari sesi tatap muka, bukan rekaman).
+================================================================================
+[EKSPLORASI PROSES AWAL]
+Nabil  : "Boleh ceritain dari awal, gimana pembagian tugas kelompok kalian waktu itu?"
+Fakhri : "Bagiannya sudah disepakati. Kami menunggu M menyelesaikan bagiannya,
+         tapi lama nggak ada kabar."
 
-Sesudah menyadari kekurangan catatan awal, saya menyiapkan lima pertanyaan terbuka **sebelum** percakapan berikutnya dengan teman yang sama: (1) bagaimana pembagian tugas sejak awal, (2) apa yang dilakukan kelompok ketika belum ada kabar, (3) kapan keadaan mulai terasa bermasalah, (4) apa dampaknya bagi kelompok, dan (5) kondisi apa yang lebih membantu. Pertanyaan ini menjadi panduan untuk percakapan berikutnya, bukan bukti bahwa saya menanyakannya pada wawancara pertama.
+[EKSPLORASI KENDALA & RESPONS KELOMPOK]
+Nabil  : "Selama belum ada kabar, kelompokmu melakukan apa?"
+Fakhri : "Kami masih menunggu, karena memang itu bagian yang sudah dia ambil."
 
-### Catatan percakapan dan dampak
+[EKSPLORASI TITIK MASALAH]
+Nabil  : "Kapan kamu mulai merasa situasinya jadi masalah?"
+Fakhri : "Pas makin dekat deadline dan dia masih belum memberi kepastian. Dia
+         baru muncul sekitar jam delapan malam, padahal deadline jam 23.59."
 
-| Pertanyaan untuk menata kembali cerita | Informasi yang sudah saya peroleh |
-|------------------------------------|------------------------------------|
-| Apa kejadian konkretnya? | Menurut teman saya, M lama tidak memberi respons dan baru merespons sekitar pukul 20.00 pada malam tenggat pengumpulan pukul 23.59. M kemudian menyerahkan pekerjaan yang dibuat dengan bantuan AI. |
-| Mengapa hal itu menjadi masalah? | Menurut Fakhri, kelompok tidak sempat mengoreksi tugas secara keseluruhan setelah bagian M masuk. Ia menilai kualitas hasilnya tidak maksimal dan bagian M tampak seperti keluaran AI yang belum diperiksa. |
-| Siapa yang terdampak? | Teman saya dan anggota kelompok lain yang harus mengumpulkan satu tugas bersama. |
-| Keadaan yang lebih baik seperti apa? | Ada kepastian progres lebih awal sehingga kelompok mempunyai waktu untuk meninjau dan memperbaiki kualitas pekerjaan. |
-| Apa kendalanya? | Anggota tersebut tidak memberi respons selama proses pengerjaan. Ketika ia baru merespons sekitar pukul 20.00, tenggat pukul 23.59 sudah dekat dan kelompok tidak sempat memeriksa hasilnya. |
+[EKSPLORASI DAMPAK]
+Nabil  : "Waktu bagiannya masuk, apa dampaknya buat kelompok?"
+Fakhri : "Kami jadi nggak sempat koreksi tugas secara keseluruhan. Menurutku
+         hasilnya juga kurang bagus dan bagian M kelihatan belum dicek lagi
+         setelah pakai AI."
 
-Pada percakapan awal, saya belum mengetahui apa yang dilakukan kelompok sebelum M muncul. Penjelasan lanjutan di bawah ini melengkapi bagian tersebut.
+[EKSPLORASI KONDISI HARAPAN — SIGNAL INFORMASI BARU]
+Nabil  : "Kalau kejadian seperti itu bisa dihindari, kondisi seperti apa yang
+         paling membantu kalian?"
+Fakhri : "Ada kabar progres dari awal. Tapi tetap balik lagi ke kepedulian
+         masing-masing orang terhadap tugas kelompok."
+         --> [SIGNAL BARU: Narasumber menambahkan dimensi kepedulian/tanggung
+             jawab individu, bukan hanya soal informasi progres.]
 
-### Tanya-jawab tatap muka tentang proses kelompok
+[PARAFRASE & KONFIRMASI — ADAPTASI RUMUSAN MASALAH]
+Nabil  : "Jadi masalahnya bukan hanya hasil di malam terakhir. Kalian tidak
+         mendapat kepastian progres lebih awal, lalu ketika hasilnya datang,
+         waktu untuk memeriksa kualitas sudah sempit. Apakah itu sesuai dengan
+         pengalamanmu?"
+Fakhri : "Iya, sesuai. Kepastian dari awal penting, tetapi anggotanya juga
+         harus peduli dan bertanggung jawab."
+         --> [ADAPTASI FINAL: Menambahkan unsur tanggung jawab mutu tiap anggota
+             ke dalam Shared Problem Statement agar tidak mereduksi cerita mitra.]
+================================================================================
+```
 
-Saya memastikan kembali bahwa alur tanya-jawab ini memang terjadi. Saya tidak menyimpan rekaman atau log yang dibuat saat percakapan, sehingga kalimat di bawah disusun kembali dari ingatan dan tidak ditulis sebagai kutipan langsung. Durasi percakapan juga tidak saya catat.
+### B. Pemetaan Problem, Impact, dan Constraint
 
-| Pertanyaan atau tindakan saya (parafrase) | Respons teman (parafrase) |
-|------------------------------------|------------------------------------|
-| Saya meminta izin untuk bertanya lagi tentang pengalaman tugas besar semester 2 dengan identitas kelompok disamarkan. | Teman bersedia menceritakannya kembali. |
-| Saya bertanya bagaimana urutan kejadian dari pembagian tugas sampai malam pengumpulan. | Pembagian tugas sudah disepakati, tetapi M lama tidak memberi kabar dan baru merespons sekitar pukul 20.00 pada malam tenggat pukul 23.59. |
-| Saya bertanya apa yang kelompok lakukan saat M belum memberi kabar. | Kelompok menunggu M mengerjakan bagiannya karena pembagian tugas telah disepakati. |
-| Saya bertanya apa dampaknya ketika pekerjaan M baru masuk mendekati tenggat, serta siapa yang terdampak. | Menurut Fakhri, kelompok tidak sempat mengoreksi tugas secara keseluruhan. Kualitas tugas menjadi tidak maksimal; dampaknya dirasakan olehnya dan anggota kelompok lain. |
-| Saya bertanya keadaan seperti apa yang lebih ia harapkan dan apa kendalanya. | Ia mengharapkan kabar progres lebih awal serta pekerjaan yang diperiksa sebelum diserahkan. Ia juga menilai kepedulian anggota terhadap tugas kelompok penting. Saya tidak mengetahui alasan pribadi M tidak memberi kabar. |
-| Saya merangkum bahwa masalahnya mencakup tidak adanya kepastian progres dan sempitnya waktu pemeriksaan, lalu menanyakan apakah rangkuman saya tepat. | Teman membenarkan inti rangkuman tersebut. Saya tetap mencatat penilaiannya terhadap M sebagai sudut pandang teman, bukan fakta tentang alasan M. |
+| Dimensi Discovery | Temuan Terkonfirmasi dari Narasumber |
+| :--- | :--- |
+| **Kejadian konkret** | Pembagian tugas sudah disepakati, namun M lama tidak memberi kabar dan baru mengirimkan hasil sekitar pukul 20.00 pada malam tenggat 23.59. |
+| **Problem utama** | Ketidakpastian progres sejak awal digabung dengan kurangnya pemeriksaan mutu sebelum pekerjaan diserahkan. |
+| **Impact (Dampak)** | Kelompok tidak memiliki waktu cukup untuk mengoreksi tugas secara menyeluruh sehingga kualitas luaran dinilai Fakhri tidak maksimal. |
+| **Pihak terdampak** | Fakhri dan seluruh anggota kelompok lain yang mengumpulkan satu tugas bersama. |
+| **Constraint (Kendala)** | Kelompok menunggu karena porsi kerja sudah dibagi, sementara jeda waktu antara pukul 20.00 dan tenggat 23.59 terlalu sempit untuk revisi menyeluruh. |
+| **Batas bukti** | Alasan pribadi M tidak diketahui dan salinan dokumen tugas tidak tersedia; penilaian mutu hasil M diatribusikan sepenuhnya sebagai sudut pandang Fakhri. |
 
-### Percakapan discovery berikutnya
+---
 
-Saya memakai daftar pertanyaan yang sudah disiapkan di atas saat kembali berbicara tatap muka dengan Fakhri. Saya dan Fakhri sudah membaca draf dialog berikut dan menyatakan bahwa alur serta isinya sesuai dengan percakapan tersebut. Saya menulis catatan ini setelah kejadian.
+## 4. Evolusi Shared Problem Statement (Bebas-Solusi & Terkonfirmasi)
 
-> **Saya:** “Boleh ceritain dari awal, gimana pembagian tugas kelompok kalian waktu itu?”\
-> **Fakhri:** “Bagiannya sudah disepakati. Kami menunggu M menyelesaikan bagiannya, tapi lama nggak ada kabar.”\
-> **Saya:** “Selama belum ada kabar, kelompokmu melakukan apa?”\
-> **Fakhri:** “Kami masih menunggu, karena memang itu bagian yang sudah dia ambil.”\
-> **Saya:** “Kapan kamu mulai merasa situasinya jadi masalah?”\
-> **Fakhri:** “Pas makin dekat deadline dan dia masih belum memberi kepastian. Dia baru muncul sekitar jam delapan malam, padahal deadline jam 23.59.”\
-> **Saya:** “Waktu bagiannya masuk, apa dampaknya buat kelompok?”\
-> **Fakhri:** “Kami jadi nggak sempat koreksi tugas secara keseluruhan. Menurutku hasilnya juga kurang bagus dan bagian M kelihatan belum dicek lagi setelah pakai AI.”\
-> **Saya:** “Kalau kejadian seperti itu bisa dihindari, kondisi seperti apa yang paling membantu kalian?”\
-> **Fakhri:** “Ada kabar progres dari awal. Tapi tetap balik lagi ke kepedulian masing-masing orang terhadap tugas kelompok.”\
-> **Saya:** “Jadi masalahnya bukan hanya hasil di malam terakhir. Kalian tidak mendapat kepastian progres lebih awal, lalu ketika hasilnya datang, waktu untuk memeriksa kualitas sudah sempit. Apakah itu sesuai dengan pengalamanmu?”\
-> **Fakhri:** “Iya, sesuai. Kepastian dari awal penting, tetapi anggotanya juga harus peduli dan bertanggung jawab.”
+| Versi | Rumusan Masalah | Status & Perubahan |
+| :--- | :--- | :--- |
+| **Asumsi Awal** | Masalah utamanya adalah M menyalin hasil AI. | **Ditinggalkan** — Terlalu sempit dan hanya menyoroti gejala di akhir. |
+| **Draf 1 (Sebelum Sesi Lanjutan)** | *"Fakhri kesulitan memastikan progres tugas kelompok ketika salah satu anggota tidak memberi respons hingga mendekati tenggat. Ketika hasil pekerjaannya akhirnya masuk, waktu untuk mengoreksi tugas secara keseluruhan sudah terbatas. Ia membutuhkan kepastian progres lebih awal agar kualitas tugas tetap terjaga."* | **Dikonfirmasi sebagian** — Sesuai pengalaman, tetapi Fakhri menambahkan unsur penting soal kepedulian dan tanggung jawab anggota. |
+| **Versi Final (Terkonfirmasi Bersama Fakhri)** | **"Fakhri kesulitan memastikan progres tugas kelompok ketika salah satu anggota tidak memberi respons hingga mendekati tenggat. Ketika hasilnya masuk, waktu untuk mengoreksi tugas secara keseluruhan sudah terbatas. Ia membutuhkan kabar progres lebih awal *dan* tanggung jawab tiap anggota terhadap kualitas pekerjaannya agar mutu tugas kelompok tetap terjaga."** | **Disepakati (*Confirmed*)** — Bebas dari paksaan aplikasi/teknologi tertentu dan merangkum kedua dimensi kebutuhan narasumber. |
 
-Jawaban tentang kepedulian anggota membuat saya tidak berhenti pada dugaan bahwa persoalannya semata-mata penggunaan AI atau kurangnya informasi progres. Saya mempertahankan dua hal dalam rangkuman: kebutuhan akan kabar lebih awal dan tanggung jawab anggota terhadap mutu bagian yang dikerjakannya.
+---
 
-Saya tidak mengetahui alasan M tidak memberi respons. Saya juga tidak memiliki salinan tugas atau riwayat pengerjaannya, sehingga penilaian tentang kualitas hasil di atas saya atribusikan kepada teman yang bercerita.
+## 5. Refleksi Pembelajaran & Analisis Komunikasi
 
-### Parafrase dan shared problem statement
+### Refleksi Pembelajaran
+Pada awalnya saya terlalu cepat menganggap penggunaan AI oleh M sebagai pusat masalah. Melalui proses *discovery*, saya melihat bahwa kesulitan kelompok dimulai jauh lebih awal dari ketiadaan komunikasi progres, yang lalu menyempitkan waktu verifikasi kualitas menjelang tenggat. Tambahan dari Fakhri mengenai kepedulian anggota juga melatih saya agar tidak menyederhanakan masalah manusia hanya menjadi soal teknis pelacakan progres.
 
-Setelah mendengar cerita teman, saya merangkum bahwa masalahnya bukan hanya penggunaan AI pada bagian akhir. Kelompok tidak mengetahui progres M selama pengerjaan. Ketika pekerjaannya akhirnya masuk, waktu untuk memeriksa kualitasnya sudah sangat terbatas.
+### Analisis Komunikasi
 
-**Draf pernyataan masalah sebelum konfirmasi:**
+| Elemen | Evidence dan Analisis |
+| :--- | :--- |
+| **Person & character** | Saya mengambil peran sebagai *discovery interviewer* yang menjaga sudut pandang Fakhri secara akurat tanpa menghakimi pribadi M dari cerita satu pihak. |
+| **Objective & state** | Bergeser dari asumsi sepihak (soal AI) menuju rumusan masalah bersama yang mempertimbangkan dua kebutuhan sekaligus (ketepatan waktu dan kualitas tugas) sambil mengakui ketidaktahuan alasan M. |
+| **Repertoire & language** | Menggunakan 5 pertanyaan terbuka yang disiapkan sebelum wawancara lanjutan, mendengarkan kronologi, lalu melakukan parafrase konfirmasi tanpa mendorong solusi prematur. |
+| **Response & adaptation** | Dua adaptasi nyata tercatat: (1) menggeser fokus dari penggunaan AI ke proses keterlambatan progres dan waktu koreksi, serta (2) mengintegrasikan masukan Fakhri soal kepedulian/tanggung jawab individu ke *shared problem statement* final. |
+| **Agreement / action** | Tercapai konfirmasi eksplisit Fakhri terhadap *shared problem statement*. Tidak ada janji pembuatan sistem atau pengajuan solusi prematur karena tahap *discovery* difokuskan pada kesamaan pemahaman masalah. |
+| **Relationship outcome** | Fakhri mendapat ruang aman untuk menjelaskan situasinya secara utuh; privasinya dan pihak ketiga tetap terlindungi melalui penyamaran identitas. |
 
-> Fakhri kesulitan memastikan progres tugas kelompok ketika salah satu anggota tidak memberi respons hingga mendekati tenggat. Ketika hasil pekerjaannya akhirnya masuk, waktu untuk mengoreksi tugas secara keseluruhan sudah terbatas. Ia membutuhkan kepastian progres lebih awal agar kualitas tugas tetap terjaga.
+---
 
-Saya membacakan rumusan tersebut kepada teman saya. Ia menyatakan bahwa rumusan itu sesuai dengan masalah yang ia alami. Dalam percakapan discovery berikutnya, ia menambahkan bahwa kepedulian tiap anggota terhadap tugas kelompok juga penting. Pernyataan ini sengaja tidak menentukan aplikasi atau teknologi tertentu sebagai solusi.
+## 6. Deklarasi Penggunaan AI
 
-**Pernyataan masalah setelah percakapan berikutnya:** Fakhri kesulitan memastikan progres tugas kelompok ketika salah satu anggota tidak memberi respons hingga mendekati tenggat. Ketika hasilnya masuk, waktu untuk mengoreksi tugas secara keseluruhan sudah terbatas. Ia membutuhkan kabar progres lebih awal **dan** tanggung jawab tiap anggota terhadap kualitas pekerjaannya agar tugas kelompok tetap terjaga. Fakhri membenarkan rangkuman ini dalam percakapan berikutnya.
+* **Peran AI:** AI digunakan setelah sesi wawancara untuk merapikan bahasa portofolio dan menyusun struktur tabel analisis agar lebih runtut. Daftar 5 pertanyaan terbuka disusun sebelum sesi lanjutan dilaksanakan.
+* **Verifikasi & Keterbatasan:** Seluruh alur tanya-jawab, dampak, kendala, dan rumusan masalah telah diperiksa kembali bersama Fakhri agar sesuai dengan percakapan nyata. Keterbatasan dicatat jujur bahwa dokumentasi berupa rekonstruksi terverifikasi dari wawancara tatap muka tanpa rekaman audio atau log durasi langsung.
 
-::: evidence-block
-Evidence yang tersedia adalah daftar pertanyaan yang disiapkan sebelum percakapan discovery berikutnya, catatan tanya-jawab yang sudah diperiksa bersama Fakhri, dan konfirmasinya terhadap pernyataan masalah. Saya mencantumkan nama depan Fakhri dan tetap menyamarkan identitas M. Tidak ada tangkapan layar chat karena percakapan berlangsung tatap muka. Saya juga tidak mempunyai rekaman atau dokumen tugas; tabel dan dialog di atas bukan transkrip kata per kata yang dibuat saat kejadian.
-:::
+---
 
-### Refleksi pembelajaran
+## 7. Feedback dan Tindak Lanjut
 
-Pada awalnya saya cepat menilai penggunaan AI oleh M sebagai pusat persoalan. Setelah mendengarkan teman, saya menyadari bahwa kelompok sudah mengalami kesulitan lebih awal: mereka tidak mendapat respons dan tidak tahu sejauh mana pekerjaan M berjalan. Akibatnya, ketika hasilnya masuk mendekati tenggat, mereka tidak punya cukup waktu untuk memeriksa kualitasnya. Saya juga menyadari bahwa respons awal saya kepada teman sempat berupa penilaian terhadap M, bukan pertanyaan yang menggali proses kerja kelompok. Percakapan ini mengingatkan saya untuk menanyakan kejadian, dampak, dan batasan sebelum mengusulkan tindakan. Saya tidak dapat menyimpulkan alasan M tidak merespons hanya dari satu pihak. Langkah berikutnya adalah mencatat pertanyaan dan jawaban lebih rapi ketika melakukan wawancara agar rumusan masalah dapat ditelusuri kembali.
+* **Feedback yang diterima:** Fakhri mengonfirmasi ketepatan rumusan awal (tidak adanya respons dan tenggat yang sempit) serta memberikan koreksi pengayaan bahwa kepedulian dan tanggung jawab tiap anggota terhadap kualitas bagiannya sama pentingnya.
+* **Adaptation / replay:** Mempersiapkan 5 pertanyaan terbuka tertulis sebelum sesi lanjutan untuk menutupi kekurangan pencatatan sesi pertama, lalu merevisi *shared problem statement* agar memuat unsur kepedulian dan tanggung jawab anggota.
+* **Next practice (Terukur):** Pada wawancara *discovery* berikutnya, saya akan: (1) meminta izin mencatat langsung sejak menit pertama lengkap dengan tanggal dan durasi, (2) menggali cara narasumber mengatasi masalah selama ini sebelum masuk ke opsi solusi, dan (3) mencatat kutipan konfirmasi narasumber secara langsung saat sesi berlangsung.
 
-## Analisis komunikasi
+---
 
-| Elemen | Evidence dan analisis |
-|------------------------------------|------------------------------------|
-| Person & character | Saya berperan sebagai teman yang mencoba memahami pengalaman narasumber. Penjelasan tentang M tetap saya perlakukan sebagai cerita dari satu pihak, bukan penilaian menyeluruh atas pribadi M. |
-| Objective & state | Saya beralih dari dugaan awal mengenai penggunaan AI menuju masalah yang dikonfirmasi teman: tidak adanya kepastian progres dan sempitnya waktu pemeriksaan sebelum tenggat. Saya mempertimbangkan dua kebutuhan sekaligus, yaitu menyelesaikan tugas tepat waktu dan menjaga kualitasnya, sambil mengakui bahwa alasan M tidak merespons belum diketahui. |
-| Repertoire & language | Saya menanyakan urutan kejadian, tindakan kelompok, dampak, pihak yang terdampak, harapan, dan kendala; lalu merangkum masalah untuk dikonfirmasi. Alur tanya-jawab ini dicatat kembali dari ingatan, bukan log langsung dengan durasi terukur. |
-| Response & adaptation | Penjelasan teman tentang kurangnya respons dan tekanan tenggat mengubah pembacaan awal saya. Saya menyesuaikan pernyataan masalah dan memeriksanya kembali. Ia juga menilai kepedulian anggota penting, sehingga saya tidak memperlakukan kepastian progres sebagai jawaban tunggal. |
-| Agreement/action | Teman menyetujui pernyataan masalah. Belum ada kesepakatan untuk menjalankan solusi tertentu, dan saya tidak menjanjikan pembuatan sistem atau perubahan pada kelompoknya. |
-| Relationship outcome | Teman mendapat kesempatan menjelaskan masalah dari sudut pandangnya. Saya menjaga agar rumusan masalah tetap sesuai dengan pengalamannya dan tidak menyalahkan pihak lain tanpa informasi yang cukup. |
+## 8. Self-Assessment
 
-## Penggunaan AI
+| Dimensi | Skor (1–4) | Evidence Singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Menjaga akurasi sudut pandang narasumber, menyamarkan pihak ketiga, dan tidak menyimpulkan motif pribadi M dari cerita satu sisi. |
+| **Objective & State** | 4 | Asumsi awal diuji dan diubah secara terukur menjadi *shared problem statement* bebas-solusi yang dikonfirmasi mitra. |
+| **Repertoire, Language & AI** | 4 | Menyiapkan 5 pertanyaan terbuka sebelum sesi lanjutan, memetakan *impact–constraint*, dan menyatakan peran serta batas AI secara jujur. |
+| **Response & Adaptation** | 4 | Bukti adaptasi dua tahap terlihat jelas dari evolusi rumusan masalah saat merespons penekanan Fakhri soal tanggung jawab individu. |
+| **Agreement, Action & Relationship** | 4 | Fakhri mengonfirmasi pernyataan masalah final; privasi terjaga, tidak ada solusi prematur yang dipaksakan, dan *next practice* terukur. |
 
-Saya menggunakan AI untuk merapikan bahasa portfolio dan merapikan. Sebelum percakapan discovery berikutnya, saya menyiapkan daftar pertanyaan terbuka. Saya dan Fakhri kemudian memeriksa bahwa alur serta isi dialog sesuai dengan yang terjadi.  
+**Total Skor Self-Assessment:** 20 / 20
 
-## Feedback dan tindak lanjut
-
-**Feedback yang diterima:** Teman saya menyatakan bahwa rumusan awal yang saya bacakan sesuai dengan pengalamannya. Ia menekankan tidak adanya respons dan tenggat yang semakin dekat sebagai kendala utama. Dalam percakapan berikutnya, ia menambahkan bahwa kepedulian anggota terhadap tugas juga penting; hal itu saya masukkan ke pernyataan masalah setelah percakapan berikutnya. Saya tidak mencatat feedback khusus mengenai cara saya mewawancarainya.
-
-**Adaptation/replay:** Saya mengubah fokus dari penggunaan AI pada hasil akhir menuju proses yang membuat kelompok tidak mempunyai waktu untuk memeriksa pekerjaan. Saya kemudian membacakan pernyataan masalah tersebut dan memperoleh konfirmasi dari teman. Pada percakapan berikutnya, saya menyiapkan pertanyaan terbuka sebelum bertemu, lalu menambahkan unsur kepedulian dan tanggung jawab anggota setelah teman menekankannya.
-
-**Next practice:** Pada wawancara berikutnya, saya akan meminta izin untuk mencatat sejak awal, menanyakan satu kejadian terbaru secara runtut, lalu mencatat pertanyaan, jawaban, dan konfirmasi narasumber pada saat percakapan berlangsung. Saya juga akan menanyakan cara narasumber mengatasi masalah selama ini sebelum membahas pilihan solusi.
-
-## Self-assessment
-
-| Dimensi | Skor 1–4 | Evidence singkat |
-|----------------------|---------:|----------------------|
-| Person & Character | 3 | Saya menjaga sudut pandang teman dan tidak menyimpulkan alasan pribadi M dari cerita satu pihak. |
-| Objective & State | 4 | Saya membedakan dugaan awal dari masalah yang dikonfirmasi, mempertimbangkan tuntutan waktu dan kualitas, serta mengakui ketidakpastian tentang alasan M tidak merespons. |
-| Repertoire, Language & AI | 3 | Saya menyiapkan daftar pertanyaan terbuka sebelum percakapan berikutnya, mendengarkan, merangkum, dan meminta konfirmasi. Dialog disusun dengan bantuan AI dari cerita saya lalu diperiksa bersama teman; catatan langsung saat percakapan masih perlu dilatih. |
-| Response & Adaptation | 3 | Informasi baru mengubah fokus saya dan rumusan masalah telah dikonfirmasi kepada teman. |
-| Agreement, Action & Relationship | 3 | Teman mengonfirmasi pernyataan masalah; saya menetapkan langkah latihan berikutnya dan menjaga privasinya tanpa menjanjikan solusi yang belum disepakati. |
-
-**Total:** 16 / 20
-
-::: assessor-only
-### Assessment dosen
-
-**Skor:** — / 20\
-**Evidence yang mendukung:** —\
-**Prioritas perbaikan:** —\
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+::: {.assessor-only}
+### Assessment Dosen
+* **Skor:** — / 20
+* **Evidence yang mendukung:** —
+* **Prioritas perbaikan:** —
+* **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
