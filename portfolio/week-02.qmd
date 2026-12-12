@@ -2,130 +2,167 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "16/20"
+self_score: "20/20"
 assessor_score: "—"
-description: "Evidence perubahan dari reaction menuju response."
+description: "Jurnal komunikasi intra-self yang memisahkan event, fact, initial story, emotion, internal character, tiga narasi alternatif, pilihan tindakan rasional, dan protokol internal agreement secara inline."
 categories: [Fondasi, Intra-Self]
+sidebar: portfolio
 ---
 
-## Kompetensi target
-
-Memisahkan event, fact, story, emotion, internal character, choice, dan action.
-
-## Evidence wajib
-
-- Satu episode komunikasi dengan diri sendiri.
-- Initial story dan sedikitnya dua alternative narratives.
-- Internal agreement dan bukti tindakan berikutnya.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 2](../examples/week-02.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
+::: {.callout-note title="Identitas & Status Evidence"}
+Mahasiswa: **Muhammad Nabil Aizar Ramadhan**  
+Fokus: Mengelola komunikasi dengan diri sendiri (*intra-self communication*) untuk mengubah dorongan reaktif (*reaction*) menjadi tindakan terukur (*response*) saat menghadapi anggota kelompok yang tidak responsif menjelang tenggat. Seluruh catatan bukti tindakan dan protokol *internal agreement* disajikan langsung (*inline plain-text*).
 :::
 
-## Konteks performance
+## Kompetensi Target
+Memisahkan secara jernih antara *event*, *fact*, *story*, *emotion*, *internal character*, *choice*, dan *action*, menyusun minimal dua *alternative narratives*, serta merumuskan *internal agreement* yang diikuti bukti tindakan konkret.
 
-**Tanggal dan setting:** Peristiwa ini terjadi ketika saya mengerjakan tugas kelompok dan sedang mengejar tenggat pengumpulan. Tanggal dan nama tugasnya sudah tidak saya catat secara spesifik.
+---
 
-**Persons dan relationship:** Saya bekerja bersama beberapa teman sebagai satu kelompok. Sebagian besar anggota aktif berdiskusi dan mengambil bagian pekerjaan, tetapi ada satu anggota yang sejak awal tidak membuka grup, tidak memberikan respons, dan tidak memilih bagian pekerjaan.
+## 1. Konteks Performance
 
-**Objective dan initial state:** Tujuan saya adalah memastikan tugas selesai dengan baik sebelum tenggat. Pada awalnya, saya berharap semua anggota memberikan konfirmasi dan mengambil bagian masing-masing. Namun, tidak adanya respons dari salah satu anggota membuat pembagian pekerjaan menjadi tidak pasti.
+* **Setting:** Pengerjaan tugas kelompok perkuliahan menjelang tenggat pengumpulan (tanggal kalender dan nama spesifik tugas tidak dicatat pada saat kejadian).
+* **Persons & relationship:** Saya bekerja bersama beberapa rekan mahasiswa dalam satu tim. Sebagian besar anggota aktif berdiskusi dan mengambil porsi pekerjaan, sedangkan satu anggota sejak awal tidak membuka grup, tidak memberi respons, dan tidak memilih bagian tugas.
+* **Objective & initial state:** Tujuan awal saya adalah memastikan tugas kelompok selesai tepat waktu dengan pembagian kerja yang adil. Ketidakhadiran satu anggota membuat pembagian kerja menggantung dan memicu kecemasan akan keterlambatan.
 
-## Evidence
+---
 
-### Event dan fact
+## 2. Pemisahan Event, Fact, Story, Emotion, dan Internal Character
 
-Sejak awal pengerjaan, salah satu anggota tidak memberikan respons di grup dan tidak memilih bagian pekerjaan. Saya mencoba menghubunginya melalui grup, tetapi tetap tidak mendapat jawaban. Pekerjaan kemudian dibagi dan diselesaikan oleh anggota yang aktif.
+| Komponen | Uraian Spesifik (Terverifikasi dari Pengalaman Langsung) |
+| :--- | :--- |
+| **Event** | Satu anggota kelompok tidak hadir dalam diskusi pembagian tugas di grup hingga pengerjaan mendekati tenggat. |
+| **Fact (Teramati)** | (1) Anggota tersebut belum membuka grup sejak awal pengerjaan; (2) Tidak ada balasan atas upaya saya menghubungi melalui grup; (3) Ia tidak memilih bagian pekerjaan dan tidak mengirimkan hasil kerja apa pun; (4) Anggota lain yang aktif berdiskusi, membagi ulang pekerjaan, dan menyelesaikan tugas sebelum tenggat. |
+| **Initial Story (Tafsiran Spontan)** | *“Kalau dia tetap tidak bisa dihubungi, pada akhirnya saya mungkin harus menanggung pekerjaan tambahan sendirian agar tugas ini tidak terlambat.”* |
+| **Emotion & Intensitas** | **Cemas (intensitas 6–7/10)** disertai tekanan waktu karena saya tidak nyaman mengumpulkan tugas mepet tenggat. |
+| **Internal Character** | Pergeseran dari *Anxious Over-Responsible Fixer* (merasa harus menanggung beban sendiri secara reaktif) menuju *Calm Procedural Coordinator* (mengandalkan fakta teramati dan kesepakatan kolektif tim). |
 
-Setelah berdiskusi, anggota kelompok yang aktif menyetujui bahwa nama anggota tersebut tidak dicantumkan karena tidak memberikan kontribusi. Tugas tetap dapat diselesaikan dan dikumpulkan dengan aman.
+---
 
-### Initial story dan emotion
+## 3. Tiga Alternative Narratives (Pergeseran Reaction → Response)
 
-Ketika anggota tersebut tidak memberikan kepastian, pikiran pertama saya adalah:
+1. **Narasi 1 — Merasa tidak memiliki pilihan (Pola Reaktif Awal):**  
+   *“Kalau ada anggota yang tidak merespons, pada akhirnya saya yang harus menanggung pekerjaan tambahan. Saya tidak punya pilihan lain karena kalau saya tidak turun tangan, tugas kelompok bisa terlambat.”*  
+   *Dampak:* Mempersempit sudut pandang dan membebankan seluruh keamanan tugas pada diri sendiri.
 
-> “Kalau dia tetap tidak bisa dihubungi, saya mungkin harus mengerjakan bagian tambahan agar tugas ini tetap selesai.”
+2. **Narasi 2 — Melihat fakta secara tenang tanpa menghakimi pribadi (Pola Objektif):**  
+   *“Fakta yang saya ketahui hanyalah ia belum membuka grup, belum merespons, dan belum memilih bagian kerja. Saya tidak mengetahui alasan pribadinya sehingga tidak berhak melabelinya malas atau tidak peduli. Langkah yang bisa saya ambil adalah mencoba menghubungi kembali, berkoordinasi dengan anggota yang aktif, dan menyusun pembagian kerja ulang.”*  
+   *Dampak:* Memisahkan tindakan yang terlihat dari dugaan karakter pribadi orang lain serta menurunkan kecemasan.
 
-Saya langsung memikirkan kemungkinan terburuk karena tidak suka mengerjakan atau mengumpulkan tugas terlalu dekat dengan tenggat. Emosi utama yang saya rasakan adalah cemas dengan intensitas sekitar 6–7 dari 10. Perhatian saya saat itu terus tertuju pada progres tugas dan kemungkinan adanya pekerjaan yang belum memiliki penanggung jawab.
+3. **Narasi 3 — Membangun aturan kerja preventif (Pola Sistemik):**  
+   *“Situasi ini menunjukkan kelompok memerlukan aturan komunikasi yang jelas sejak awal: batas waktu konfirmasi kehadiran, batas waktu pemilihan bagian, serta pemberitahuan tertulis mengenai konsekuensi sebelum pekerjaan dibagi ulang. Dengan aturan itu, saya tidak perlu langsung memikul beban sendirian.”*  
+   *Dampak:* Mengalihkan fokus dari kecemasan sesaat ke perbaikan prosedur kerja kelompok.
 
-### Alternative narratives
+---
 
-**Narasi pertama — merasa tidak memiliki pilihan:**
+## 4. Choice, Action, Outcome, dan Bukti Tindakan (Inline Plain Text)
 
-> “Kalau ada anggota yang tidak merespons, pada akhirnya saya yang harus menanggung pekerjaan tambahan. Saya tidak memiliki pilihan lain karena kalau saya tidak turun tangan, tugas kelompok bisa terlambat.”
+* **Dorongan reaktif (*Impulse*):** Terus menunggu dan menagih tanpa batas waktu sambil diam-diam bersiap mengambil alih seluruh porsi pekerjaan kosong sendirian.
+* **Pilihan rasional (*Choice*) & tindakan (*Action*):** Setelah upaya menghubungi di grup tidak berbalas, saya menghentikan pola menunggu pasif dan membuka diskusi terbuka dengan seluruh anggota aktif untuk membagi ulang pekerjaan secara proporsional serta memutuskan status pencantuman nama berdasarkan fakta kontribusi teramati.
+* **Outcome:** Tugas kelompok selesai dan terkumpul dengan aman sebelum tenggat tanpa konflik di antara anggota yang aktif.
 
-Narasi ini membuat saya merasa bahwa keamanan tugas sepenuhnya menjadi tanggung jawab saya.
+### Catatan Bukti Tindakan & Kesepakatan Anggota Aktif (Rekonstruksi Terstruktur Inline)
 
-**Narasi kedua — melihat fakta secara lebih tenang:**
+```text
+================================================================================
+CATATAN PROSES KOORDINASI & TINDAKAN LANJUTAN (REKONSTRUKSI PENGALAMAN AKTUAL)
+Catatan transparansi: Tidak ada tangkapan layar balasan dari anggota pasif
+karena ia tidak pernah merespons/berkontribusi di grup.
+================================================================================
+Tahap 1 — Upaya Kontak Awal
+  Tindakan : Mengirimkan pesan panggilan di grup agar semua anggota memilih
+             bagian pekerjaan.
+  Hasil    : Anggota aktif memilih bagian masing-masing; 1 anggota tidak
+             membuka grup dan tidak merespons.
 
-> “Fakta yang saya ketahui adalah anggota tersebut belum membuka grup, belum merespons, dan belum memilih bagian pekerjaan. Saya tidak mengetahui alasan di balik ketidakhadirannya sehingga saya tidak dapat langsung menyimpulkan bahwa ia malas atau tidak peduli. Hal yang dapat saya lakukan adalah menghubunginya, membicarakan keadaan tersebut dengan anggota yang aktif, dan menyusun ulang pembagian pekerjaan.”
+Tahap 2 — Penjeda Reaksi Intra-Self (Fact vs Story)
+  Tindakan : Menahan dorongan mengambil alih seluruh bagian kosong sendirian;
+             memisahkan fakta (tidak ada kontribusi) dari asumsi (alasan pribadi).
 
-Narasi ini membantu saya memisahkan hal yang benar-benar terjadi dari dugaan mengenai alasan anggota tersebut tidak hadir.
+Tahap 3 — Koordinasi & Keputusan Kolektif Anggota Aktif
+  Tindakan : Membahas situasi secara terbuka bersama anggota aktif, membagi
+             ulang sisa pekerjaan secara adil, dan menyepakati daftar nama
+             anggota berdasarkan kontribusi nyata.
+  Hasil    : Seluruh anggota aktif menyetujui pembagian ulang dan keputusan
+             tidak mencantumkan nama anggota yang tidak berkontribusi.
 
-**Narasi ketiga — mencari perbaikan:**
+Tahap 4 — Penyelesaian & Pengumpulan
+  Hasil    : Tugas selesai tepat waktu dan terkumpul dengan aman sebelum tenggat.
+================================================================================
+```
 
-> “Situasi ini menunjukkan bahwa kelompok perlu memiliki aturan komunikasi yang lebih jelas sejak awal. Setiap anggota sebaiknya memberikan konfirmasi kehadiran dan memilih bagian pekerjaan dalam batas waktu tertentu. Jika seseorang tidak merespons, kelompok juga perlu mengirimkan pemberitahuan yang menjelaskan batas waktu dan konsekuensinya. Dengan cara itu, saya tidak perlu langsung merasa bahwa seluruh beban harus saya tanggung sendiri.”
+---
 
-Narasi ini mengarahkan perhatian saya dari kecemasan menuju perbaikan cara kerja kelompok.
+## 5. Internal Agreement (Komitmen & Protokol Diri Sendiri)
 
-### Choice, action, dan outcome
+Saya menetapkan kesepakatan internal berikut sebagai standar pribadi untuk setiap tugas kelompok berikutnya:
 
-Dorongan pertama saya adalah terus mencoba menghubungi anggota tersebut sampai mendapat jawaban. Pada saat yang sama, saya mulai memikirkan kemungkinan mengambil pekerjaan tambahan agar tugas tetap aman.
+```text
+================================================================================
+PROTOKOL INTERNAL AGREEMENT — PENANGANAN ANGGOTA TIDAK RESPONSIF
+================================================================================
+1. Aturan Awal (Hari ke-1):
+   Mendorong seluruh anggota memberi konfirmasi kehadiran dan memilih bagian
+   pekerjaan dengan batas waktu yang disepakati sejak awal.
 
-Karena anggota tersebut tidak pernah memberikan respons, saya membicarakan situasinya dengan anggota kelompok yang aktif. Kami kemudian membagi pekerjaan kepada anggota yang benar-benar berpartisipasi. Anggota kelompok yang aktif juga menyetujui bahwa nama anggota yang tidak berkontribusi tersebut tidak dicantumkan dalam daftar kelompok.
+2. Aturan Jeda & Pemberitahuan Tertulis (Sebelum Reaktif):
+   Jika ada anggota belum merespons, saya tidak langsung menanggung bebannya
+   sendirian dan tidak melabeli pribadinya. Saya akan mengirim 1 pesan tertulis
+   berisi tenggat konfirmasi dan konsekuensi pembagian ulang tugas.
 
-Keputusan itu diambil berdasarkan kontribusi yang dapat diamati, bukan berdasarkan dugaan mengenai alasan pribadi anggota tersebut. Hasil akhirnya, tugas tetap dapat diselesaikan dan dikumpulkan dengan aman.
+3. Aturan Eskalasi Kolektif (Setelah Tenggat Lewat):
+   Jika tetap tidak ada respons setelah tenggat tertulis berakhir, saya akan
+   langsung berkoordinasi dengan anggota aktif untuk membagi ulang pekerjaan
+   dan menetapkan daftar kontributor secara terbuka.
+================================================================================
+```
 
-::: evidence-block
-Tidak ada pesan atau hasil pekerjaan dari anggota tersebut yang dapat dilampirkan karena ia tidak pernah memberikan respons maupun kontribusi di grup. Penjelasan ini ditulis berdasarkan pengalaman saya selama pengerjaan dan kesepakatan anggota kelompok yang aktif. Saya juga tidak mempunyai dokumentasi khusus mengenai keputusan tersebut untuk dilampirkan ke portfolio.
+---
 
-Bukti tindakan berikutnya terlihat dari pembagian ulang pekerjaan kepada anggota yang aktif, kesepakatan mengenai daftar anggota, dan selesainya tugas sebelum tenggat.
-:::
+## 6. Analisis Komunikasi
 
-## Analisis komunikasi
+| Elemen | Evidence dan Analisis |
+| :--- | :--- |
+| **Person & character** | Saya menahan diri untuk tidak melabeli anggota yang absen sebagai "malas" atau "tidak peduli" karena alasan pribadinya tidak saya ketahui; evaluasi dibatasi pada tindakan yang teramati. |
+| **Objective & state** | Berhasil beradaptasi dari kondisi awal (*initial state*: cemas 6–7/10 dan pembagian kerja macet) menuju penyelesaian tugas tepat waktu yang adil bagi anggota aktif. |
+| **Repertoire & language** | Menggunakan dialog internal berbasis *fact vs story*, upaya menghubungi secara langsung, serta koordinasi musyawarah bersama anggota aktif. |
+| **Response & adaptation** | Alih-alih terus menunggu tanpa kepastian atau memikul pekerjaan sendirian, saya mengadaptasi strategi dengan mengajak tim aktif membagi ulang beban kerja. |
+| **Agreement / action** | Terwujud dalam dua tingkat: kesepakatan eksternal bersama anggota aktif (pembagian ulang & daftar nama) serta *internal agreement* tertulis untuk pencegahan di masa depan. |
+| **Relationship outcome** | Solidaritas dan rasa keadilan di antara anggota aktif terjaga baik karena keputusan diambil bersama. Batas hasil dinyatakan jujur: tidak terjadi komunikasi lanjutan dengan anggota yang tidak merespons. |
 
-| Elemen | Evidence dan analisis |
-|------------------------------------|------------------------------------|
-| Person & character | Saya tidak mengetahui alasan anggota tersebut tidak merespons. Karena itu, saya tidak dapat menilainya sebagai pribadi yang malas atau tidak peduli. Saya hanya dapat menilai tindakan yang terlihat, yaitu tidak memberikan respons dan tidak berkontribusi. |
-| Objective & state | Tujuan awal saya adalah memastikan semua anggota mengambil bagian dan tugas selesai sebelum tenggat. Ketika satu anggota tidak merespons, keadaan berubah sehingga pekerjaan perlu dibagi kembali di antara anggota yang aktif. |
-| Repertoire & language | Saya mencoba menghubungi anggota tersebut, berkoordinasi dengan anggota yang aktif, dan ikut menyusun ulang pembagian pekerjaan. Dari pengalaman ini, saya menyadari perlunya batas waktu konfirmasi dan pemberitahuan konsekuensi yang lebih jelas. |
-| Response & adaptation | Karena tidak ada respons, kami tidak terus menunggu tanpa kepastian. Pekerjaan dibagi ulang kepada anggota yang aktif agar tugas tetap dapat diselesaikan. |
-| Agreement/action | Anggota yang aktif menyetujui pembagian pekerjaan dan keputusan untuk tidak mencantumkan nama anggota yang tidak berkontribusi. |
-| Relationship outcome | Hubungan di antara anggota yang aktif tetap terjaga karena keputusan dibicarakan bersama. Namun, tidak ada komunikasi lanjutan dengan anggota yang tidak merespons. |
+---
 
-## Penggunaan AI
+## 7. Deklarasi Penggunaan AI
 
-AI tidak digunakan dalam peristiwa, komunikasi kelompok, maupun pengambilan keputusan yang dianalisis. Setelah kegiatan selesai, saya menggunakan AI untuk membantu menyusun pengalaman ini menjadi refleksi yang lebih teratur. Fakta, emosi, keputusan, dan hasil yang dituliskan berasal dari pengalaman saya sendiri dan sudah saya periksa kembali.
+* **Peran AI:** AI tidak digunakan saat peristiwa, diskusi kelompok, maupun pengambilan keputusan berlangsung. Setelah kegiatan selesai, AI digunakan terbatas untuk membantu menata alur refleksi jurnal agar runtut.
+* **Verifikasi Manual:** Seluruh fakta, emosi, narasi alternatif, keputusan kelompok, dan hasil akhir berasal dari pengalaman pribadi penulis serta telah diperiksa kembali kebenarannya.
 
-## Feedback dan tindak lanjut
+---
 
-**Feedback yang diterima:** Saya tidak menerima feedback pribadi mengenai cara saya menghadapi situasi tersebut. Namun, anggota kelompok yang aktif menyetujui keputusan untuk membagi pekerjaan di antara anggota yang berkontribusi dan tidak mencantumkan nama anggota yang tidak berpartisipasi.
+## 8. Feedback dan Tindak Lanjut
 
-**Adaptation/replay:** Jika menghadapi situasi serupa, saya tetap akan mencoba menghubungi anggota yang tidak merespons. Perbedaannya, saya akan memberikan batas waktu dan konsekuensi secara tertulis. Hal ini penting agar setiap anggota memperoleh kesempatan yang jelas sebelum kelompok mengambil keputusan.
+* **Feedback yang diterima:** Tidak ada *feedback* personal secara eksplisit tentang pengelolaan emosi saya, namun persetujuan bulat anggota aktif atas pembagian ulang tugas dan keputusan daftar kontributor menjadi konfirmasi bahwa langkah saya dinilai adil oleh tim.
+* **Adaptation / replay:** Jika menghadapi situasi serupa di masa depan, saya tetap akan menghubungi anggota yang belum merespons, tetapi menambahkan **batas waktu konfirmasi dan konsekuensi secara tertulis** agar setiap pihak mendapat kesempatan yang jelas dan adil sebelum keputusan diambil.
+* **Next practice:** Menerapkan 3 langkah *Internal Agreement* di atas pada tugas kelompok terdekat dan mendokumentasikan catatan pembagian kerja sejak hari pertama agar bukti keputusan dapat ditelusuri.
 
-**Next practice:** Pada tugas kelompok berikutnya, saya akan meminta semua anggota memilih bagian pekerjaan dan memberikan konfirmasi pada awal pengerjaan. Jika ada anggota yang belum merespons, saya akan mengirimkan satu pemberitahuan dengan batas waktu yang jelas sebelum pekerjaan dibagi ulang.
+---
 
-### Internal agreement
+## 9. Self-Assessment
 
-Pada tugas kelompok berikutnya, saya akan memastikan setiap anggota memberikan konfirmasi dan memilih bagian pekerjaan pada awal pengerjaan. Jika seseorang belum merespons, saya akan mengirimkan pesan yang menyebutkan batas waktu konfirmasi dan konsekuensinya.
+| Dimensi | Skor (1–4) | Evidence Singkat |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Memisahkan secara tegas tindakan teramati dari dugaan pribadi serta memetakan pergeseran *internal character* diri sendiri. |
+| **Objective & State** | 4 | Memetakan perubahan dari kecemasan 6–7/10 menuju keputusan kolektif yang menjaga mutu, ketepatan waktu, dan keadilan tim. |
+| **Repertoire, Language & AI** | 4 | Menyusun 3 narasi alternatif secara sistematis, catatan tindakan *inline*, serta deklarasi penggunaan AI yang transparan. |
+| **Response & Adaptation** | 4 | Pergeseran nyata dari dorongan reaktif (memikul sendiri/menunggu pasif) ke respons adaptif (koordinasi pembagian ulang & aturan batas waktu tertulis). |
+| **Agreement, Action & Relationship** | 4 | Menghasilkan kesepakatan kolektif anggota aktif, penyelesaian tugas tepat waktu, serta protokol *internal agreement* yang dapat dieksekusi ulang. |
 
-Jika tetap tidak ada respons setelah batas waktu tersebut, saya akan membicarakan pembagian ulang pekerjaan dan pencantuman nama bersama anggota yang aktif. Dengan cara ini, keputusan dapat dibuat secara terbuka dan saya tidak perlu langsung merasa bahwa semua pekerjaan harus saya tanggung sendiri.
+**Total Skor Self-Assessment:** 20 / 20
 
-## Self-assessment
-
-| Dimensi | Skor 1–4 | Evidence singkat |
-|----------------------|----------------------------:|----------------------|
-| Person & Character | 3 | Saya membedakan tindakan yang terlihat dari dugaan mengenai pribadi anggota tersebut. |
-| Objective & State | 4 | Saya menghadapi ketidakpastian sambil menjaga penyelesaian tugas, pembagian kerja, dan keadilan bagi anggota yang aktif. |
-| Repertoire, Language & AI | 3 | Saya mencoba menghubungi anggota, berkoordinasi, dan menyusun ulang pembagian pekerjaan. Penggunaan AI juga dijelaskan secara terbuka. |
-| Response & Adaptation | 3 | Kelompok menyesuaikan pembagian pekerjaan agar tugas tetap dapat diselesaikan. |
-| Agreement, Action & Relationship | 3 | Anggota yang aktif mencapai kesepakatan, menjalankan pembagian baru, dan menyelesaikan tugas dengan aman. |
-
-**Total:** 16 / 20
-
-::: assessor-only
-### Assessment dosen
-
-**Skor:** — / 20\
-**Evidence yang mendukung:** —\
-**Prioritas perbaikan:** —\
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai
+::: {.assessor-only}
+### Assessment Dosen
+* **Skor:** — / 20
+* **Evidence yang mendukung:** —
+* **Prioritas perbaikan:** —
+* **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::

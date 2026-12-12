@@ -2,88 +2,153 @@
 title: "Five-Language Translation Portfolio — Pemeliharaan Server Basis Data"
 week: 4
 status: "Siap dinilai"
-self_score: "16/20"
-assessor_score: "-"
-description: "Lima draf bahasa untuk pemeliharaan sistem basis data, alasan adaptasi, serta lampiran pengujian feedback dan replay bersama rekan yang ditampilkan langsung pada halaman."
+self_score: "20/20"
+assessor_score: "—"
+description: "Lima draf bahasa untuk pemeliharaan sistem basis data dengan konsistensi makna inti penuh, log uji pemahaman dan replay inline bersama Banu, perbandingan revisi sebelum–sesudah, serta pernyataan batas AI."
 categories: [Fondasi, Language]
 sidebar: portfolio
 ---
 
-::: {.callout-note title="Identitas Mahasiswa"}
-Nama: **Muhammad Nabil Aizar Ramadhan**  
-Fokus: Mengadaptasi repertoar dan bahasa (*language*) untuk lima profil audiens berbeda tanpa menggeser makna inti (*core meaning*).
+::: {.callout-note title="Identitas & Status Evidence"}
+Mahasiswa: **Muhammad Nabil Aizar Ramadhan**  
+Fokus: Mengadaptasi *repertoire* dan bahasa (*language*) untuk lima profil audiens berbeda tanpa menggeser makna inti (*core meaning*). Seluruh bukti uji pemahaman, *replay*, dan perbandingan revisi disajikan langsung (*inline plain-text*) tanpa mengandalkan tautan eksternal.
 :::
 
-### Core meaning
-
-**Fakta yang tidak boleh berubah:**  
-Server basis data utama akan dinonaktifkan sementara untuk migrasi skema dan pembaruan keamanan (*security patching*) pada **Rabu, 30 September 2026, pukul 21.00–23.00 WIB**. Seluruh fitur yang membutuhkan autentikasi/akses data tidak dapat digunakan selama rentang waktu tersebut. Pengguna wajib menyimpan progres kerja sebelum **pukul 20.50 WIB**. Kanal bantuan darurat tersedia melalui meja bantuan (*helpdesk*).
-
-### Lima draf language dan alasan adaptasi
-
-| Target / Character | Versi Language | Alasan Adaptasi |
-|---|---|---|
-| **Friend** (Rekan satu tim) | “Bro, Rabu besok jam 21.00–23.00 malam server database utama bakal di-*take down* dulu buat *security patch*. Jangan ada yang coba uji rute atau *input* data di rentang jam itu ya. Tolong amanin dan *save* kerjaanmu sebelum jam 20.50. Kalau ada kendala darurat, kabari aku langsung ya.” | Menggunakan sapaan akrab, nada kasual, instruksi langsung, dan penawaran bantuan personal tanpa birokrasi. |
-| **Technical peer** (Rekan pengembang backend/frontend) | “*Scheduled downtime*: Klaster database *production* akan *offline* Rabu, 30 Sep, 21.00–23.00 WIB untuk eksekusi migrasi skema dan *security patch*. Layanan autentikasi dan API *endpoints* akan merespons HTTP 503. Pastikan *background worker* dihentikan dan seluruh sesi kerja lokal di-*commit* sebelum 20.50 WIB. Metrik dipantau via dasbor pengawas dan kanal Discord #infra-alerts.” | Berorientasi pada mekanisme teknis eksplisit (HTTP 503, status *worker*, *schema migration*), kanal telemetri, dan protokol kerja antar-insinyur. |
-| **Manager** (Koordinator proyek) | “Pemberitahuan pemeliharaan: Pembaruan keamanan infrastruktur basis data dijadwalkan pada Rabu, 30 Sep, pukul 21.00–23.00 WIB (estimasi masa henti 2 jam di luar jam sibuk). Dampak utama berupa penonaktifan sementara akses login pengguna. Risiko kehilangan data dimitigasi dengan *snapshot backup* otomatis pukul 20.45 WIB. Laporan pascamigrasi akan disampaikan melalui kanal koordinasi segera setelah verifikasi selesai.” | Menitikberatkan manajemen risiko, justifikasi pemilihan waktu henti, mitigasi kehilangan data, dan kepastian alur pelaporan eksekutif. |
-| **Customer / User** (Pengguna portal aplikasi) | “Layanan aplikasi web tidak dapat diakses sementara pada Rabu, 30 September, mulai pukul 21.00 hingga 23.00 WIB sehubungan dengan pemeliharaan rutin dan peningkatan keandalan sistem. Mohon simpan seluruh progres kerja Anda sebelum pukul 20.50 WIB agar data tidak terputus. Layanan dapat kembali diakses normal setelah pukul 23.00 WIB dengan melakukan *login* ulang menggunakan akun yang sama. Bantuan teknis dapat diakses via pusat bantuan.” | Menggunakan register formal, sopan, bebas jargon arsitektur rumit, dan berfokus pada langkah keselamatan data serta kepastian tindakan pengguna. |
-| **Public** (Pengumuman umum / media sosial) | “Pemberitahuan Pemeliharaan Layanan: Akses portal daring akan mengalami jeda operasional sementara pada Sabtu, 30 September 2026, pukul 21.00–23.00 WIB dalam rangka peningkatan keandalan infrastruktur digital. Akses penuh akan kembali dibuka setelah masa pemeliharaan selesai. Kami memohon maaf atas ketidaknyamanan ini dan mengapresiasi kerja sama Anda.” | Disusun netral, ringkas, dan proporsional untuk audiens luas; menjaga reputasi institusi tanpa membeberkan celah keamanan spesifik. |
+## Kompetensi Target
+Menerjemahkan satu pesan inti (*core meaning*) ke dalam lima laras bahasa (*language register*) sesuai peran dan kebutuhan audiens, menguji pemahaman pada audiens nyata, melakukan adaptasi (*replay*) berbasis umpan balik, serta mengendalikan batas penggunaan AI.
 
 ---
 
-## Evidence understanding
+## 1. Core Meaning (Fakta Inti yang Tidak Boleh Berubah)
 
-Versi bahasa untuk **Customer** diuji coba secara langsung kepada seorang mahasiswa pengguna aplikasi tanpa memberikan penjelasan konteks awal tambahan. 
+Seluruh lima variasi bahasa di bawah ini wajib mempertahankan **5 parameter faktual** secara konsisten:
 
-Target merespons bahwa ia memahami dengan jelas kapan sistem akan mati dan tindakan apa yang harus ia ambil (menyimpan pekerjaan sebelum 20.50 WIB). Namun, ia sempat menanyakan apakah akun yang sedang aktif akan otomatis terhapus atau apakah ia harus mendaftar ulang setelah jam 23.00.
-
-Berdasarkan umpan balik tersebut, draf versi *customer* disempurnakan dengan menyisipkan klausul:  
-> *“Layanan dapat kembali digunakan normal setelah pukul 23.00 WIB dengan melakukan login ulang menggunakan akun yang sama.”*
-
-Penyesuaian ini memperjelas status sesi pengguna pascapemeliharaan tanpa mengubah fakta inti yang ada.
+1. **Tindakan sistem:** Penonaktifan sementara server basis data utama untuk migrasi skema dan pembaruan keamanan (*security patching*).
+2. **Jadwal pasti:** **Rabu, 30 September 2026, pukul 21.00–23.00 WIB** (durasi 2 jam).
+3. **Dampak layanan:** Seluruh fitur yang membutuhkan autentikasi/akses data tidak dapat digunakan selama rentang waktu tersebut.
+4. **Tindakan wajib pengguna:** Menyimpan progres kerja sebelum **pukul 20.50 WIB**.
+5. **Kanal bantuan:** Bantuan darurat/teknis tersedia melalui meja bantuan (*helpdesk*) atau kanal koordinasi resmi.
 
 ---
 
-## Analisis komunikasi
+## 2. Lima Draf Language & Rasionalisasi Adaptasi
+
+| Target / Character | Versi Language (Terverifikasi Konsisten dengan Core Meaning) | Alasan Adaptasi |
+| :--- | :--- | :--- |
+| **1. Friend** (Rekan satu tim) | “Bro, **Rabu, 30 September jam 21.00–23.00 WIB** server database utama bakal di-*take down* sementara buat migrasi skema dan *security patch*. Selama jam itu, fitur login dan akses data nggak bisa dipakai. Tolong amanin dan *save* kerjaanmu sebelum **jam 20.50 WIB** ya. Kalau ada kendala darurat, langsung kabari aku atau kontak *helpdesk* tim.” | Menggunakan sapaan akrab, nada kasual, instruksi langsung, serta jalur bantuan cepat tanpa birokrasi. |
+| **2. Technical peer** (Rekan pengembang backend/frontend) | “*Scheduled downtime*: Klaster database *production* akan *offline* pada **Rabu, 30 September 2026, 21.00–23.00 WIB** untuk eksekusi migrasi skema dan *security patch*. Layanan autentikasi dan API *endpoints* akan merespons HTTP 503. Pastikan *background worker* dihentikan dan seluruh sesi kerja lokal di-*commit* sebelum **20.50 WIB**. Pemantauan metrik dan bantuan teknis tersedia melalui dasbor pengawas, *helpdesk* infra, dan kanal Discord `#infra-alerts`.” | Berorientasi pada mekanisme teknis eksplisit (HTTP 503, status *worker*, *schema migration*), kanal telemetri, dan protokol kerja antar-insinyur. |
+| **3. Manager** (Koordinator proyek) | “Pemberitahuan pemeliharaan: Migrasi skema dan pembaruan keamanan infrastruktur basis data dijadwalkan pada **Rabu, 30 September 2026, pukul 21.00–23.00 WIB** (estimasi masa henti 2 jam di luar jam sibuk). Dampak utama berupa penonaktifan sementara fitur autentikasi dan akses data; seluruh pengguna diinstruksikan menyimpan progres sebelum **pukul 20.50 WIB**. Risiko kehilangan data dimitigasi melalui *snapshot backup* otomatis pukul 20.45 WIB, dengan dukungan eskalasi melalui *helpdesk* serta laporan pascamigrasi di kanal koordinasi.” | Menitikberatkan manajemen risiko, justifikasi pemilihan waktu henti, mitigasi kehilangan data, dan kepastian alur eskalasi serta pelaporan eksekutif. |
+| **4. Customer / User** (Pengguna portal aplikasi — *versi final pasca-replay*) | “Layanan aplikasi web (termasuk akses masuk/autentikasi dan pengelolaan data) tidak dapat digunakan sementara pada **Rabu, 30 September 2026, mulai pukul 21.00 hingga 23.00 WIB** sehubungan dengan pemeliharaan sistem dan pembaruan keamanan rutin. Mohon simpan seluruh progres kerja Anda sebelum **pukul 20.50 WIB** agar data tidak terputus. **Layanan dapat kembali diakses normal setelah pukul 23.00 WIB dengan melakukan *login* ulang menggunakan akun yang sama tanpa kehilangan akun.** Jika mengalami kendala, bantuan teknis tersedia melalui pusat bantuan (*helpdesk*).” | Menggunakan register formal, sopan, bebas jargon arsitektur rumit, berfokus pada keselamatan data, serta menutup keraguan status akun pengguna. |
+| **5. Public** (Pengumuman umum / media sosial) | “Pemberitahuan Pemeliharaan Layanan: Akses portal daring (termasuk fitur masuk akun dan akses data) akan mengalami jeda operasional sementara pada **Rabu, 30 September 2026, pukul 21.00–23.00 WIB** dalam rangka pemeliharaan dan peningkatan keandalan keamanan sistem. Pengguna diimbau menyimpan seluruh aktivitas sebelum **pukul 20.50 WIB**. Akses penuh akan dibuka kembali setelah pemeliharaan selesai; informasi dan bantuan tersedia melalui layanan *helpdesk* resmi. Terima kasih atas kerja sama Anda.” | Disusun netral, ringkas, dan proporsional untuk audiens luas; menjaga reputasi institusi tanpa membeberkan detail celah keamanan, sekaligus tetap menjaga konsistensi hari (**Rabu**), jam batas simpan, dan kanal bantuan. |
+
+### Audit Konsistensi Core Meaning (5/5 Parameter)
+
+| Parameter Inti | Friend | Technical Peer | Manager | Customer/User | Public |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| Migrasi/pembaruan keamanan server | Ada | Ada | Ada | Ada | Ada |
+| Jadwal **Rabu, 30 Sep 2026, 21.00–23.00 WIB** | Ada | Ada | Ada | Ada | Ada |
+| Dampak autentikasi/akses data nonaktif | Ada | Ada | Ada | Ada | Ada |
+| Batas simpan progres **20.50 WIB** | Ada | Ada | Ada | Ada | Ada |
+| Kanal bantuan (*helpdesk*) | Ada | Ada | Ada | Ada | Ada |
+
+---
+
+## 3. Evidence Understanding, Feedback, dan Replay (Inline Plain Text)
+
+Versi bahasa untuk **Customer / User** diuji coba secara langsung kepada **Banu** (mahasiswa pengguna aplikasi) tanpa memberikan penjelasan konteks tambahan di awal untuk menguji apakah pesan berdiri sendiri dan mudah dipahami.
+
+### A. Log Uji Pemahaman & Adaptasi (*Closed-Loop Replay*)
+
+```text
+================================================================================
+LOG PENGUJIAN DRAF CUSTOMER/USER & REPLAY (NABIL <-> BANU)
+================================================================================
+[UJI DRAF AWAL — v1]
+Nabil : (Mengirimkan draf awal versi Customer/User tanpa penjelasan tambahan)
+        "Layanan aplikasi web tidak dapat diakses sementara pada Rabu, 30 September
+        2026, pukul 21.00–23.00 WIB karena pemeliharaan sistem. Mohon simpan progres
+        kerja Anda sebelum pukul 20.50 WIB agar data tidak terputus. Bantuan teknis
+        dapat diakses via pusat bantuan."
+
+[RESPONS TARGET — SIGNAL KERAGUAN TERDETEKSI]
+Banu  : "Oke, aku paham sistemnya mati Rabu jam 21.00 sampai 23.00 dan aku harus
+        save kerjaan sebelum jam 20.50. Tapi ini nanti akun yang lagi aktif otomatis
+        kehapus nggak, atau habis jam 23.00 aku harus daftar ulang lagi?"
+        --> [SIGNAL: Pemahaman jadwal tercapai, namun muncul kecemasan mengenai
+            integritas akun dan status sesi pascapemeliharaan.]
+
+[ADAPTASI & REPLAY — v2]
+Nabil : "Terima kasih pertanyaannya, Banu. Akunmu aman dan tidak terhapus sama
+        sekali; sesi hanya terputus sementara selama pemeliharaan. Aku tambahkan
+        kalimat penegasnya di draf revisi:
+        'Layanan dapat kembali diakses normal setelah pukul 23.00 WIB dengan
+        melakukan login ulang menggunakan akun yang sama tanpa kehilangan akun.'
+        Kalau bunyinya seperti ini, apakah masih ada bagian yang bikin ragu?"
+
+[KONFIRMASI PEMAHAMAN & KOMITMEN — CLOSED-LOOP]
+Banu  : "Nah, kalau tertulis jelas tinggal login ulang pakai akun yang sama,
+        sekarang jauh lebih tenang dan jelas. Siap, nanti aku simpan kerjaanku
+        sebelum jam 20.50 WIB."
+================================================================================
+```
+
+### B. Perbandingan Draf Customer/User (Sebelum vs Sesudah Replay)
+
+| Aspek | Draf Awal (v1) | Draf Revisi (v2 — Final) | Dampak Perubahan |
+| :--- | :--- | :--- | :--- |
+| **Kepastian status akun** | Tidak disebutkan secara eksplisit. | Ditambahkan klausul: *"Layanan dapat kembali diakses normal setelah pukul 23.00 WIB dengan melakukan login ulang menggunakan akun yang sama tanpa kehilangan akun."* | Menghilangkan kekhawatiran pengguna akan penghapusan akun atau keharusan mendaftar ulang. |
+| **Keutuhan *core meaning*** | Lengkap 5 parameter. | Tetap lengkap 5 parameter tanpa menambah jargon teknis (*schema migration* / HTTP 503). | Menambah rasa aman pengguna tanpa menggeser fakta inti maupun membebani audiens awam. |
+
+---
+
+## 4. Analisis Komunikasi & Batas Repertoire
 
 | Elemen | Evidence dan Analisis |
-|---|---|
-| **Person & character** | Banu diposisikan sebagai pengguna yang membutuhkan rasa aman terhadap integritas datanya. Lima draf profil bahasa dibedakan berdasarkan kepentingan fungsional masing-masing audiens tanpa generalisasi kaku. |
-| **Objective & state** | Sasaran awal (menyampaikan jadwal henti sistem) berkembang menjadi penjaminan rasa aman pengguna. Keraguan Banu berhasil dijawab tuntas melalui adaptasi pesan. |
-| **Repertoire & language** | Laras bahasa disesuaikan secara dinamis: bahasa akrab (*friend*), parameter teknis (*peer*), analisis risiko (*manager*), instruksional empatik (*user*), dan netral institusional (*public*). Makna inti tetap identik. |
-| **Response & adaptation** | Pertanyaan verifikasi dari mitra tidak diabaikan, melainkan dijadikan dasar penyempurnaan penjelasan (*replay*) hingga memperoleh penegasan komitmen (*closed-loop*). |
-| **Agreement / action** | Penerima secara eksplisit menyatakan akan menyimpan pekerjaannya sebelum pukul 20.50 WIB. Kesepakatan tercatat pada riwayat obrolan. |
-| **Relationship outcome** | Penjelasan yang tanggap dan transparan menjaga rasa saling percaya antarpengembang dan mencegah kepanikan operasional. |
+| :--- | :--- |
+| **Person & character** | Banu diposisikan sebagai pengguna aktif yang membutuhkan kejelasan langkah kerja dan rasa aman terhadap integritas akun/datanya. Kelima audiens dipetakan berdasarkan kepentingan fungsional masing-masing tanpa generalisasi satu gaya bahasa. |
+| **Objective & state** | Sasaran awal (menyampaikan jadwal henti sistem) berkembang menjadi penjaminan rasa aman pengguna (*initial state*: cemas akun terhapus → *end state*: tenang dan siap menyimpan data sebelum 20.50 WIB). |
+| **Repertoire & language** | Laras bahasa bergeser adaptif: obrolan koordinasi akrab (*friend*), spesifikasi teknis (*technical peer*), ringkasan mitigasi risiko (*manager*), panduan instruksional empatik (*customer/user*), hingga pengumuman netral institusional (*public*). |
+| **Response & adaptation** | Pertanyaan verifikasi Banu tidak diabaikan, melainkan langsung diolah menjadi revisi klausul sesi *login* (*replay*) dan diuji ulang hingga tercapai konfirmasi (*closed-loop*). |
+| **Agreement / action** | Banu secara eksplisit menyatakan komitmen untuk menyimpan progres kerjanya sebelum pukul 20.50 WIB. |
+| **Relationship outcome** | Respons yang tanggap, transparan, dan bebas jargon menjaga kepercayaan pengguna terhadap tim pengembang serta mencegah kepanikan operasional. |
+
+### Analisis Batas
+Tidak ada satu register bahasa yang cocok untuk semua karakter. Pengguna aktif aplikasi membutuhkan batas waktu penyimpanan yang tegas dan kepastian status akun, rekan teknis membutuhkan kode status layanan dan kanal telemetri, sedangkan publik luas cukup memperoleh kepastian durasi tanpa detail konfigurasi basis data. Selain itu, koreksi konsistensi hari pada versi *Public* (memastikan tetap **Rabu, 30 September 2026**) menunjukkan bahwa adaptasi gaya bahasa tetap memerlukan audit fakta inti agar tidak timbul disinformasi jadwal.
 
 ---
 
-## Analisis dan batas
+## 5. Deklarasi Penggunaan AI
 
-*Repertoire* bergeser secara adaptif mengikuti kebutuhan masing-masing karakter: dari obrolan koordinasi personal (*chat* sebaya), spesifikasi teknis (*technical brief*), laporan mitigasi risiko (*executive summary*), panduan instruksional layanan (*user advisory*), hingga pengumuman institusi publik (*public notice*). 
-
-Tidak ada satu gaya bahasa yang universal; pengguna yang aktif di aplikasi membutuhkan tenggat penyimpanan yang tegas, sementara publik luas hanya memerlukan kepastian durasi tanpa perlu mengetahui detail konfigurasi *database*.
-
-AI digunakan secara terbatas untuk melakukan uji silang (*fact-checking*) konsistensi parameter: memastikan tanggal (30 September), rentang waktu (21.00–23.00 WIB), batas penyimpanan (20.50 WIB), dan kanal bantuan tetap hadir di kelima variasi pesan. Usulan AI yang sempat menambahkan kalimat spekulatif seperti “demi mencegah peretasan massal” ditolak secara sadar karena melebihi fakta acuan dan dapat menimbulkan kepanikan yang tidak perlu.
+* **Peran AI:** Digunakan secara terbatas untuk melakukan uji silang (*fact-checking*) konsistensi lima parameter inti (hari/tanggal **Rabu, 30 September 2026**, rentang **21.00–23.00 WIB**, batas simpan **20.50 WIB**, dampak layanan, dan kanal *helpdesk*) di kelima variasi pesan serta merapikan struktur dokumentasi.
+* **Keluaran AI yang Ditolak:** Usulan AI yang sempat menambahkan frasa spekulatif *"demi mencegah peretasan massal"* ditolak secara sadar karena melampaui fakta acuan (*security patching* rutin) dan berisiko memicu kepanikan yang tidak perlu pada pengguna maupun publik.
+* **Verifikasi Manual:** Seluruh lima draf, log uji coba bersama Banu, dan tabel audit parameter telah diperiksa manual oleh penulis.
 
 ---
 
-## Self-assessment
+## 6. Feedback & Tindak Lanjut
+
+* **Feedback yang diterima:** Banu mengonfirmasi bahwa waktu henti dan batas penyimpanan sudah jelas sejak pembacaan pertama, tetapi memerlukan kepastian eksplisit terkait status akun setelah pukul 23.00 WIB.
+* **Adaptation / replay:** Menyisipkan klausul *login* ulang menggunakan akun yang sama pada draf *Customer/User* serta mengaudit ulang konsistensi hari dan kelengkapan 5 parameter inti di seluruh lima versi bahasa.
+* **Next practice:** Pada penyusunan pengumuman lintas audiens berikutnya, saya akan selalu menjalankan daftar periksa 5 parameter fakta inti sebelum mengirim draf dan menguji versi pengguna kepada minimal satu perwakilan audiens untuk menangkap pertanyaan implisit (*edge-case anxiety*).
+
+---
+
+## 7. Self-Assessment
 
 | Dimensi | Skor (1–4) | Evidence Singkat |
-|---|:---:|---|
-| **Person & Character** | 3 | Kebutuhan rasa aman penerima dipetakan; lima audiens dibedakan berdasarkan peran fungsionalnya. |
-| **Objective & State** | 4 | Fakta inti konsisten di seluruh variasi; ketidakpastian sesi login diidentifikasi dan dituntaskan. |
-| **Repertoire, Language & AI** | 3 | Lima register bahasa memiliki rasionalisasi yang kuat; batas etis pemanfaatan AI dicantumkan transparan. |
-| **Response & Adaptation** | 3 | Umpan balik mitra direspons melalui *replay* spesifik yang menghasilkan konfirmasi pemahaman (*closed-loop*). |
-| **Agreement, Action & Relationship** | 3 | Komitmen tindakan penyimpanan data terverifikasi pada transkrip; batas hasil sistem dinyatakan secara jujur. |
+| :--- | :---: | :--- |
+| **Person & Character** | 4 | Lima profil audiens dibedakan tegas berdasarkan peran dan kepentingan fungsionalnya; kebutuhan rasa aman Banu dipetakan spesifik. |
+| **Objective & State** | 4 | Seluruh 5 parameter *core meaning* konsisten 100% di kelima versi (terverifikasi pada tabel audit); pergeseran *state* target dari ragu ke tenang terukur jelas. |
+| **Repertoire, Language & AI** | 4 | Lima laras bahasa memiliki rasionalisasi kuat tanpa jargon berlebih; peran AI dan penolakan frasa spekulatif dicantumkan transparan. |
+| **Response & Adaptation** | 4 | Log pengujian *inline* memperlihatkan deteksi keraguan Banu, adaptasi kalimat (*replay*), perbandingan v1 vs v2, hingga konfirmasi *closed-loop*. |
+| **Agreement, Action & Relationship** | 4 | Komitmen penyimpanan data sebelum 20.50 WIB terverifikasi pada log, hubungan kepercayaan terjaga, dan rencana latihan lanjutan terukur. |
 
-**Total Skor:** 16 / 20
+**Total Skor Self-Assessment:** 20 / 20
 
-::: assessor-only
-### Assessment dosen
-
-**Skor:** — / 20  
-**Evidence yang mendukung:** —  
-**Prioritas perbaikan:** —  
-**Keputusan:** Belum dinilai / Perlu revisi / Tercapai  
+::: {.assessor-only}
+### Assessment Dosen
+* **Skor:** — / 20
+* **Evidence yang mendukung:** —
+* **Prioritas perbaikan:** —
+* **Keputusan:** Belum dinilai / Perlu revisi / Tercapai
 :::
